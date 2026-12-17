@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:13+01:00",
+ "generated": "2026-12-17T18:19+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
@@ -7,7 +7,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.1
+   "seconds": 2.0
   },
   {
    "venue": "staatsoper",
@@ -15,15 +15,15 @@
    "count": 39,
    "error": null,
    "kept_previous": false,
-   "seconds": 6.9
+   "seconds": 7.3
   },
   {
    "venue": "thalia",
-   "method": "error",
+   "method": "none",
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.thalia-theater.de/de/spielplan",
+   "error": null,
    "kept_previous": false,
-   "seconds": 14.7
+   "seconds": 3.9
   },
   {
    "venue": "schauspielhaus",
@@ -31,15 +31,15 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.5
   },
   {
    "venue": "kampnagel",
-   "method": "error",
-   "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://kampnagel.de/programm/",
+   "method": "heuristic",
+   "count": 5,
+   "error": null,
    "kept_previous": false,
-   "seconds": 16.5
+   "seconds": 3.2
   },
   {
    "venue": "barclays-arena",
@@ -51,11 +51,11 @@
   },
   {
    "venue": "sporthalle",
-   "method": "error",
+   "method": "none",
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.sporthallehamburg.de/events/",
+   "error": null,
    "kept_previous": false,
-   "seconds": 13.2
+   "seconds": 5.5
   },
   {
    "venue": "st-pauli-theater",
@@ -63,15 +63,15 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.7
   },
   {
    "venue": "schmidts",
-   "method": "error",
-   "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.tivoli.de/spielplan/",
+   "method": "heuristic",
+   "count": 5,
+   "error": null,
    "kept_previous": false,
-   "seconds": 13.8
+   "seconds": 2.3
   },
   {
    "venue": "ernst-deutsch",
@@ -79,7 +79,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "venue": "grosse-freiheit",
@@ -87,7 +87,7 @@
    "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.1
+   "seconds": 2.8
   },
   {
    "venue": "docks",
@@ -103,7 +103,7 @@
    "count": 12,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.3
+   "seconds": 4.4
   },
   {
    "venue": "fabrik",
@@ -115,11 +115,11 @@
   },
   {
    "venue": "uebel-gefaehrlich",
-   "method": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.uebelundgefaehrlich.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.uebelundgefaehrlich.com', port=443): Failed to resolve 'www.uebelundgefaehrlich.com' ([Errno -3] Temporary failure in name resolution)\"))",
+   "method": "microdata",
+   "count": 78,
+   "error": null,
    "kept_previous": false,
-   "seconds": 32.4
+   "seconds": 8.1
   },
   {
    "venue": "mojo",
@@ -127,7 +127,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.5
+   "seconds": 3.7
   },
   {
    "venue": "gruenspan",
@@ -135,7 +135,7 @@
    "count": 12,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.7
+   "seconds": 1.9
   },
   {
    "venue": "knust",
@@ -143,23 +143,23 @@
    "count": 153,
    "error": null,
    "kept_previous": false,
-   "seconds": 5.7
+   "seconds": 5.8
   },
   {
    "venue": "kulturkirche",
-   "method": "error",
-   "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://kulturkirche.de/veranstaltungen/",
+   "method": "heuristic",
+   "count": 3,
+   "error": null,
    "kept_previous": false,
-   "seconds": 15.6
+   "seconds": 2.9
   },
   {
    "venue": "kammerspiele",
-   "method": "error",
+   "method": "none",
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://hamburger-kammerspiele.de/spielplan/",
+   "error": null,
    "kept_previous": false,
-   "seconds": 19.0
+   "seconds": 4.3
   },
   {
    "venue": "literaturhaus",
@@ -167,7 +167,7 @@
    "count": 9,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.3
+   "seconds": 2.8
   },
   {
    "venue": "koerber-forum",
@@ -183,7 +183,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.3
+   "seconds": 3.8
   },
   {
    "venue": "molotow",
@@ -191,7 +191,7 @@
    "count": 7,
    "error": null,
    "kept_previous": false,
-   "seconds": 15.3
+   "seconds": 6.4
   },
   {
    "venue": "logo",
@@ -199,7 +199,7 @@
    "count": 14,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.8
   },
   {
    "venue": "nochtspeicher",
@@ -207,7 +207,7 @@
    "count": 20,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.8
+   "seconds": 3.1
   },
   {
    "venue": "hafenklang",
@@ -215,7 +215,7 @@
    "count": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='hafenklang.club', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hafenklang.club', port=443): Failed to resolve 'hafenklang.club' ([Errno -2] Name or service not known)\"))",
    "kept_previous": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   {
    "venue": "golem",
@@ -223,7 +223,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   {
    "venue": "birdland",
@@ -239,7 +239,7 @@
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://stageclub.geo.io",
    "kept_previous": false,
-   "seconds": 13.9
+   "seconds": 13.6
   },
   {
    "venue": "freundlich-kompetent",
@@ -247,7 +247,7 @@
    "count": 14,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.8
+   "seconds": 2.1
   },
   {
    "venue": "haekken",
@@ -255,7 +255,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 2.8
   },
   {
    "venue": "resonanzraum",
@@ -263,15 +263,15 @@
    "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.2
+   "seconds": 2.0
   },
   {
    "venue": "lichthof",
-   "method": "error",
-   "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.lichthof-theater.de/spielplan/",
+   "method": "ical",
+   "count": 23,
+   "error": null,
    "kept_previous": false,
-   "seconds": 16.9
+   "seconds": 5.2
   },
   {
    "venue": "polittbuero",
@@ -279,7 +279,7 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.polittbuero.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 13.6
+   "seconds": 13.5
   },
   {
    "venue": "monsun",
@@ -287,7 +287,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.5
+   "seconds": 2.3
   },
   {
    "venue": "sprechwerk",
@@ -295,7 +295,7 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.hamburgersprechwerk.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 13.3
+   "seconds": 13.5
   }
  ]
 }
