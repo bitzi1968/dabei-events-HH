@@ -20,8 +20,11 @@ import traceback
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import ssl
+
 import requests
 import yaml
+from requests.adapters import HTTPAdapter
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -36,6 +39,17 @@ OUT = ROOT / "docs" / "data"
 SNAP = ROOT / "debug" / "snapshots"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
+
+
+class LegacyTLSAdapter(HTTPAdapter):
+    """Für Server mit alten Cipher-Suites. Zertifikate werden weiterhin geprüft."""
+
+    def init_poolmanager(self, *args, **kwargs):
+        ctx = ssl.create_default_context()
+        ctx.set_ciphers("DEFAULT@SECLEVEL=1")
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        kwargs["ssl_context"] = ctx
+        return super().init_poolmanager(*args, **kwargs)
 
 
 class Fetcher:
@@ -69,6 +83,13 @@ class Fetcher:
                     path.write_text(text, encoding="utf-8")
                 time.sleep(1)  # höflich bleiben
                 return text
+            except requests.exceptions.SSLError as e:
+                last_err = e
+                if "CERTIFICATE_VERIFY_FAILED" not in str(e) and not getattr(self, "_legacy", False):
+                    self.session.mount("https://", LegacyTLSAdapter())
+                    self._legacy = True
+                    continue
+                break
             except requests.RequestException as e:
                 last_err = e
                 time.sleep(2 * (attempt + 1))
