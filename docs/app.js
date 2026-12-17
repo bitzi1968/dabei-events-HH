@@ -12,6 +12,10 @@ const STOP = new Set(("und oder der die das den dem des ein eine einer mit von f
 const PAGE = 150;
 
 const STORE_KEY = "dabei.profile.v1";
+const VISIT_KEY = "dabei.lastVisit";
+const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+let prevVisit = null;
+try { prevVisit = localStorage.getItem(VISIT_KEY); localStorage.setItem(VISIT_KEY, new Date().toISOString()); } catch { /* egal */ }
 const state = {
   data: null, venues: {}, range: "week", date: null, cat: "all", q: "", size: "", sort: "date",
   lastminute: false, hideDisliked: true, shown: PAGE,
@@ -19,7 +23,7 @@ const state = {
 };
 
 function loadProfile() {
-  const base = { cats: {}, tags: {}, venues: {}, artists: "", block: "", learned: {}, ratings: {}, saved: {} };
+  const base = { name: "Andreas", cats: {}, tags: {}, venues: {}, artists: "", block: "", learned: {}, ratings: {}, saved: {} };
   try { return Object.assign(base, JSON.parse(localStorage.getItem(STORE_KEY) || "{}")); } catch { return base; }
 }
 function saveProfile() { localStorage.setItem(STORE_KEY, JSON.stringify(state.profile)); }
@@ -44,6 +48,11 @@ function rangeBounds() {
     }
     case "4weeks": return [earliest, addDays(today, 29)];
     case "long": return [addDays(today, 29), new Date(8640000000000000)];
+    case "month": {
+      const [y, m] = state.month.split("-").map(Number);
+      const a = new Date(y, m - 1, 1), b = new Date(y, m, 1);
+      return [a < earliest ? earliest : a, b];
+    }
     case "date": { const d = startOfDay(new Date(state.date + "T00:00")); return [d < earliest ? earliest : d, addDays(d, 1)]; }
   }
   return [earliest, new Date(8640000000000000)];
@@ -116,6 +125,40 @@ function toggleSave(ev) {
   render();
 }
 
+// ---------- Highlights, Neuheiten, Vorverkauf ----------
+const BIG_VENUE = /arena|halle|stadion|stadtpark|park|elbphilharmonie|laeisz|oper/i;
+function highlight(ev) {
+  const venue = state.venues[ev.venue] || {};
+  let h = 0;
+  if (venue.size === "gross") h += 3;
+  if (!venue.size && BIG_VENUE.test(venue.name || "")) h += 3;
+  if (/premiere|uraufführung|weltpremiere|einzige|exklusiv|jubiläum|abschiedstour|farewell/i.test(ev.title + " " + (ev.description || ""))) h += 2;
+  if (ev.sold_out) h += 1.5;
+  if (ev.image) h += 0.5;
+  const price = parseFloat((ev.price || "").replace(/[^0-9,]/g, "").replace(",", "."));
+  if (price >= 60) h += 1.5;
+  if (isFav(ev.venue)) h += 2;
+  const sc = score(ev).s;
+  if (sc <= -100) return -100;
+  return h + 0.6 * sc;
+}
+function isNew(ev, days = 30) {
+  const base = state.data.baseline || "";
+  if (!ev.first_seen || ev.first_seen <= base) return false;
+  return (Date.now() - new Date(ev.first_seen + "T00:00")) / 864e5 <= days;
+}
+const isNewSinceVisit = (ev) => isNew(ev) && (!prevVisit || ev.first_seen >= prevVisit.slice(0, 10));
+function onsaleInfo(ev) {
+  const now = Date.now();
+  const pre = ev.presale && new Date(ev.presale) > now ? new Date(ev.presale) : null;
+  const pub = ev.onsale && new Date(ev.onsale) > now ? new Date(ev.onsale) : null;
+  const fmt = (d) => d.toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) + (d.getHours() ? `, ${d.getHours()} Uhr` : "");
+  if (pre) return { soon: pre, text: `Vorverkauf ab ${fmt(pre)} (Presale)` };
+  if (pub) return { soon: pub, text: `Vorverkauf ab ${fmt(pub)}` };
+  return null;
+}
+const upcoming = () => state.data.events.filter((e) => new Date(e.end || e.start) >= new Date(Date.now() - 3 * 3600e3) && !e.cancelled);
+
 // ---------- Restkarten ----------
 function resaleLinks(ev) {
   const venue = state.venues[ev.venue] || {};
@@ -185,6 +228,9 @@ function eventCard(ev, sc) {
   if (ev.cancelled) flags.insertAdjacentHTML("beforeend", '<span class="cancel">abgesagt</span>');
   if (ev.sold_out) flags.insertAdjacentHTML("beforeend", '<span class="sold">ausverkauft</span>');
   if (venue.size === "klein") flags.insertAdjacentHTML("beforeend", '<span class="small">kleine Bühne</span>');
+  if (isNew(ev)) flags.insertAdjacentHTML("beforeend", '<span class="new">neu</span>');
+  const os = onsaleInfo(ev);
+  if (os) { const x = document.createElement("span"); x.className = "onsale"; x.textContent = os.text; flags.append(x); }
   const a = node.querySelector(".title a");
   a.textContent = ev.title;
   a.href = ev.url;
@@ -198,7 +244,7 @@ function eventCard(ev, sc) {
   like.classList.toggle("on", r === 1);
   dislike.classList.toggle("on", r === -1);
   save.classList.toggle("on", !!state.profile.saved[ev.id]);
-  save.textContent = state.profile.saved[ev.id] ? "★" : "☆";
+  save.textContent = state.profile.saved[ev.id] ? "Gemerkt" : "Merken";
   like.onclick = () => rate(ev, 1);
   dislike.onclick = () => rate(ev, -1);
   save.onclick = () => toggleSave(ev);
@@ -255,7 +301,7 @@ function renderSaved() {
   badge.hidden = !saved.length; badge.textContent = saved.length;
   const list = document.getElementById("saved-list");
   list.replaceChildren();
-  if (!saved.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt. Tippe ☆ bei einer Veranstaltung.</div>'; return; }
+  if (!saved.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt. Tippe „Merken“ bei einer Veranstaltung.</div>'; return; }
   let lastDay = null;
   saved.forEach((ev) => {
     const card = eventCard(ev, score(ev));
@@ -288,6 +334,7 @@ function renderProfile() {
   triChips(document.getElementById("pref-tags"), ALL_TAGS.map((t) => [t, t]), p.tags);
   const vs = Object.values(state.venues).sort((a, b) => a.name.localeCompare(b.name, "de"));
   triChips(document.getElementById("pref-venues"), vs.map((v) => [v.id, v.name]), p.venues);
+  document.getElementById("pref-name").value = p.name || "";
   document.getElementById("pref-artists").value = p.artists;
   document.getElementById("pref-block").value = p.block;
   const learned = Object.entries(p.learned).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 40);
@@ -331,18 +378,181 @@ async function renderSources() {
 function render() {
   renderDiscover();
   renderSaved();
+  if (document.getElementById("view-home").classList.contains("active")) renderHome();
+  if (document.getElementById("view-ahead").classList.contains("active")) renderAhead();
   if (document.getElementById("view-profile").classList.contains("active")) renderProfile();
+}
+
+// ---------- Startseite ----------
+function miniRow(ev) {
+  const li = document.createElement("li");
+  const d = new Date(ev.start);
+  const t = document.createElement("span"); t.className = "t";
+  t.textContent = ev.has_time ? d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) : DAYS[d.getDay()];
+  const body = document.createElement("a"); body.href = ev.url; body.target = "_blank"; body.rel = "noopener";
+  const b = document.createElement("b"); b.textContent = ev.title;
+  const v = document.createElement("span"); v.textContent = (state.venues[ev.venue] || {}).name || "";
+  body.append(b, v); li.append(t, body);
+  return li;
+}
+
+function topBy(list, n, fn) {
+  return list.map((e) => [fn(e), e]).filter(([s]) => s > -100).sort((a, b) => b[0] - a[0]).slice(0, n).map(([, e]) => e);
+}
+
+function inRange(ev, [a, b]) { const s = new Date(ev.start); return s >= a && s < b; }
+
+function monthBuckets(events) {
+  const now = new Date();
+  const buckets = [];
+  for (let i = 0; i < 12; i++) {
+    const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+    const evs = events.filter((e) => e.start.startsWith(key));
+    if (!evs.length) continue;
+    buckets.push({ key, label: MONTHS[d.getMonth()], year: d.getFullYear(), evs, top: topBy(evs, 1, highlight)[0] });
+  }
+  return buckets;
+}
+
+function renderMonths(container, onPick, active) {
+  container.replaceChildren();
+  for (const m of monthBuckets(upcoming())) {
+    const b = document.createElement("button");
+    b.className = "month" + (m.key === active ? " on" : "");
+    const l = document.createElement("b"); l.textContent = m.label + (m.year !== new Date().getFullYear() ? " " + m.year : "");
+    const c = document.createElement("span"); c.className = "n"; c.textContent = m.evs.length + " Termine";
+    const t = document.createElement("span"); t.className = "mtop"; t.textContent = m.top ? m.top.title : "";
+    b.append(l, c, t);
+    b.onclick = () => onPick(m.key);
+    container.append(b);
+  }
+}
+
+let surprisePool = [];
+function renderSurprise() {
+  const box = document.getElementById("surprise");
+  box.replaceChildren();
+  if (!surprisePool.length) {
+    const [a] = rangeFor("4weeks");
+    const evs = upcoming().filter((e) => new Date(e.start) >= a && new Date(e.start) < addDays(new Date(), 29));
+    surprisePool = topBy(evs, 25, (e) => score(e).s + highlight(e) * 0.3 + Math.random() * 3);
+  }
+  const ev = surprisePool.shift();
+  if (ev) box.append(eventCard(ev, score(ev)));
+  else box.innerHTML = '<p class="sub">Noch keine Daten.</p>';
+}
+
+function rangeFor(r) {
+  const keep = [state.range, state.lastminute];
+  state.range = r; state.lastminute = false;
+  const x = rangeBounds();
+  [state.range, state.lastminute] = keep;
+  return x;
+}
+
+function renderHome() {
+  const name = (state.profile.name || "").trim();
+  document.getElementById("hero-hi").textContent = name ? `Hallo ${name},` : "Hallo,";
+  const up = upcoming();
+  const today = up.filter((e) => inRange(e, rangeFor("today")));
+  const weekend = up.filter((e) => inRange(e, rangeFor("weekend")));
+  const fresh = up.filter((e) => isNew(e));
+  const freshVisit = fresh.filter(isNewSinceVisit);
+  document.getElementById("hero-stats").textContent =
+    `Heute ${today.length} Veranstaltungen in ${state.data.city || "Hamburg"}` + (fresh.length ? ` · ${fresh.length} neu angekündigt` : "");
+
+  const tl = document.getElementById("tonight-list"); tl.replaceChildren();
+  const tonight = today.filter((e) => !e.has_time || new Date(e.start).getHours() >= 17 || new Date(e.start) > new Date());
+  topBy(tonight, 3, (e) => score(e).s + highlight(e) * 0.4).forEach((e) => tl.append(miniRow(e)));
+  if (!tl.children.length) tl.innerHTML = '<li class="empty-mini">Heute ist nichts mehr eingetragen.</li>';
+
+  document.getElementById("weekend-count").textContent = weekend.length;
+  const wt = topBy(weekend, 1, (e) => score(e).s + highlight(e) * 0.4)[0];
+  document.getElementById("weekend-tip").textContent = wt ? `Tipp: ${wt.title}` : "";
+
+  document.getElementById("new-big").textContent = fresh.length;
+  const nt = topBy(fresh, 1, highlight)[0];
+  document.getElementById("new-tip").textContent = nt ? nt.title + " · " + (state.venues[nt.venue]?.name || "")
+    : "Ab dem nächsten täglichen Abruf siehst du hier, was neu dazukommt.";
+  const badge = document.getElementById("new-count");
+  badge.hidden = !freshVisit.length; badge.textContent = freshVisit.length;
+
+  renderMonths(document.getElementById("home-months"), (key) => { show("ahead"); pickMonth(key); });
+  if (!document.getElementById("surprise").children.length) renderSurprise();
+}
+
+// ---------- Vorschau ----------
+let activeMonth = null;
+function pickMonth(key) {
+  activeMonth = key;
+  renderMonths(document.getElementById("ahead-months"), pickMonth, key);
+  const list = document.getElementById("month-list"); list.replaceChildren();
+  const evs = upcoming().filter((e) => e.start.startsWith(key));
+  topBy(evs, 12, highlight).sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => list.append(eventCard(e, score(e))));
+  const all = document.getElementById("month-all");
+  all.hidden = !evs.length;
+  const [y, m] = key.split("-").map(Number);
+  all.textContent = `Alle ${evs.length} Termine im ${MONTHS[m - 1]} anzeigen`;
+  all.onclick = () => { state.range = "month"; state.month = key; syncRangeChips(); show("discover"); renderDiscover(); };
+}
+
+function renderAhead() {
+  const up = upcoming();
+  const fresh = topBy(up.filter((e) => isNew(e)), 40, highlight);
+  const nl = document.getElementById("new-list"); nl.replaceChildren();
+  document.getElementById("new-hint").textContent = fresh.length
+    ? "Neu im Programm aufgetaucht (letzte 30 Tage), die größten Highlights zuerst."
+    : "Der tägliche Abruf merkt sich ab heute, was neu dazukommt. Ab morgen erscheinen hier neue Ankündigungen, etwa große Konzerte oder Premieren in einigen Monaten.";
+  fresh.forEach((e) => nl.append(eventCard(e, score(e))));
+  const ol = document.getElementById("onsale-list"); ol.replaceChildren();
+  const soon = up.map((e) => [onsaleInfo(e), e]).filter(([o]) => o && (o.soon - Date.now()) < 30 * 864e5)
+    .sort((a, b) => a[0].soon - b[0].soon).slice(0, 20);
+  soon.forEach(([, e]) => ol.append(eventCard(e, score(e))));
+  if (!soon.length) ol.innerHTML = '<p class="hint">Gerade keine bekannten Vorverkaufsstarts. Diese Angabe liefern vor allem Ticketmaster und einige Spielstätten.</p>';
+  pickMonth(activeMonth || monthBuckets(up)[0]?.key || "");
+}
+
+function syncRangeChips() {
+  document.querySelectorAll("#range-chips button").forEach((x) => x.classList.toggle("on", x.dataset.range === state.range));
+  document.getElementById("date-pick").parentElement.classList.toggle("on", state.range === "date");
+}
+
+function show(view) {
+  document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x.dataset.view === view));
+  document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + view));
+  if (view === "home") renderHome();
+  if (view === "ahead") renderAhead();
+  if (view === "profile") renderProfile();
+  if (view === "sources") renderSources();
+  if (view === "saved") renderSaved();
+  window.scrollTo(0, 0);
+}
+
+function go(target) {
+  state.lastminute = target === "lastminute";
+  document.getElementById("lastminute").checked = state.lastminute;
+  if (target === "ahead") return show("ahead");
+  state.cat = "all";
+  state.range = { today: "today", lastminute: "today", weekend: "weekend", all: "4weeks" }[target] || "week";
+  document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === "all"));
+  syncRangeChips();
+  state.shown = PAGE;
+  show("discover");
+  renderDiscover();
 }
 
 // ---------- Bedienelemente ----------
 function bind() {
-  document.querySelectorAll(".tab").forEach((t) => t.onclick = () => {
-    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === t));
-    document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + t.dataset.view));
-    if (t.dataset.view === "profile") renderProfile();
-    if (t.dataset.view === "sources") renderSources();
-    if (t.dataset.view === "saved") renderSaved();
+  document.querySelectorAll(".tab").forEach((t) => t.onclick = () => show(t.dataset.view));
+  document.querySelectorAll("[data-go]").forEach((b) => b.onclick = () => go(b.dataset.go));
+  document.querySelectorAll("[data-cat-go]").forEach((b) => b.onclick = () => {
+    state.cat = b.dataset.catGo; state.range = "4weeks"; state.shown = PAGE;
+    document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === state.cat));
+    syncRangeChips(); show("discover"); renderDiscover();
   });
+  document.getElementById("shuffle").onclick = renderSurprise;
+  document.getElementById("pref-name").onchange = (e) => { state.profile.name = e.target.value.trim(); saveProfile(); };
   const rangeChips = document.querySelectorAll("#range-chips button");
   const datePick = document.getElementById("date-pick");
   rangeChips.forEach((b) => b.onclick = () => {

@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div id="splash" aria-hidden="true">
@@ -26,7 +26,9 @@
       <span class="city" id="city">Hamburg</span>
     </div>
     <nav class="tabs" role="tablist">
-      <button class="tab active" data-view="discover">Entdecken</button>
+      <button class="tab active" data-view="home">Start</button>
+      <button class="tab" data-view="discover">Entdecken</button>
+      <button class="tab" data-view="ahead">Vorschau <span id="new-count" class="badge" hidden></span></button>
       <button class="tab" data-view="saved">Merkliste <span id="saved-count" class="badge" hidden></span></button>
       <button class="tab" data-view="profile">Mein Geschmack</button>
       <button class="tab" data-view="sources">Quellen</button>
@@ -35,7 +37,65 @@
 
   <main>
     <!-- Entdecken -->
-    <section id="view-discover" class="view active">
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <p class="hero-hi" id="hero-hi">Hallo,</p>
+        <h1 class="hero-q">wie kann ich dir heute helfen?</h1>
+        <p class="hero-stats" id="hero-stats"></p>
+      </div>
+      <div class="tiles">
+        <article class="tile tile-wide tile-dark" id="tile-tonight">
+          <header><h2>Heute Abend</h2><button class="link" data-go="today">Alle zeigen</button></header>
+          <ol class="mini" id="tonight-list"></ol>
+          <button class="pill" data-go="lastminute">Last Minute &amp; Restkarten</button>
+        </article>
+        <article class="tile" id="tile-weekend">
+          <header><h2>Dieses Wochenende</h2></header>
+          <p class="big" id="weekend-count">–</p>
+          <p class="sub" id="weekend-tip"></p>
+          <button class="link" data-go="weekend">Ansehen</button>
+        </article>
+        <article class="tile tile-accent" id="tile-new">
+          <header><h2>Neu angekündigt</h2></header>
+          <p class="big" id="new-big">–</p>
+          <p class="sub" id="new-tip"></p>
+          <button class="link" data-go="ahead">Zur Vorschau</button>
+        </article>
+        <article class="tile tile-wide" id="tile-surprise">
+          <header><h2>Überrasch mich</h2><button class="link" id="shuffle">Noch ein Tipp</button></header>
+          <div id="surprise"></div>
+        </article>
+        <article class="tile tile-wide" id="tile-what">
+          <header><h2>Was suchst du?</h2></header>
+          <div class="what">
+            <button data-cat-go="musik"><b>Musik</b><span>Konzerte, Clubs, Klassik</span></button>
+            <button data-cat-go="buehne"><b>Bühne</b><span>Theater, Oper, Tanz</span></button>
+            <button data-cat-go="vortrag"><b>Vorträge</b><span>Lesungen, Talks</span></button>
+            <button data-cat-go="comedy"><b>Comedy</b><span>Kabarett, Stand-up</span></button>
+          </div>
+        </article>
+        <article class="tile tile-wide" id="tile-year">
+          <header><h2>Das Jahr im Blick</h2><button class="link" data-go="ahead">Vorschau</button></header>
+          <div class="months" id="home-months"></div>
+        </article>
+      </div>
+      <button class="btn wide" data-go="all">Alles durchsuchen</button>
+    </section>
+
+    <!-- Vorschau / Langfristig -->
+    <section id="view-ahead" class="view">
+      <h2 class="sec">Neu angekündigt</h2>
+      <p class="hint" id="new-hint"></p>
+      <div id="new-list" class="list"></div>
+      <h2 class="sec">Vorverkauf startet bald</h2>
+      <div id="onsale-list" class="list"></div>
+      <h2 class="sec">Highlights nach Monat</h2>
+      <div class="months" id="ahead-months"></div>
+      <div id="month-list" class="list"></div>
+      <button class="btn ghost wide" id="month-all" hidden>Alle Termine in diesem Monat</button>
+    </section>
+
+    <section id="view-discover" class="view">
       <div class="filters">
         <div class="chips" id="range-chips" aria-label="Zeitraum">
           <button data-range="today">Heute</button>
@@ -86,6 +146,7 @@
     <section id="view-profile" class="view">
       <div class="card pad">
         <h2>Mein Geschmack</h2>
+        <label class="name-row">Wie heißt du? <input type="text" id="pref-name" placeholder="Vorname" autocomplete="given-name"></label>
         <p class="hint">Tippe einmal für <b>mag ich</b>, zweimal für <b>mag ich nicht</b>, ein drittes Mal setzt zurück.
           Jedes 👍 und 👎 bei Veranstaltungen verfeinert das Profil automatisch.</p>
         <h3>Kategorien</h3>
@@ -139,7 +200,7 @@
         <div class="actions">
           <button class="act like" title="Gefällt mir">👍</button>
           <button class="act dislike" title="Nicht mein Ding">👎</button>
-          <button class="act save" title="Merken">☆</button>
+          <button class="act save" title="Auf die Merkliste">Merken</button>
           <a class="act tickets" target="_blank" rel="noopener">Tickets</a>
           <span class="resale"></span>
           <span class="match"></span>
@@ -148,6 +209,6 @@
     </article>
   </template>
 
-  <script src="app.js?v=3" type="module"></script>
+  <script src="app.js?v=4" type="module"></script>
 </body>
 </html>

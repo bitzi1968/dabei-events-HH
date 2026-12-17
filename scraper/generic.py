@@ -61,6 +61,17 @@ def _image(value) -> str | None:
     return str(value) if value else None
 
 
+def _onsale(value) -> str | None:
+    """Vorverkaufsstart aus schema.org Offer (availabilityStarts / validFrom)."""
+    offers = value if isinstance(value, list) else [value] if value else []
+    for o in offers:
+        if isinstance(o, dict):
+            v = o.get("availabilityStarts") or o.get("validFrom")
+            if v:
+                return to_iso(parse_iso(str(v)))
+    return None
+
+
 def _offers(value) -> tuple[str | None, str | None, bool]:
     """Gibt (ticket_url, preis, ausverkauft) zurück."""
     if not value:
@@ -119,6 +130,7 @@ def from_jsonld(soup: BeautifulSoup, base_url: str) -> list[dict]:
                 "description": _text(obj.get("description"))[:500],
                 "image": _image(obj.get("image")),
                 "price": price,
+                "onsale": _onsale(obj.get("offers")),
                 "sold_out": sold_out,
                 "cancelled": "cancelled" in status,
                 "performers": [_text(p) for p in performers if isinstance(p, dict)][:8],

@@ -141,6 +141,33 @@ def scrape_venue(venue: dict, fetch: Fetcher) -> tuple[list[dict], str]:
     return events, method or "none"
 
 
+def _iso_or_none(value) -> str | None:
+    dt = parse_iso(value) if value else None
+    return dt.isoformat(timespec="minutes") if dt else None
+
+
+def stamp_first_seen(events: list[dict], prev_payload: dict | None, now: datetime) -> str:
+    """Merkt sich, seit wann ein Event bekannt ist. Gibt das Basisdatum (erster Lauf) zurück."""
+    today = now.date().isoformat()
+    seen, baseline = {}, None
+    if prev_payload:
+        baseline = prev_payload.get("baseline")
+        for e in prev_payload.get("events", []):
+            if e.get("first_seen"):
+                seen[e["id"]] = e["first_seen"]
+                seen.setdefault(_series_key(e), e["first_seen"])
+    if not baseline:
+        baseline = today  # erster Lauf mit Tracking: alles Bekannte zählt nicht als neu
+    for e in events:
+        e["first_seen"] = seen.get(e["id"]) or seen.get(_series_key(e)) or today
+    return baseline
+
+
+def _series_key(e: dict) -> str:
+    # gleiche Vorstellung, die nur leicht verschoben wurde, gilt nicht als neu
+    return f"{e['venue']}|{e['title'].lower()}|{e['start'][:7]}"
+
+
 def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
     out, seen = [], set()
     horizon = now + timedelta(days=540)
@@ -174,6 +201,8 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
             "url": ev.get("url") or venue["url"],
             "ticket_url": ev.get("ticket_url"),
             "price": ev.get("price"),
+            "onsale": _iso_or_none(ev.get("onsale")),
+            "presale": _iso_or_none(ev.get("presale")),
             "sold_out": bool(ev.get("sold_out")),
             "cancelled": bool(ev.get("cancelled")),
             "description": (ev.get("description") or "")[:400] or None,
@@ -229,13 +258,15 @@ def main() -> int:
         venues = [v for v in venues if v["id"] in wanted]
 
     previous = {}
+    prev_payload = None
     prev_file = OUT / "events.json"
     if prev_file.exists():
         try:
-            for ev in json.loads(prev_file.read_text(encoding="utf-8"))["events"]:
+            prev_payload = json.loads(prev_file.read_text(encoding="utf-8"))
+            for ev in prev_payload["events"]:
                 previous.setdefault(ev["venue"], []).append(ev)
         except (json.JSONDecodeError, KeyError):
-            pass
+            prev_payload = None
 
     fetch = Fetcher(offline=args.offline, save=args.save_snapshots)
     now = datetime.now(TZ)
@@ -298,6 +329,7 @@ def main() -> int:
                 all_events += [e for e in evs if e.get("source") != "ticketmaster"]
 
     all_events.sort(key=lambda e: (e["start"], e["title"]))
+    baseline = stamp_first_seen(all_events, prev_payload, now)
     venue_meta = [
         {k: v.get(k) for k in ("id", "name", "url", "categories", "size", "district", "resale")}
         for v in config["venues"]
@@ -308,6 +340,7 @@ def main() -> int:
     payload = {
         "generated": now.isoformat(timespec="minutes"),
         "city": config.get("city", "Hamburg"),
+        "baseline": baseline,
         "venues": venue_meta,
         "events": all_events,
     }
