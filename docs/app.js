@@ -1,0 +1,378 @@
+// dabei · Kultur in Hamburg
+// Reines Frontend ohne Build-Schritt. Profil, Bewertungen und Merkliste liegen im localStorage.
+
+const CAT_LABEL = { musik: "Musik", buehne: "Bühne", vortrag: "Vortrag & Lesung", comedy: "Comedy", party: "Party" };
+const SIZE_LABEL = { gross: "großes Haus", mittel: "Club", klein: "kleine Bühne" };
+const DAYS = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+const ALL_TAGS = ["klassik", "oper", "ballett", "tanz", "jazz", "neue musik", "chor", "weltmusik", "rock", "metal", "punk",
+  "indie", "pop", "singer-songwriter", "folk", "elektronisch", "hiphop", "soul/funk", "blues", "schlager", "musical",
+  "theater", "kabarett", "comedy", "lesung", "vortrag", "diskussion", "wissenschaft", "politik", "kinder", "party", "festival"];
+const STOP = new Set(("und oder der die das den dem des ein eine einer mit von für fur auf aus bei im in am an zu zum zur " +
+  "the and of with feat live tour konzert abend special guest guests support plus vs hamburg 2025 2026 2027 2028").split(" "));
+const PAGE = 150;
+
+const STORE_KEY = "dabei.profile.v1";
+const state = {
+  data: null, venues: {}, range: "week", date: null, cat: "all", q: "", size: "", sort: "match",
+  lastminute: false, hideDisliked: true, shown: PAGE,
+  profile: loadProfile(),
+};
+
+function loadProfile() {
+  const base = { cats: {}, tags: {}, venues: {}, artists: "", block: "", learned: {}, ratings: {}, saved: {} };
+  try { return Object.assign(base, JSON.parse(localStorage.getItem(STORE_KEY) || "{}")); } catch { return base; }
+}
+function saveProfile() { localStorage.setItem(STORE_KEY, JSON.stringify(state.profile)); }
+
+// ---------- Datum & Zeiträume ----------
+const startOfDay = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); return x; };
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+
+function rangeBounds() {
+  const now = new Date();
+  const today = startOfDay(now);
+  const earliest = new Date(now.getTime() - 3 * 3600e3); // laufende Abende noch zeigen
+  if (state.lastminute) return [earliest, addDays(today, 2)];
+  switch (state.range) {
+    case "today": return [earliest, addDays(today, 1)];
+    case "week": { const dow = today.getDay(); const toSun = dow === 0 ? 0 : 7 - dow; return [earliest, addDays(today, toSun + 1)]; }
+    case "weekend": {
+      const dow = today.getDay();
+      if (dow === 5 || dow === 6 || dow === 0) return [earliest, addDays(today, (7 - dow) % 7 + 1)];
+      const fri = addDays(today, 5 - dow);
+      return [fri, addDays(fri, 3)];
+    }
+    case "4weeks": return [earliest, addDays(today, 29)];
+    case "long": return [addDays(today, 29), new Date(8640000000000000)];
+    case "date": { const d = startOfDay(new Date(state.date + "T00:00")); return [d < earliest ? earliest : d, addDays(d, 1)]; }
+  }
+  return [earliest, new Date(8640000000000000)];
+}
+
+// ---------- Geschmack ----------
+const words = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+  .split(/[^a-z0-9äöüß]+/).filter((w) => w.length > 3 && !STOP.has(w) && !/^\d+$/.test(w));
+const keywordList = (s) => (s || "").split(/[,\n;]+/).map((x) => x.trim().toLowerCase()).filter(Boolean);
+
+function eventText(ev) {
+  return [ev.title, ev.subtitle, ev.description, (ev.performers || []).join(" ")].join(" ").toLowerCase();
+}
+
+function score(ev) {
+  const p = state.profile;
+  const text = eventText(ev);
+  let s = 0;
+  const why = [];
+  for (const k of keywordList(p.block)) if (text.includes(k)) return { s: -100, why: ["blockiert: " + k] };
+  const rating = p.ratings[ev.id];
+  if (rating === -1) return { s: -100, why: ["abgelehnt"] };
+  if (rating === 1) { s += 6; why.push("von dir gemocht"); }
+  s += 3 * (p.cats[ev.category] || 0);
+  for (const t of ev.tags) {
+    const v = p.tags[t] || 0;
+    if (v) { s += 2.5 * v; if (v > 0) why.push(t); }
+    s += 0.7 * (p.learned["tag:" + t] || 0);
+  }
+  const vp = p.venues[ev.venue] || 0;
+  if (vp) { s += 2 * vp; if (vp > 0) why.push(state.venues[ev.venue]?.name || ev.venue); }
+  s += 0.5 * (p.learned["venue:" + ev.venue] || 0);
+  s += 0.4 * (p.learned["cat:" + ev.category] || 0);
+  for (const k of keywordList(p.artists)) if (text.includes(k)) { s += 5; why.push(k); }
+  for (const w of new Set(words(ev.title))) s += 0.6 * (p.learned["word:" + w] || 0);
+  return { s, why };
+}
+
+function learn(ev, delta) {
+  const L = state.profile.learned;
+  const bump = (k, d) => { L[k] = Math.max(-5, Math.min(8, (L[k] || 0) + d)); if (L[k] === 0) delete L[k]; };
+  ev.tags.forEach((t) => bump("tag:" + t, delta));
+  bump("venue:" + ev.venue, delta);
+  bump("cat:" + ev.category, delta * 0.5);
+  new Set(words(ev.title)).forEach((w) => bump("word:" + w, delta));
+}
+
+function rate(ev, value) {
+  const p = state.profile;
+  const old = p.ratings[ev.id] || 0;
+  if (old) learn(ev, -old); // alte Bewertung zurücknehmen
+  if (old === value) delete p.ratings[ev.id];
+  else { p.ratings[ev.id] = value; learn(ev, value); }
+  saveProfile();
+  render();
+}
+
+function toggleSave(ev) {
+  const s = state.profile.saved;
+  if (s[ev.id]) delete s[ev.id]; else s[ev.id] = ev;
+  saveProfile();
+  render();
+}
+
+// ---------- Restkarten ----------
+function resaleLinks(ev) {
+  const venue = state.venues[ev.venue] || {};
+  const q = encodeURIComponent(ev.title.slice(0, 80));
+  const links = [];
+  if (venue.resale) links.push(["Ticketbörse", venue.resale]);
+  if (ev.category === "musik" || ev.category === "party" || ev.category === "comedy")
+    links.push(["TicketSwap", `https://www.ticketswap.de/search?query=${q}`]);
+  links.push(["Restkarten suchen", `https://duckduckgo.com/?q=${encodeURIComponent(`${ev.title} ${venue.name || ""} Restkarten`)}`]);
+  return links;
+}
+
+// ---------- Filtern & Rendern ----------
+function filtered() {
+  const [from, to] = rangeBounds();
+  const q = state.q.trim().toLowerCase();
+  const out = [];
+  for (const ev of state.data.events) {
+    const start = new Date(ev.start);
+    const end = ev.end ? new Date(ev.end) : null;
+    const inRange = (start >= from && start < to) || (end && start < to && end >= from && (end - start) < 45 * 864e5 && state.range !== "long");
+    if (!inRange) continue;
+    if (state.cat !== "all" && ev.category !== state.cat) continue;
+    const venue = state.venues[ev.venue] || {};
+    if (state.size && venue.size !== state.size) continue;
+    if (q && !(eventText(ev) + " " + (venue.name || "").toLowerCase() + " " + ev.tags.join(" ")).includes(q)) continue;
+    const sc = score(ev);
+    if (state.hideDisliked && sc.s <= -100) continue;
+    out.push({ ev, sc });
+  }
+  if (state.sort === "match") {
+    // Zeitnahe Termine leicht bevorzugen, damit "Passt zu mir" nicht nur Langfristiges zeigt
+    const now = Date.now();
+    out.sort((a, b) => {
+      const da = (new Date(a.ev.start) - now) / 864e5, db = (new Date(b.ev.start) - now) / 864e5;
+      return (b.sc.s - 0.02 * db) - (a.sc.s - 0.02 * da) || a.ev.start.localeCompare(b.ev.start);
+    });
+  }
+  return out;
+}
+
+function fmtDate(ev) {
+  const d = new Date(ev.start);
+  return {
+    day: DAYS[d.getDay()],
+    date: `${d.getDate()}.${d.getMonth() + 1}.`,
+    time: ev.has_time ? d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) : "",
+  };
+}
+
+function eventCard(ev, sc) {
+  const node = document.getElementById("tpl-event").content.firstElementChild.cloneNode(true);
+  const venue = state.venues[ev.venue] || { name: ev.venue };
+  const f = fmtDate(ev);
+  node.querySelector(".day").textContent = f.day;
+  node.querySelector(".date").textContent = f.date;
+  node.querySelector(".time").textContent = f.time;
+  node.querySelector(".cat").textContent = CAT_LABEL[ev.category] || ev.category;
+  node.querySelector(".venue").textContent = venue.name + (venue.district ? " · " + venue.district : "");
+  const flags = node.querySelector(".flags");
+  if (ev.cancelled) flags.insertAdjacentHTML("beforeend", '<span class="cancel">abgesagt</span>');
+  if (ev.sold_out) flags.insertAdjacentHTML("beforeend", '<span class="sold">ausverkauft</span>');
+  if (venue.size === "klein") flags.insertAdjacentHTML("beforeend", '<span class="small">kleine Bühne</span>');
+  const a = node.querySelector(".title a");
+  a.textContent = ev.title;
+  a.href = ev.url;
+  node.querySelector(".desc").textContent = ev.subtitle || ev.description || "";
+  const tags = node.querySelector(".tags");
+  ev.tags.slice(0, 5).forEach((t) => { const s = document.createElement("span"); s.textContent = t; tags.append(s); });
+  if (ev.price) { const s = document.createElement("span"); s.textContent = ev.price; tags.append(s); }
+
+  const r = state.profile.ratings[ev.id];
+  const like = node.querySelector(".like"), dislike = node.querySelector(".dislike"), save = node.querySelector(".save");
+  like.classList.toggle("on", r === 1);
+  dislike.classList.toggle("on", r === -1);
+  save.classList.toggle("on", !!state.profile.saved[ev.id]);
+  save.textContent = state.profile.saved[ev.id] ? "★" : "☆";
+  like.onclick = () => rate(ev, 1);
+  dislike.onclick = () => rate(ev, -1);
+  save.onclick = () => toggleSave(ev);
+  const tix = node.querySelector(".tickets");
+  tix.href = ev.ticket_url || ev.url;
+  const soon = new Date(ev.start) - Date.now() < 2 * 864e5;
+  if (ev.sold_out || (state.lastminute && soon)) {
+    const box = node.querySelector(".resale");
+    for (const [label, href] of resaleLinks(ev)) {
+      const l = document.createElement("a"); l.href = href; l.target = "_blank"; l.rel = "noopener"; l.textContent = label; box.append(l);
+    }
+  }
+  if (sc) {
+    if (sc.s <= -100) node.classList.add("disliked");
+    else if (sc.s >= 4) node.querySelector(".match").textContent = "passt gut" + (sc.why.length ? ": " + sc.why.slice(0, 2).join(", ") : "");
+    else if (sc.s >= 2) node.querySelector(".match").textContent = "könnte passen";
+  }
+  return node;
+}
+
+function renderDiscover() {
+  const list = document.getElementById("list");
+  list.replaceChildren();
+  const items = filtered();
+  const venuesWithHits = new Set(items.map((i) => i.ev.venue)).size;
+  document.getElementById("summary").textContent =
+    `${items.length} Veranstaltungen an ${venuesWithHits} Orten` + (state.data.generated ? ` · Stand ${new Date(state.data.generated).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })}` : "");
+  if (!items.length) {
+    list.innerHTML = '<div class="empty">Nichts gefunden. Probier einen anderen Zeitraum oder eine andere Kategorie.</div>';
+    return;
+  }
+  const frag = document.createDocumentFragment();
+  items.slice(0, state.shown).forEach(({ ev, sc }) => frag.append(eventCard(ev, sc)));
+  list.append(frag);
+  if (items.length > state.shown) {
+    const more = document.createElement("button");
+    more.className = "btn ghost"; more.textContent = `Weitere ${Math.min(PAGE, items.length - state.shown)} anzeigen`;
+    more.onclick = () => { state.shown += PAGE; renderDiscover(); };
+    list.append(more);
+  }
+}
+
+function renderSaved() {
+  const saved = Object.values(state.profile.saved).sort((a, b) => a.start.localeCompare(b.start));
+  const badge = document.getElementById("saved-count");
+  badge.hidden = !saved.length; badge.textContent = saved.length;
+  const list = document.getElementById("saved-list");
+  list.replaceChildren();
+  if (!saved.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt. Tippe ☆ bei einer Veranstaltung.</div>'; return; }
+  saved.forEach((ev) => list.append(eventCard(ev, score(ev))));
+}
+
+function triChips(container, entries, store) {
+  container.replaceChildren();
+  for (const [key, label] of entries) {
+    const b = document.createElement("button");
+    const v = store[key] || 0;
+    b.textContent = label;
+    if (v > 0) b.className = "like"; else if (v < 0) b.className = "dislike";
+    b.onclick = () => {
+      const next = v === 0 ? 1 : v === 1 ? -1 : 0;
+      if (next) store[key] = next; else delete store[key];
+      saveProfile(); renderProfile();
+    };
+    container.append(b);
+  }
+}
+
+function renderProfile() {
+  const p = state.profile;
+  triChips(document.getElementById("pref-cats"), Object.entries(CAT_LABEL), p.cats);
+  triChips(document.getElementById("pref-tags"), ALL_TAGS.map((t) => [t, t]), p.tags);
+  const vs = Object.values(state.venues).sort((a, b) => a.name.localeCompare(b.name, "de"));
+  triChips(document.getElementById("pref-venues"), vs.map((v) => [v.id, v.name]), p.venues);
+  document.getElementById("pref-artists").value = p.artists;
+  document.getElementById("pref-block").value = p.block;
+  const learned = Object.entries(p.learned).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 40);
+  const box = document.getElementById("learned");
+  box.replaceChildren();
+  if (!learned.length) box.innerHTML = '<span>Noch nichts. Bewerte ein paar Veranstaltungen mit 👍 oder 👎.</span>';
+  for (const [k, v] of learned) {
+    const [kind, name] = k.split(":");
+    const s = document.createElement("span");
+    s.className = v > 0 ? "pos" : "neg";
+    s.textContent = `${v > 0 ? "+" : ""}${Math.round(v * 10) / 10} ${kind === "venue" ? state.venues[name]?.name || name : name}`;
+    box.append(s);
+  }
+}
+
+async function renderSources() {
+  const box = document.getElementById("sources");
+  let status = null;
+  try { status = await (await fetch("data/status.json", { cache: "no-cache" })).json(); } catch { /* noch keine Daten */ }
+  const byVenue = Object.fromEntries((status?.venues || []).map((s) => [s.venue, s]));
+  document.getElementById("sources-info").textContent =
+    `${Object.keys(state.venues).length} Spielstätten werden täglich abgefragt` + (status ? `, zuletzt ${new Date(status.generated).toLocaleString("de-DE")}.` : ".");
+  box.replaceChildren();
+  for (const v of Object.values(state.venues).sort((a, b) => a.name.localeCompare(b.name, "de"))) {
+    const s = byVenue[v.id];
+    const row = document.createElement("div");
+    row.className = "card src" + (!s || !s.count ? " bad" : "");
+    row.innerHTML = `<div><a class="n" target="_blank" rel="noopener"></a><div class="m"></div></div><div class="m"></div><div class="n"></div>`;
+    const a = row.querySelector("a"); a.href = v.url; a.textContent = v.name;
+    row.querySelector(".m").textContent = `${SIZE_LABEL[v.size] || ""} · ${v.district || ""}`;
+    row.children[1].textContent = s ? (s.error ? "Fehler" : s.kept_previous ? "alte Daten" : s.method) : "–";
+    row.children[2].textContent = s ? s.count : "–";
+    box.append(row);
+  }
+}
+
+function render() {
+  renderDiscover();
+  renderSaved();
+  if (document.getElementById("view-profile").classList.contains("active")) renderProfile();
+}
+
+// ---------- Bedienelemente ----------
+function bind() {
+  document.querySelectorAll(".tab").forEach((t) => t.onclick = () => {
+    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === t));
+    document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + t.dataset.view));
+    if (t.dataset.view === "profile") renderProfile();
+    if (t.dataset.view === "sources") renderSources();
+    if (t.dataset.view === "saved") renderSaved();
+  });
+  const rangeChips = document.querySelectorAll("#range-chips button");
+  const datePick = document.getElementById("date-pick");
+  rangeChips.forEach((b) => b.onclick = () => {
+    state.range = b.dataset.range; state.shown = PAGE; datePick.value = "";
+    rangeChips.forEach((x) => x.classList.toggle("on", x === b));
+    datePick.parentElement.classList.remove("on");
+    renderDiscover();
+  });
+  datePick.onchange = () => {
+    if (!datePick.value) return;
+    state.range = "date"; state.date = datePick.value; state.shown = PAGE;
+    rangeChips.forEach((x) => x.classList.remove("on"));
+    datePick.parentElement.classList.add("on");
+    renderDiscover();
+  };
+  document.querySelectorAll("#cat-chips button").forEach((b, _, all) => b.onclick = () => {
+    state.cat = b.dataset.cat; state.shown = PAGE;
+    all.forEach((x) => x.classList.toggle("on", x === b));
+    renderDiscover();
+  });
+  let t;
+  document.getElementById("q").oninput = (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; state.shown = PAGE; renderDiscover(); }, 150); };
+  document.getElementById("size").onchange = (e) => { state.size = e.target.value; renderDiscover(); };
+  document.getElementById("sort").onchange = (e) => { state.sort = e.target.value; renderDiscover(); };
+  document.getElementById("lastminute").onchange = (e) => { state.lastminute = e.target.checked; renderDiscover(); };
+  document.getElementById("hide-disliked").onchange = (e) => { state.hideDisliked = e.target.checked; renderDiscover(); };
+  document.getElementById("pref-artists").onchange = (e) => { state.profile.artists = e.target.value; saveProfile(); renderDiscover(); };
+  document.getElementById("pref-block").onchange = (e) => { state.profile.block = e.target.value; saveProfile(); renderDiscover(); };
+  document.getElementById("export").onclick = () => {
+    const blob = new Blob([JSON.stringify(state.profile, null, 2)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "dabei-profil.json"; a.click();
+  };
+  document.getElementById("import").onchange = async (e) => {
+    const file = e.target.files[0]; if (!file) return;
+    try { state.profile = Object.assign(loadProfile(), JSON.parse(await file.text())); saveProfile(); render(); renderProfile(); }
+    catch { alert("Datei konnte nicht gelesen werden."); }
+  };
+  document.getElementById("reset").onclick = () => {
+    if (!confirm("Profil, Bewertungen und Merkliste wirklich löschen?")) return;
+    localStorage.removeItem(STORE_KEY); state.profile = loadProfile(); render(); renderProfile();
+  };
+}
+
+async function init() {
+  bind();
+  try {
+    const res = await fetch("data/events.json", { cache: "no-cache" });
+    state.data = await res.json();
+  } catch {
+    state.data = { events: [], venues: [] };
+    document.getElementById("summary").textContent = "Noch keine Daten. Der tägliche Abruf hat noch nicht stattgefunden.";
+  }
+  state.venues = Object.fromEntries((state.data.venues || []).map((v) => [v.id, v]));
+  document.getElementById("city").textContent = state.data.city || "Hamburg";
+  // Merkliste mit aktuellen Daten auffrischen und Vergangenes entfernen
+  const cutoff = Date.now() - 6 * 3600e3;
+  const byId = Object.fromEntries(state.data.events.map((e) => [e.id, e]));
+  for (const id of Object.keys(state.profile.saved)) {
+    if (byId[id]) state.profile.saved[id] = byId[id];
+    else if (new Date(state.profile.saved[id].start) < cutoff) delete state.profile.saved[id];
+  }
+  saveProfile();
+  render();
+}
+
+init();

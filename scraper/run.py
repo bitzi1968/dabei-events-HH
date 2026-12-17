@@ -1,0 +1,231 @@
+#!/usr/bin/env python3
+"""Sammelt Veranstaltungen aller Spielstätten aus venues.yaml.
+
+Aufruf:
+  python scraper/run.py                      # alles live abfragen
+  python scraper/run.py --only knust,logo    # nur bestimmte Spielstätten
+  python scraper/run.py --save-snapshots     # HTML zusätzlich in debug/snapshots ablegen
+  python scraper/run.py --offline            # aus debug/snapshots lesen (zum Entwickeln)
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import importlib
+import json
+import re
+import sys
+import time
+import traceback
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import requests
+import yaml
+from bs4 import BeautifulSoup
+
+sys.path.insert(0, str(Path(__file__).parent))
+
+import generic  # noqa: E402
+import heuristic  # noqa: E402
+from categorize import categorize  # noqa: E402
+from dates import TZ, parse_iso  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "docs" / "data"
+SNAP = ROOT / "debug" / "snapshots"
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
+
+
+class Fetcher:
+    def __init__(self, offline: bool, save: bool):
+        self.offline = offline
+        self.save = save
+        self.session = requests.Session()
+        self.session.headers.update({"User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"})
+
+    @staticmethod
+    def _snap_name(url: str) -> Path:
+        slug = re.sub(r"[^a-zA-Z0-9]+", "_", url.split("://", 1)[-1])[:120]
+        return SNAP / f"{slug}.html"
+
+    def get(self, url: str) -> str:
+        path = self._snap_name(url)
+        if self.offline:
+            if not path.exists():
+                raise FileNotFoundError(f"kein Snapshot für {url}")
+            return path.read_text(encoding="utf-8", errors="replace")
+        last_err = None
+        for attempt in range(3):
+            try:
+                r = self.session.get(url, timeout=30)
+                r.raise_for_status()
+                if not r.encoding or r.encoding.lower() == "iso-8859-1":
+                    r.encoding = r.apparent_encoding
+                text = r.text
+                if self.save:
+                    SNAP.mkdir(parents=True, exist_ok=True)
+                    path.write_text(text, encoding="utf-8")
+                time.sleep(1)  # höflich bleiben
+                return text
+            except requests.RequestException as e:
+                last_err = e
+                time.sleep(2 * (attempt + 1))
+        raise last_err
+
+
+def scrape_venue(venue: dict, fetch: Fetcher) -> tuple[list[dict], str]:
+    """Gibt (events, methode) zurück."""
+    if venue.get("adapter"):
+        mod = importlib.import_module(f"adapters.{venue['adapter']}")
+        return mod.scrape(venue, fetch), f"adapter:{venue['adapter']}"
+
+    events, method = [], ""
+    for url in venue["program"]:
+        page = fetch.get(url)
+        soup = BeautifulSoup(page, "lxml")
+        found = generic.from_jsonld(soup, url)
+        if found:
+            events += found
+            method = "jsonld"
+            continue
+        found = generic.from_microdata(soup, url)
+        if found:
+            events += found
+            method = "microdata"
+            continue
+        for ical in generic.find_ical_links(soup, url)[:2]:
+            try:
+                found = generic.from_ical(fetch.get(ical), url)
+            except Exception:  # noqa: BLE001
+                found = []
+            if found:
+                events += found
+                method = "ical"
+                break
+        if found:
+            continue
+        found = heuristic.extract(soup, url)
+        if found:
+            events += found
+            method = "heuristic"
+    return events, method or "none"
+
+
+def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
+    out, seen = [], set()
+    horizon = now + timedelta(days=540)
+    for ev in raw:
+        title = (ev.get("title") or "").strip()
+        start = parse_iso(ev.get("start") or "")
+        if not title or not start:
+            continue
+        end = parse_iso(ev.get("end") or "") if ev.get("end") else None
+        # Laufende Mehrtages-Events behalten, vergangene verwerfen
+        if (end or start + timedelta(hours=4)) < now or start > horizon:
+            continue
+        key = (title.lower(), start.isoformat())
+        if key in seen:
+            continue
+        seen.add(key)
+        category, tags = categorize(ev, venue)
+        ev_id = hashlib.sha1(f"{venue['id']}|{start.isoformat()}|{title.lower()}".encode()).hexdigest()[:12]
+        out.append({
+            "id": ev_id,
+            "title": title,
+            "subtitle": ev.get("subtitle") or None,
+            "venue": venue["id"],
+            "start": start.isoformat(timespec="minutes"),
+            "end": end.isoformat(timespec="minutes") if end else None,
+            "has_time": not (start.hour == 0 and start.minute == 0),
+            "category": category,
+            "tags": tags,
+            "url": ev.get("url") or venue["url"],
+            "ticket_url": ev.get("ticket_url"),
+            "price": ev.get("price"),
+            "sold_out": bool(ev.get("sold_out")),
+            "cancelled": bool(ev.get("cancelled")),
+            "description": (ev.get("description") or "")[:400] or None,
+            "image": ev.get("image"),
+            "performers": ev.get("performers") or [],
+        })
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", help="Komma-getrennte Venue-IDs")
+    ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--save-snapshots", action="store_true")
+    args = ap.parse_args()
+
+    config = yaml.safe_load((ROOT / "scraper" / "venues.yaml").read_text(encoding="utf-8"))
+    venues = [v for v in config["venues"] if v.get("enabled", True)]
+    if args.only:
+        wanted = set(args.only.split(","))
+        venues = [v for v in venues if v["id"] in wanted]
+
+    previous = {}
+    prev_file = OUT / "events.json"
+    if prev_file.exists():
+        try:
+            for ev in json.loads(prev_file.read_text(encoding="utf-8"))["events"]:
+                previous.setdefault(ev["venue"], []).append(ev)
+        except (json.JSONDecodeError, KeyError):
+            pass
+
+    fetch = Fetcher(offline=args.offline, save=args.save_snapshots)
+    now = datetime.now(TZ)
+    all_events, status = [], []
+    for venue in venues:
+        t0 = time.time()
+        try:
+            raw, method = scrape_venue(venue, fetch)
+            events = normalize(raw, venue, now)
+            error = None
+        except Exception as e:  # noqa: BLE001
+            events, method, error = [], "error", f"{type(e).__name__}: {e}"
+            traceback.print_exc()
+        kept_old = False
+        if not events and previous.get(venue["id"]):
+            # Bei Fehlern alte (noch nicht vergangene) Daten behalten
+            events = [e for e in previous[venue["id"]] if parse_iso(e["start"]) >= now - timedelta(hours=4)]
+            kept_old = bool(events)
+        all_events += events
+        status.append({
+            "venue": venue["id"], "method": method, "count": len(events),
+            "error": error, "kept_previous": kept_old, "seconds": round(time.time() - t0, 1),
+        })
+        flag = "OK " if events and not kept_old else "-- "
+        print(f"{flag}{venue['id']:<22} {method:<18} {len(events):>4} events" + (f"  [{error}]" if error else ""), flush=True)
+
+    if args.only and prev_file.exists():
+        # Teil-Lauf: andere Spielstätten aus der alten Datei übernehmen
+        done = {v["id"] for v in venues}
+        for vid, evs in previous.items():
+            if vid not in done:
+                all_events += evs
+
+    all_events.sort(key=lambda e: (e["start"], e["title"]))
+    venue_meta = [
+        {k: v.get(k) for k in ("id", "name", "url", "categories", "size", "district", "resale")}
+        for v in config["venues"]
+    ]
+    OUT.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "generated": now.isoformat(timespec="minutes"),
+        "city": config.get("city", "Hamburg"),
+        "venues": venue_meta,
+        "events": all_events,
+    }
+    (OUT / "events.json").write_text(json.dumps(payload, ensure_ascii=False, indent=0), encoding="utf-8")
+    (OUT / "status.json").write_text(json.dumps({"generated": payload["generated"], "venues": status},
+                                                ensure_ascii=False, indent=1), encoding="utf-8")
+    ok = sum(1 for s in status if s["count"])
+    print(f"\n{len(all_events)} Events aus {ok}/{len(status)} Spielstätten.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

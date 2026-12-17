@@ -1,0 +1,231 @@
+<html lang="en">
+<head profile="http://gmpg.org/xfn/11">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Golem.kr</title>
+  <link rel="stylesheet" href="/wp-content/themes/golem/style.css" type="text/css" media="screen">
+  
+  
+  <link rel="archives" title="November 2015" href="/?m=201511">
+  <link rel="archives" title="Oktober 2015" href="/?m=201510">
+  <link rel="archives" title="September 2015" href="/?m=201509">
+  <link rel="archives" title="August 2015" href="/?m=201508">
+  <link rel="archives" title="Juni 2015" href="/?m=201506">
+  <link rel="archives" title="Mai 2015" href="/?m=201505">
+  <link rel="archives" title="April 2015" href="/?m=201504">
+  <link rel="archives" title="März 2015" href="/?m=201503">
+  <link rel="archives" title="Februar 2015" href="/?m=201502">
+  <link rel="archives" title="Januar 2015" href="/?m=201501">
+  <link rel="archives" title="Dezember 2014" href="/?m=201412">
+  <link rel="archives" title="November 2014" href="/?m=201411">
+  <link rel="archives" title="Oktober 2014" href="/?m=201410">
+  <link rel="archives" title="September 2014" href="/?m=201409">
+  <link rel="archives" title="August 2014" href="/?m=201408">
+  <link rel="archives" title="Juli 2014" href="/?m=201407">
+  <link rel="archives" title="Juni 2014" href="/?m=201406">
+  <link rel="archives" title="Mai 2014" href="/?m=201405">
+  <link rel="archives" title="April 2014" href="/?m=201404">
+  <link rel="archives" title="März 2014" href="/?m=201403">
+  <link rel="archives" title="Februar 2014" href="/?m=201402">
+  <link rel="archives" title="Januar 2014" href="/?m=201401">
+  <link rel="archives" title="Dezember 2013" href="/?m=201312">
+  <link rel="archives" title="November 2013" href="/?m=201311">
+  <link rel="archives" title="Oktober 2013" href="/?m=201310">
+  <link rel="archives" title="September 2013" href="/?m=201309">
+  <link rel="archives" title="August 2013" href="/?m=201308">
+  <link rel="archives" title="Juli 2013" href="/?m=201307">
+  <link rel="archives" title="Juni 2013" href="/?m=201306">
+  <link rel="archives" title="Mai 2013" href="/?m=201305">
+  <link rel="archives" title="April 2013" href="/?m=201304">
+  <link rel="archives" title="März 2013" href="/?m=201303">
+  <link rel="archives" title="Februar 2013" href="/?m=201302">
+  <link rel="archives" title="Januar 2013" href="/?m=201301">
+  <link rel="archives" title="Dezember 2012" href="/?m=201212">
+  <link rel="archives" title="November 2012" href="/?m=201211">
+  <link rel="archives" title="Oktober 2012" href="/?m=201210">
+  <link rel="archives" title="September 2012" href="/?m=201209">
+  <link rel="archives" title="August 2012" href="/?m=201208">
+  <link rel="archives" title="Juli 2012" href="/?m=201207">
+  <link rel="archives" title="Juni 2012" href="/?m=201206">
+  <link rel="archives" title="Mai 2012" href="/?m=201205">
+  <link rel="archives" title="April 2012" href="/?m=201204">
+  <link rel="archives" title="März 2012" href="/?m=201203">
+  <link rel="archives" title="Februar 2012" href="/?m=201202">
+  <link rel="archives" title="Januar 2012" href="/?m=201201">
+  <link rel="archives" title="Dezember 2011" href="/?m=201112">
+  <link rel="archives" title="November 2011" href="/?m=201111">
+  <link rel="archives" title="Oktober 2011" href="/?m=201110">
+  <link rel="archives" title="September 2011" href="/?m=201109">
+  <link rel="archives" title="August 2011" href="/?m=201108">
+  <link rel="archives" title="Juli 2011" href="/?m=201107">
+  <link rel="archives" title="Juni 2011" href="/?m=201106">
+  <link rel="archives" title="Mai 2011" href="/?m=201105">
+  <link rel="archives" title="April 2011" href="/?m=201104">
+  <script type="text/javascript" src="/wp-includes/js/l10n.js?ver=20101110"></script>
+  <script type="text/javascript" src="/wp-includes/js/jquery/jquery.js?ver=1.4.4"></script>
+  
+  <link rel="index" title="Golem.kr" href="/">
+  <link rel="prev" title="Kontakt" href="/?page_id=6">
+  <link rel="next" title="Informatives" href="/?page_id=2005">
+  <link rel="canonical" href="/">
+  <link href="/wp-content/plugins/yphplista/yphplista.css" rel="stylesheet" type="text/css">
+  <script type="text/javascript">
+  //<![CDATA[
+
+  var $j_p = jQuery.noConflict();
+  $j_p(function(){
+
+                                                                
+  $j_p("#yphp_submit").click(function(){
+
+                                                                        //set the button up
+                                                                        $j_p('#yphp_submit').val('Submitting...');
+                                                                        
+                                                                        //Retrieve the contents of the textarea (the content)
+                                                                        var signup_email = $j_p("#yphp_email").val();
+                                                                        var signup_url = $j_p("#yphp_subscribeurl").val();
+                                                                        var signup_listname = $j_p("#yphp_listname").val();
+                                                                        var signup_listnum = $j_p("#yphp_listnum").val();
+                                                                        var signup_htmlemail = $j_p("#yphp_htmlemail").val();
+                                                                        var list_params = "";
+
+                                                                        //Build the paramy of lists
+                                                                        $j_p('.yphp_multlists').each(function(index) {
+                                                                                 list_params = list_params + "&list[" + $j_p(this).val() + "]=signup";
+                                                                          }); 
+                                                                          
+                                                                        
+                                                                        //Build the URL that we will send
+                                                                        var url_paramies = "test=1&formSubmitted=1&pommo_signup=true&Email=" + escape(signup_email);
+
+                                                                        //Use jQuery's ajax function to send it
+                                                                         $j_p.ajax({
+                                                                           type: "POST",
+                                                                           url: "https://golem.kr/newsletter/process.php",
+                                                                           data: url_paramies,
+                                                                           success: function(){
+                                                                                        $j_p("#yphp_newsletterform").before($j_p("<p id='yphplista_success' class='yphplista_resultmsg'>Thanks for signing up for our newsletter, <i>" + signup_email + "<\/i>!  Please check your email to confirm your signup.<\/p>").fadeIn("slow"));
+                                                                                        $j_p('.submission-elements').fadeOut("slow");
+                                                                           },                                      
+                                                                           error: function(){
+                                                                                        $j_p("#yphp_newsletterform").before($j_p("<p id='yphplista_failure' class='yphplista_resultmsg'>Sorry, we couldn't add your address.  Please try again or contact the system administrator, <i>" + signup_email + "<\/i>!  Please check your email to confirm your signup.<\/p>").fadeIn("slow"));
+                                                                           }
+                                                                         });
+                                                                        
+                                                                        jQuery("#yphp_email").css({ "border-color" : "#FFF" });
+
+                                                                        //We return false so when the button is clicked, it doesn't follow the action
+                                                                        return false;
+
+                                                                });});
+        //]]>
+  <!--
+        function yphp_clearDefault(myelement) {
+                                                                                        if (myelement.defaultValue==myelement.value) myelement.value = "";
+                                                                                } 
+                                                                                // -->
+  </script>
+</head>
+<body>
+<div id="page">
+<div id="header">
+<div id="blogname"></div>
+</div>
+<div id="wrapper">
+<div id="sidebar"><a href="/"><img src="/wp-content/themes/golem/images/golem_small.jpg" border="0"></a><br><a href="/casino-buitenland">casino sites buitenland</a><br>
+<div class="sidelist">
+<ul>
+<li id="linkcat-4" class="linkcat">
+<h2>PROKLAMATIONEN</h2>
+<ul class="xoxo blogroll">
+<li><a href="/?p=3210">Buch: DAS ENDE DER ENTHALTSAMKEIT – Über Bars, Cocktails, Selbstermächtigung und die Schönheit des Niedergangs</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="sidelist">
+<ul>
+<li id="linkcat-7" class="linkcat">
+<h2>BIBLIOTHEK</h2>
+<ul class="xoxo blogroll">
+<li><a href="/?page_id=6066">REZEPTE – Für Geist und Leber</a></li>
+<li><a href="/?page_id=2012">ORATORIUM – Für die Ohren</a></li>
+<li><a href="/?page_id=2014">SYMPOSIUM – Fürs Gehirn</a></li>
+<li><a href="/?p=5767">EL KINO</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="sidelist">
+<ul>
+<li id="linkcat-5" class="linkcat">
+<h2>CALENDARIUM</h2>
+<ul class="xoxo blogroll">
+<li><a href="/?p=5606">Donnerstag, 26. Juni 2014 // Konzert: MONA MUR – Songs from a black room</a></li>
+<li><a href="/?p=5610">Freitag, 27. Juni 2014 // Konzert: SCHNIPO SCHRANKE</a></li>
+<li><a href="/?p=5673">Freitag, 27. Juni 2014 // Bar: LES PARADIS ARTIFICIELS mit BLOCK BARLEY &amp; AUTOMART</a></li>
+<li><a href="/?p=5640">Freitag, 27. Juni 2014 // Krypta: CREDIT 00, SNEAKER &amp; NPNK</a></li>
+<li><a href="/?p=5711">Samtag, 28. Juni 2014 // Bar: GEHEIMNISSE DES LEBENS mit KATJA RUGE</a></li>
+<li><a href="/?p=5614">Samtag, 28. Juni 2014 // Krypta: BORIS DLUGOSCH &amp; CONSTANTIN GROLL</a></li>
+<li><a href="/?p=5687">Dienstag, 01. Juli 2014 // FAT JAZZ mit dem FIETE FELSCH QUARTETT</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="sidelist">
+<h2>Informatives</h2>
+<ul>
+<li class="page_item page-item-4"><a href="/?page_id=4" title="Impressum">Impressum</a></li>
+<li class="page_item page-item-6"><a href="/?page_id=6" title="Kontakt">Kontakt</a></li>
+</ul>
+</div>
+<div class="sidelist">
+<h2>Suche</h2>
+<ul>
+<li><form method="get" class="searchform" action="/index.php">
+<div></div>
+</form></li>
+</ul>
+</div>
+</div>
+<div id="content">
+<div class="post">
+<h1 id="post-33"></h1>
+<div class="entrytext">
+<p style="text-align: center;">„<em>Ich würde niemals Mitglied eines Klubs werden,</em> <em>der bereit wäre, jemanden wie mich aufzunehmen.“ (Groucho Marx)</em></p>
+<h3 style="text-align: center;"><span style="color: #ffffff;"><strong>Golem – a place for serious drinking and serious conversation</strong></span></h3>
+<p style="text-align: center;">Hochverehrte Gäste!</p>
+<p style="text-align: center;">Bitte. Kommen Sie näher.</p>
+<p style="text-align: center;">Unser Etablissement heißt Golem. Es beheimatet Abends eine Bar und des Nachts zusätzlich noch andere Unwägbarkeiten.</p>
+<p style="text-align: center;">Wir sind Mittwoch bis Samstag ab 20.00 Uhr geöffnet. Und darüber hinaus, wenn es einen triftigen Grund gibt.</p>
+<p style="text-align: center;">Es geht bis in die Puppen.</p>
+<p style="text-align: center;">Der Golem ist ein Ort des gepflegten Besäufnisses und des ernsthaften Gesprächs. Hie- und da haben wir neben dem regulären Barbetrieb Darbietungen, die man links im Calendarium anschauen kann.</p>
+<p><a href="/wp-content/uploads/2011/04/Boranez-sw.jpg"><img class="alignnone size-large wp-image-2032" title="Boranez-sw" src="/wp-content/uploads/2011/04/Boranez-sw-1024x727.jpg" alt="" width="500" height="356"></a></p>
+<p style="text-align: center;"> </p>
+<p></p>
+<p style="text-align: center;">Wir bieten sehr gute Spirituosen in gekonnter Zubereitung an. Von der klassischen Barkultur haben wir unsere Cocktailkniffe abgeschaut. Ein exzellenter Champagner Cocktail verträgt sich bei uns mit einem Astra oder einem Glas Leitungswasser. Der postulierten Harmlosigkeit des gesellschaftlich propagierten Dauerkonsums setzen wir die zerstörerische Ambivalenz der erhabenen Substanzen entgegen.</p>
+<p style="text-align: center;">Wir erlauben uns einen Ort der stilvollen Andacht zu betreiben. Dabei kann es um unsere hervorragenden Alkoholika, um Literatur und Musik gehen, um Politik, Film, Rekreation, um Inkarnation, Ejakulation oder Albernheit. Und das Eine darf jeweils vom Anderen befördert werden. Es darf.</p>
+<p style="text-align: center;">Was hier passiert verbergen wir nach draußen hinter einem dunklen Vorhang.</p>
+<p style="text-align: center;">Wir sind immer auch ein lärmend stiller Ort. Und unsere verwunschene Bücherwand und das Klavier bergen Geheimnisse. Vielleicht ist darin ein Orgon-Energie-Akkumulator versteckt? Wir wissen von nichts: Wie Sie sicherlich verstehen werden!</p>
+<p style="text-align: justify;">Golem und die Mainpost präsentieren alle <a href="https://www.mainpost.de/paysafecard-casinos/">Paysafecard-Casinos</a> in Deutschland!<br><br></p>
+<h3 style="text-align: left;"><span style="color: #ffffff;"><strong><br>Latest Posts:</strong></span></h3>
+<div>
+<ul id="1227842361296937017"><li><a href="/auswahl-aus-10-internationalen-webseiten-online-casinos-ohne-oasis-vergleich-test-bezuglich-auszahlungsquote">Auswahl aus 10 internationalen Webseiten  Online Casinos ohne OASIS Vergleich Test bezüglich Auszahlungsquote</a> - 2026-10-23</li><li><a href="/casino-buitenland">Online casino buitenland 2026 – gids, bonussen &amp; betalingen</a> - 2025-12-30</li><li><a href="/how-to-keep-pizza-warm-for-parties">How To Keep Pizza Warm For Parties</a> - 2025-11-11</li><li><a href="/how-to-make-party-private-in-fortnite">How To Make Party Private In Fortnite</a> - 2025-11-11</li><li><a href="/pink-concerts-2025-setlist-hopes-and-predictions">Pink Concerts 2025: Setlist Hopes And Predictions</a> - 2025-11-11</li><li><a href="/antonia-gentry-highlights-movies-and-tv-breakouts">Antonia Gentry Highlights: Movies And TV Breakouts</a> - 2025-11-06</li><li><a href="/netflix-party-guide-virtual-watch-night-playbook">Netflix Party Guide: Virtual Watch Night Playbook</a> - 2025-11-06</li><li><a href="/hallmark-christmas-movies-comfort-watch-favorites">Hallmark Christmas Movies: Comfort-Watch Favorites</a> - 2025-11-05</li></ul>
+</div>
+<p style="text-align: justify;"> <br><br><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8ce1edfee7e9f8e5e2ebcceae0e9e1fce0e3f5e1e9e2f8e0edfbeee0e3eba2efe3e1">[email&#160;protected]</a></p>
+<p style="text-align: justify;"> </p>
+</div>
+</div>
+</div>
+</div>
+<br class="clear">
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+    //<![CDATA[
+
+    var pkBaseURL = (("https:" == document.location.protocol) ? "https://stats.art-lab.net/" : "http://stats.art-lab.net/");
+    document.write(unescape("%3Cscript src='" + pkBaseURL + "piwik.js' type='text/javascript'%3E%3C/script%3E"));
+    //]]>
+    </script>
+<noscript>
+    <p><img style="border:0" alt=""></p></noscript></div>
+</body>
+</html>
