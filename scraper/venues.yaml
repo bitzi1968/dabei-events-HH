@@ -61,8 +61,8 @@ venues:
 
   - id: barclays-arena
     name: Barclays Arena
-    url: https://www.barclays-arena-hamburg.de/
-    program: [https://www.barclays-arena-hamburg.de/events]
+    url: https://www.barclays-arena.de/
+    program: [https://www.barclays-arena.de/events, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/barclays-arena-hamburg/]
     categories: [musik]
     size: gross
     district: Bahrenfeld
@@ -360,3 +360,95 @@ venues:
     categories: [buehne, vortrag]
     size: klein
     district: Borgfelde
+
+  # ---------- Musicals ----------
+  - id: theater-im-hafen
+    name: Stage Theater im Hafen
+    url: https://www.stage-entertainment.de/theater/stage-theater-im-hafen-hamburg
+    program: [https://www.stage-entertainment.de/theater/stage-theater-im-hafen-hamburg]
+    categories: [buehne]
+    size: gross
+    district: Steinwerder
+
+  - id: theater-an-der-elbe
+    name: Stage Theater an der Elbe
+    url: https://www.stage-entertainment.de/theater/stage-theater-an-der-elbe-hamburg
+    program: [https://www.stage-entertainment.de/theater/stage-theater-an-der-elbe-hamburg]
+    categories: [buehne]
+    size: gross
+    district: Steinwerder
+
+  - id: neue-flora
+    name: Stage Theater Neue Flora
+    url: https://www.stage-entertainment.de/theater/stage-theater-neue-flora-hamburg
+    program: [https://www.stage-entertainment.de/theater/stage-theater-neue-flora-hamburg]
+    categories: [buehne]
+    size: gross
+    district: Altona
+
+  - id: operettenhaus
+    name: Stage Operettenhaus
+    url: https://www.stage-entertainment.de/theater/stage-operettenhaus-hamburg
+    program: [https://www.stage-entertainment.de/theater/stage-operettenhaus-hamburg]
+    categories: [buehne]
+    size: gross
+    district: St. Pauli
+
+  - id: mehr-theater
+    name: Mehr! Theater am Großmarkt
+    url: https://www.mehr-theater.de/
+    program: [https://www.mehr-theater.de/]
+    categories: [buehne, musik]
+    size: gross
+    district: Hammerbrook
+
+  # ---------- Sport ----------
+  - id: volksparkstadion
+    name: Volksparkstadion (HSV)
+    url: https://www.hsv.de/
+    program: []
+    adapter: openligadb
+    team: Hamburger SV
+    categories: [sport]
+    size: gross
+    district: Bahrenfeld
+
+  - id: millerntor
+    name: Millerntor-Stadion (FC St. Pauli)
+    url: https://www.fcstpauli.com/
+    program: []
+    adapter: openligadb
+    team: St. Pauli
+    categories: [sport]
+    size: gross
+    district: St. Pauli
+
+  - id: towers
+    name: Veolia Towers Hamburg (Inselpark Arena)
+    url: https://www.hamburgtowers.de/
+    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/basketball-1bl100~team_id-7134.html]
+    adapter: hessenschau
+    team: Towers
+    categories: [sport]
+    size: mittel
+    district: Wilhelmsburg
+
+  - id: hsvh
+    name: HSV Hamburg Handball
+    url: https://hamburg-handball.de/
+    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-1bl100~team_id-293.html]
+    adapter: hessenschau
+    team: HSV Hamburg
+    categories: [sport]
+    size: gross
+    district: Bahrenfeld / Winterhude
+
+  - id: etv-volleyball
+    name: ETV Hamburg Volleyball (CU Arena)
+    url: https://www.etv-hamburg.de/
+    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~team_id-10040.html]
+    adapter: hessenschau
+    team: Hamburg
+    categories: [sport]
+    size: mittel
+    district: Neugraben
