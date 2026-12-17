@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>dabei · Kultur in Hamburg</title>
+  <meta name="theme-color" content="#14213d">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">dabei</span>
+      <span class="city" id="city">Hamburg</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="discover">Entdecken</button>
+      <button class="tab" data-view="saved">Merkliste <span id="saved-count" class="badge" hidden></span></button>
+      <button class="tab" data-view="profile">Mein Geschmack</button>
+      <button class="tab" data-view="sources">Quellen</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Entdecken -->
+    <section id="view-discover" class="view active">
+      <div class="filters">
+        <div class="chips" id="range-chips" aria-label="Zeitraum">
+          <button data-range="today">Heute</button>
+          <button data-range="week" class="on">Diese Woche</button>
+          <button data-range="weekend">Nächstes Wochenende</button>
+          <button data-range="4weeks">4 Wochen</button>
+          <button data-range="long">Langfristig</button>
+          <label class="chip-date"><span>Datum</span><input type="date" id="date-pick"></label>
+        </div>
+        <div class="chips" id="cat-chips" aria-label="Kategorie">
+          <button data-cat="all" class="on">Alles</button>
+          <button data-cat="musik">Musik</button>
+          <button data-cat="buehne">Bühne</button>
+          <button data-cat="vortrag">Vorträge &amp; Lesungen</button>
+          <button data-cat="comedy">Comedy &amp; Kabarett</button>
+          <button data-cat="party">Party</button>
+        </div>
+        <div class="row">
+          <input type="search" id="q" placeholder="Suche: Künstler, Stück, Ort …" autocomplete="off">
+          <select id="size">
+            <option value="">Alle Orte</option>
+            <option value="gross">Große Häuser</option>
+            <option value="mittel">Mittlere Clubs</option>
+            <option value="klein">Kleine Bühnen</option>
+          </select>
+          <select id="sort">
+            <option value="match">Passt zu mir</option>
+            <option value="date">Nach Datum</option>
+          </select>
+        </div>
+        <div class="row toggles">
+          <label><input type="checkbox" id="lastminute"> Last Minute (heute &amp; morgen, mit Restkarten-Links)</label>
+          <label><input type="checkbox" id="hide-disliked" checked> Abgelehntes ausblenden</label>
+        </div>
+      </div>
+      <p class="summary" id="summary"></p>
+      <div id="list" class="list"></div>
+    </section>
+
+    <!-- Merkliste -->
+    <section id="view-saved" class="view">
+      <p class="hint">Gemerkte Veranstaltungen. Gespeichert nur in diesem Browser.</p>
+      <div id="saved-list" class="list"></div>
+    </section>
+
+    <!-- Profil -->
+    <section id="view-profile" class="view">
+      <div class="card pad">
+        <h2>Mein Geschmack</h2>
+        <p class="hint">Tippe einmal für <b>mag ich</b>, zweimal für <b>mag ich nicht</b>, ein drittes Mal setzt zurück.
+          Jedes 👍 und 👎 bei Veranstaltungen verfeinert das Profil automatisch.</p>
+        <h3>Kategorien</h3>
+        <div class="chips tri" id="pref-cats"></div>
+        <h3>Stile &amp; Themen</h3>
+        <div class="chips tri" id="pref-tags"></div>
+        <h3>Lieblingsorte</h3>
+        <div class="chips tri" id="pref-venues"></div>
+        <h3>Künstler &amp; Stichworte, die ich mag</h3>
+        <textarea id="pref-artists" rows="3" placeholder="z. B. Element of Crime, Igor Levit, Kraftwerk, Klimawandel, Jazz-Trio"></textarea>
+        <h3>Stichworte, die ich nicht sehen will</h3>
+        <textarea id="pref-block" rows="2" placeholder="z. B. Tribute, Schlager, Kindervorstellung"></textarea>
+      </div>
+      <div class="card pad">
+        <h3>Gelernt aus deinen Bewertungen</h3>
+        <div id="learned" class="learned"></div>
+        <div class="row">
+          <button class="btn" id="export">Profil exportieren</button>
+          <label class="btn">Profil importieren<input type="file" id="import" accept="application/json" hidden></label>
+          <button class="btn ghost" id="reset">Profil zurücksetzen</button>
+        </div>
+        <p class="hint">Das Profil liegt nur in deinem Browser. Spotify-Anbindung und Newsletter folgen später.</p>
+      </div>
+    </section>
+
+    <!-- Quellen -->
+    <section id="view-sources" class="view">
+      <p class="hint" id="sources-info"></p>
+      <div id="sources" class="sources"></div>
+      <div class="card pad">
+        <h3>Restkarten &amp; Last Minute</h3>
+        <ul class="links">
+          <li><a href="https://www.ticketswap.de/" target="_blank" rel="noopener">TicketSwap</a> – Wiederverkauf zum fairen Preis, viele Clubkonzerte</li>
+          <li><a href="https://www.fansale.de/" target="_blank" rel="noopener">fanSALE</a> – offizieller Zweitmarkt von Eventim</li>
+          <li><a href="https://www.elbphilharmonie.de/de/ticketboerse" target="_blank" rel="noopener">Elbphilharmonie Ticketbörse</a> – Karten von Besuchern, die nicht können</li>
+          <li>Abendkasse: Theater und Oper geben oft kurz vor Beginn Restkarten ab, meist ab etwa einer Stunde vorher.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <template id="tpl-event">
+    <article class="event card">
+      <div class="when"><span class="day"></span><span class="date"></span><span class="time"></span></div>
+      <div class="body">
+        <div class="meta"><span class="cat"></span><span class="venue"></span><span class="flags"></span></div>
+        <h3 class="title"><a target="_blank" rel="noopener"></a></h3>
+        <p class="desc"></p>
+        <div class="tags"></div>
+        <div class="actions">
+          <button class="act like" title="Gefällt mir">👍</button>
+          <button class="act dislike" title="Nicht mein Ding">👎</button>
+          <button class="act save" title="Merken">☆</button>
+          <a class="act tickets" target="_blank" rel="noopener">Tickets</a>
+          <span class="resale"></span>
+          <span class="match"></span>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

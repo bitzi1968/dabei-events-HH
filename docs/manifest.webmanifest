@@ -1,0 +1,9 @@
+{
+  "name": "dabei · Kultur in Hamburg",
+  "short_name": "dabei",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#14213d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

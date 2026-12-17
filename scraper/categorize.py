@@ -67,6 +67,12 @@ def categorize(event: dict, venue: dict) -> tuple[str, list[str]]:
     if schema in SCHEMA_CATEGORY and SCHEMA_CATEGORY[schema] in venue_cats + ["musik", "buehne", "vortrag"]:
         return SCHEMA_CATEGORY[schema], tags
     tagset = set(tags)
+    # Eindeutige Hinweise im Titel gelten auch an Orten, die sonst nur Musik machen
+    title_tags = set(tags_for(event.get("title") or ""))
+    if title_tags & {"lesung", "vortrag", "diskussion"}:
+        return "vortrag", tags
+    if title_tags & {"comedy", "kabarett"}:
+        return "comedy", tags
     # Stärkste Hinweise aus dem Text, aber nur wenn die Spielstätte das anbietet
     # (oder der Hinweis sehr eindeutig ist).
     for cat in ("vortrag", "comedy", "buehne", "party"):
