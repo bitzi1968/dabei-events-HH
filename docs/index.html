@@ -3,17 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>dabei · Kultur in Hamburg</title>
+  <title>dabei Events · Kultur in Hamburg</title>
   <meta name="claude:search" content="Veranstaltungsfinder für Hamburger Kultur: Konzerte, Theater, Lesungen und Vorträge aus vielen großen und kleinen Spielstätten. Man filtert nach Zeitraum und Kategorie, bewertet mit Daumen und bekommt passende Vorschläge. Mobile Liste mit Datumskarten, ähnlich einem Stadtmagazin-Kalender.">
-  <meta name="theme-color" content="#14213d">
+  <meta name="theme-color" content="#F26A1B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="dabei Events">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="splash" aria-hidden="true">
+    <div class="splash-logo">dabei<span>.</span></div>
+    <div class="splash-sub">Events</div>
+    <p class="splash-claim">Mehr erleben.<br>Nichts mehr verpassen.</p>
+  </div>
   <header class="top">
     <div class="brand">
-      <span class="logo">dabei</span>
+      <span class="logo">dabei<span class="dot">.</span></span><span class="logo-sub">Events</span>
       <span class="city" id="city">Hamburg</span>
     </div>
     <nav class="tabs" role="tablist">
@@ -48,13 +57,14 @@
           <input type="search" id="q" placeholder="Suche: Künstler, Stück, Ort …" autocomplete="off">
           <select id="size">
             <option value="">Alle Orte</option>
+            <option value="fav">★ Meine Lieblingsorte</option>
             <option value="gross">Große Häuser</option>
             <option value="mittel">Mittlere Clubs</option>
             <option value="klein">Kleine Bühnen</option>
           </select>
           <select id="sort">
-            <option value="match">Passt zu mir</option>
             <option value="date">Nach Datum</option>
+            <option value="match">Passt zu mir zuerst</option>
           </select>
         </div>
         <div class="row toggles">
@@ -82,7 +92,7 @@
         <div class="chips tri" id="pref-cats"></div>
         <h3>Stile &amp; Themen</h3>
         <div class="chips tri" id="pref-tags"></div>
-        <h3>Lieblingsorte</h3>
+        <h3>Lieblingsorte <small>(★ auch direkt bei jeder Veranstaltung und unter Quellen)</small></h3>
         <div class="chips tri" id="pref-venues"></div>
         <h3>Künstler &amp; Stichworte, die ich mag</h3>
         <textarea id="pref-artists" rows="3" placeholder="z. B. Element of Crime, Igor Levit, Kraftwerk, Klimawandel, Jazz-Trio"></textarea>
@@ -121,7 +131,8 @@
     <article class="event card">
       <div class="when"><span class="day"></span><span class="date"></span><span class="time"></span></div>
       <div class="body">
-        <div class="meta"><span class="cat"></span><span class="venue"></span><span class="flags"></span></div>
+        <div class="venue-line"><button class="fav" title="Lieblingsort"></button><span class="venue"></span><span class="district"></span></div>
+        <div class="meta"><span class="cat"></span><span class="flags"></span></div>
         <h3 class="title"><a target="_blank" rel="noopener"></a></h3>
         <p class="desc"></p>
         <div class="tags"></div>
