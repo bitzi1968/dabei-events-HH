@@ -41,6 +41,7 @@ venues:
     categories: [buehne]
     size: gross
     district: Altstadt
+    stream: {title: after, carry_date: true, skip: '^(Thalia|Gaußstraße|Nachtasyl|Mittelfoyer|Garage|Vergangene|nach |von |Regie|oder |Premiere|\d{1,2}[.:]\d{2} )'}
 
   - id: schauspielhaus
     name: Deutsches Schauspielhaus
@@ -210,6 +211,7 @@ venues:
     categories: [buehne, comedy]
     size: mittel
     district: Winterhude
+    stream: {title: before}
 
   - id: ohnsorg
     name: Ohnsorg-Theater
@@ -226,6 +228,7 @@ venues:
     categories: [buehne]
     size: mittel
     district: Altona
+    stream: {title: before}
 
   - id: alma-hoppe
     name: Alma Hoppes Lustspielhaus
@@ -234,6 +237,7 @@ venues:
     categories: [comedy]
     size: mittel
     district: Eppendorf
+    stream: {title: before, skip: '^(HH )?Premiere|Restkarten|Ausverkauft'}
 
   - id: quatsch-comedy
     name: Quatsch Comedy Club
@@ -242,6 +246,7 @@ venues:
     categories: [comedy]
     size: mittel
     district: St. Pauli
+    stream: {fixed_title: 'Quatsch Comedy Club – Live Show'}
 
   # ---------- Kleine Clubs & Bühnen ----------
   - id: molotow
