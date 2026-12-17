@@ -107,6 +107,9 @@ def to_events(raw: list[dict], venues: list[dict]) -> tuple[list[dict], dict[str
         if prices and prices[0].get("min"):
             price = f"ab {prices[0]['min']:.0f} €".replace(".", ",")
         status = (ev.get("dates", {}).get("status", {}) or {}).get("code", "")
+        sales = ev.get("sales") or {}
+        onsale = (sales.get("public") or {}).get("startDateTime")
+        presales = sorted(p.get("startDateTime") for p in (sales.get("presales") or []) if p.get("startDateTime"))
         images = sorted(ev.get("images") or [], key=lambda i: i.get("width", 0))
         events.append({
             "title": ev.get("name", "").strip(),
@@ -114,6 +117,8 @@ def to_events(raw: list[dict], venues: list[dict]) -> tuple[list[dict], dict[str
             "url": ev.get("url"),
             "ticket_url": ev.get("url"),
             "price": price,
+            "onsale": onsale,
+            "presale": presales[0] if presales else None,
             "sold_out": False,
             "cancelled": status == "cancelled",
             "description": " · ".join(x for x in [(cls.get("genre") or {}).get("name"), (cls.get("subGenre") or {}).get("name")]
