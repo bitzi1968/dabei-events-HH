@@ -30,14 +30,14 @@ venues:
     name: Staatsoper Hamburg
     url: https://www.staatsoper-hamburg.de/
     program: [https://www.staatsoper-hamburg.de/de/spielplan/]
-    categories: [musik, buehne]
+    categories: [buehne, musik]
     size: gross
     district: Neustadt
 
   - id: thalia
     name: Thalia Theater
     url: https://www.thalia-theater.de/
-    program: [https://www.thalia-theater.de/spielplan]
+    program: [https://www.thalia-theater.de/]
     categories: [buehne]
     size: gross
     district: Altstadt
@@ -53,7 +53,7 @@ venues:
   - id: kampnagel
     name: Kampnagel
     url: https://www.kampnagel.de/
-    program: [https://www.kampnagel.de/programm/]
+    program: [https://www.kampnagel.de/]
     categories: [buehne, musik]
     size: gross
     district: Winterhude
@@ -69,7 +69,7 @@ venues:
   - id: sporthalle
     name: Sporthalle Hamburg
     url: https://www.sporthallehamburg.de/
-    program: [https://www.sporthallehamburg.de/events/]
+    program: [https://www.sporthallehamburg.de/]
     categories: [musik]
     size: gross
     district: Winterhude
@@ -85,7 +85,7 @@ venues:
   - id: schmidts
     name: Schmidt Theater & Schmidts Tivoli
     url: https://www.tivoli.de/
-    program: [https://www.tivoli.de/spielplan/]
+    program: [https://www.tivoli.de/]
     categories: [buehne, comedy]
     size: gross
     district: St. Pauli
@@ -166,7 +166,7 @@ venues:
   - id: kulturkirche
     name: Kulturkirche Altona
     url: https://www.kulturkirche.de/
-    program: [https://www.kulturkirche.de/veranstaltungen/]
+    program: [https://www.kulturkirche.de/]
     categories: [musik]
     size: mittel
     district: Altona
@@ -174,7 +174,7 @@ venues:
   - id: kammerspiele
     name: Hamburger Kammerspiele
     url: https://www.hamburger-kammerspiele.de/
-    program: [https://www.hamburger-kammerspiele.de/spielplan/]
+    program: [https://www.hamburger-kammerspiele.de/]
     categories: [buehne]
     size: mittel
     district: Rotherbaum
@@ -287,7 +287,7 @@ venues:
   - id: lichthof
     name: Lichthof Theater
     url: https://lichthof-theater.de/
-    program: [https://lichthof-theater.de/spielplan/]
+    program: [https://lichthof-theater.de/]
     categories: [buehne]
     size: klein
     district: Bahrenfeld
