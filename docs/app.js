@@ -1,7 +1,7 @@
 // dabei · Kultur in Hamburg
 // Reines Frontend ohne Build-Schritt. Profil, Bewertungen und Merkliste liegen im localStorage.
 
-const CAT_LABEL = { musik: "Musik", buehne: "Bühne", vortrag: "Vortrag & Lesung", comedy: "Comedy", party: "Party" };
+const CAT_LABEL = { musik: "Musik", buehne: "Bühne", vortrag: "Vortrag & Lesung", comedy: "Comedy", party: "Party", sport: "Sport" };
 const SIZE_LABEL = { gross: "großes Haus", mittel: "Club", klein: "kleine Bühne" };
 const DAYS = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
 const ALL_TAGS = ["klassik", "oper", "ballett", "tanz", "jazz", "neue musik", "chor", "weltmusik", "rock", "metal", "punk",
@@ -18,7 +18,7 @@ let prevVisit = null;
 try { prevVisit = localStorage.getItem(VISIT_KEY); localStorage.setItem(VISIT_KEY, new Date().toISOString()); } catch { /* egal */ }
 const state = {
   data: null, venues: {}, range: "week", date: null, cat: "all", q: "", size: "", sort: "date",
-  lastminute: false, hideDisliked: true, shown: PAGE,
+  lastminute: false, shown: PAGE,
   profile: loadProfile(),
 };
 
@@ -160,15 +160,43 @@ function onsaleInfo(ev) {
 const upcoming = () => state.data.events.filter((e) => new Date(e.end || e.start) >= new Date(Date.now() - 3 * 3600e3) && !e.cancelled);
 
 // ---------- Restkarten ----------
-function resaleLinks(ev) {
+const ABENDKASSE = { buehne: "Theater geben oft ab etwa einer Stunde vor Beginn zurückgegebene Karten an der Abendkasse ab.",
+  musik: "Bei Konzerten öffnet die Abendkasse meist mit dem Einlass, sofern es Restkarten gibt.",
+  sport: "Bei Heimspielen gibt es oft eine offizielle Ticketbörse des Vereins.",
+  comedy: "Kleine Bühnen halten häufig Restkarten für die Abendkasse zurück." };
+function resaleOptions(ev) {
   const venue = state.venues[ev.venue] || {};
   const q = encodeURIComponent(ev.title.slice(0, 80));
-  const links = [];
-  if (venue.resale) links.push(["Ticketbörse", venue.resale]);
-  if (ev.category === "musik" || ev.category === "party" || ev.category === "comedy")
-    links.push(["TicketSwap", `https://www.ticketswap.de/search?query=${q}`]);
-  links.push(["Restkarten suchen", `https://duckduckgo.com/?q=${encodeURIComponent(`${ev.title} ${venue.name || ""} Restkarten`)}`]);
-  return links;
+  const opts = [];
+  if (venue.resale) opts.push({ label: `Ticketbörse von ${venue.name}`, href: venue.resale, note: "Offizieller Weiterverkauf, Originalpreis" });
+  opts.push({ label: "Abendkasse", href: venue.url, note: ABENDKASSE[ev.category] || "Am Veranstaltungstag direkt beim Veranstalter nachfragen." });
+  if (["musik", "party", "comedy", "sport"].includes(ev.category))
+    opts.push({ label: "TicketSwap", href: `https://www.ticketswap.de/search?query=${q}`, note: "Fan-zu-Fan, Preis gedeckelt" });
+  opts.push({ label: "fanSALE", href: "https://www.fansale.de/", note: "Offizieller Zweitmarkt von Eventim" });
+  return opts;
+}
+
+function openWanted(ev) {
+  const venue = state.venues[ev.venue] || {};
+  document.getElementById("sheet-ev").textContent = `${ev.title} · ${venue.name || ""} · ${fmtDate(ev).day} ${fmtDate(ev).date}`;
+  const ul = document.getElementById("sheet-list"); ul.replaceChildren();
+  for (const o of resaleOptions(ev)) {
+    const li = document.createElement("li");
+    const a = document.createElement("a"); a.href = o.href; a.target = "_blank"; a.rel = "noopener"; a.textContent = o.label;
+    const n = document.createElement("span"); n.textContent = o.note;
+    li.append(a, n); ul.append(li);
+  }
+  document.getElementById("sheet").hidden = false;
+}
+
+let toastTimer;
+function toast(text, undo) {
+  const t = document.getElementById("toast");
+  document.getElementById("toast-text").textContent = text;
+  document.getElementById("toast-undo").onclick = () => { undo(); t.hidden = true; };
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 5000);
 }
 
 // ---------- Filtern & Rendern ----------
@@ -187,7 +215,8 @@ function filtered() {
     else if (state.size && venue.size !== state.size) continue;
     if (q && !(eventText(ev) + " " + (venue.name || "").toLowerCase() + " " + ev.tags.join(" ")).includes(q)) continue;
     const sc = score(ev);
-    if (state.hideDisliked && sc.s <= -100) continue;
+    if (sc.s <= -100) continue;
+    if (state.lastminute && (ev.sold_out || ev.cancelled)) continue;
     out.push({ ev, sc });
   }
   if (state.sort === "match") {
@@ -246,20 +275,22 @@ function eventCard(ev, sc) {
   save.classList.toggle("on", !!state.profile.saved[ev.id]);
   save.textContent = state.profile.saved[ev.id] ? "Gemerkt" : "Merken";
   like.onclick = () => rate(ev, 1);
-  dislike.onclick = () => rate(ev, -1);
+  dislike.onclick = () => {
+    const was = state.profile.ratings[ev.id] === -1;
+    rate(ev, -1);
+    if (!was) toast("Ausgeblendet. Die App merkt sich das für ähnliche Vorschläge.", () => rate(ev, -1));
+  };
   save.onclick = () => toggleSave(ev);
   const tix = node.querySelector(".tickets");
   tix.href = ev.ticket_url || ev.url;
-  const soon = new Date(ev.start) - Date.now() < 2 * 864e5;
-  if (ev.sold_out || (state.lastminute && soon)) {
-    const box = node.querySelector(".resale");
-    for (const [label, href] of resaleLinks(ev)) {
-      const l = document.createElement("a"); l.href = href; l.target = "_blank"; l.rel = "noopener"; l.textContent = label; box.append(l);
-    }
+  if (ev.sold_out) {
+    tix.hidden = true;
+    const w = node.querySelector(".wanted");
+    w.hidden = false;
+    w.onclick = () => openWanted(ev);
   }
   if (sc) {
-    if (sc.s <= -100) node.classList.add("disliked");
-    else if (sc.s >= 4) node.querySelector(".match").textContent = "passt gut" + (sc.why.length ? ": " + sc.why.slice(0, 2).join(", ") : "");
+    if (sc.s >= 4) node.querySelector(".match").textContent = "passt gut" + (sc.why.length ? ": " + sc.why.slice(0, 2).join(", ") : "");
     else if (sc.s >= 2) node.querySelector(".match").textContent = "könnte passen";
   }
   return node;
@@ -467,6 +498,17 @@ function renderHome() {
   topBy(tonight, 3, (e) => score(e).s + highlight(e) * 0.4).forEach((e) => tl.append(miniRow(e)));
   if (!tl.children.length) tl.innerHTML = '<li class="empty-mini">Heute ist nichts mehr eingetragen.</li>';
 
+  const tk = document.getElementById("tickets-list"); tk.replaceChildren();
+  const soonAvail = up.filter((e) => inRange(e, [new Date(Date.now() - 3600e3), addDays(startOfDay(new Date()), 2)]) && !e.sold_out && (e.ticket_url || e.price));
+  const seenT = new Set();
+  topBy(soonAvail, 20, (e) => score(e).s + highlight(e) * 0.4).filter((e) => !seenT.has(e.title) && seenT.add(e.title)).slice(0, 4).sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => {
+    const li = miniRow(e);
+    const d = new Date(e.start);
+    if (d.getDate() !== new Date().getDate()) li.querySelector(".t").textContent = "morgen";
+    const a = document.createElement("a"); a.className = "buy"; a.href = e.ticket_url || e.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Tickets";
+    li.append(a); tk.append(li);
+  });
+  if (!tk.children.length) tk.innerHTML = '<li class="empty-mini">Gerade keine freien Karten mit Ticket-Link bekannt.</li>';
   document.getElementById("weekend-count").textContent = weekend.length;
   const wt = topBy(weekend, 1, (e) => score(e).s + highlight(e) * 0.4)[0];
   document.getElementById("weekend-tip").textContent = wt ? `Tipp: ${wt.title}` : "";
@@ -478,39 +520,51 @@ function renderHome() {
   const badge = document.getElementById("new-count");
   badge.hidden = !freshVisit.length; badge.textContent = freshVisit.length;
 
-  renderMonths(document.getElementById("home-months"), (key) => { show("ahead"); pickMonth(key); });
+  renderMonths(document.getElementById("home-months"), (key) => { show("ahead"); renderAhead(key); });
   if (!document.getElementById("surprise").children.length) renderSurprise();
 }
 
-// ---------- Vorschau ----------
-let activeMonth = null;
-function pickMonth(key) {
-  activeMonth = key;
-  renderMonths(document.getElementById("ahead-months"), pickMonth, key);
-  const list = document.getElementById("month-list"); list.replaceChildren();
-  const evs = upcoming().filter((e) => e.start.startsWith(key));
-  topBy(evs, 12, highlight).sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => list.append(eventCard(e, score(e))));
-  const all = document.getElementById("month-all");
-  all.hidden = !evs.length;
-  const [y, m] = key.split("-").map(Number);
-  all.textContent = `Alle ${evs.length} Termine im ${MONTHS[m - 1]} anzeigen`;
-  all.onclick = () => { state.range = "month"; state.month = key; syncRangeChips(); show("discover"); renderDiscover(); };
-}
-
-function renderAhead() {
-  const up = upcoming();
-  const fresh = topBy(up.filter((e) => isNew(e)), 40, highlight);
-  const nl = document.getElementById("new-list"); nl.replaceChildren();
-  document.getElementById("new-hint").textContent = fresh.length
-    ? "Neu im Programm aufgetaucht (letzte 30 Tage), die größten Highlights zuerst."
-    : "Der tägliche Abruf merkt sich ab heute, was neu dazukommt. Ab morgen erscheinen hier neue Ankündigungen, etwa große Konzerte oder Premieren in einigen Monaten.";
-  fresh.forEach((e) => nl.append(eventCard(e, score(e))));
-  const ol = document.getElementById("onsale-list"); ol.replaceChildren();
-  const soon = up.map((e) => [onsaleInfo(e), e]).filter(([o]) => o && (o.soon - Date.now()) < 30 * 864e5)
-    .sort((a, b) => a[0].soon - b[0].soon).slice(0, 20);
-  soon.forEach(([, e]) => ol.append(eventCard(e, score(e))));
-  if (!soon.length) ol.innerHTML = '<p class="hint">Gerade keine bekannten Vorverkaufsstarts. Diese Angabe liefern vor allem Ticketmaster und einige Spielstätten.</p>';
-  pickMonth(activeMonth || monthBuckets(up)[0]?.key || "");
+// ---------- Vorschau: 12-Monats-Zeitleiste ----------
+let aheadCat = "all";
+function renderAhead(scrollKey) {
+  const box = document.getElementById("timeline");
+  box.replaceChildren();
+  let evs = upcoming();
+  if (aheadCat === "new") evs = evs.filter((e) => isNew(e));
+  else if (aheadCat !== "all") evs = evs.filter((e) => e.category === aheadCat);
+  const buckets = monthBuckets(evs);
+  if (!buckets.length) {
+    box.innerHTML = aheadCat === "new"
+      ? '<p class="hint">Neue Ankündigungen erscheinen ab dem nächsten täglichen Abruf.</p>'
+      : '<p class="hint">Keine Termine gefunden.</p>';
+    return;
+  }
+  for (const m of buckets) {
+    const sec = document.createElement("section");
+    sec.className = "tl-month"; sec.id = "m-" + m.key;
+    const h = document.createElement("header");
+    const t = document.createElement("h3"); t.textContent = m.label + " " + m.year;
+    const all = document.createElement("button"); all.className = "link"; all.textContent = `Alle ${m.evs.length}`;
+    all.onclick = () => {
+      state.range = "month"; state.month = m.key; state.shown = PAGE;
+      state.cat = aheadCat === "all" || aheadCat === "new" ? "all" : aheadCat;
+      document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === state.cat));
+      syncRangeChips(); show("discover"); renderDiscover();
+    };
+    h.append(t, all);
+    const list = document.createElement("div"); list.className = "list";
+    // Highlights: max. 5, möglichst unterschiedliche Orte
+    const picks = [], venues = new Set();
+    for (const e of topBy(m.evs, 40, highlight)) {
+      if (venues.has(e.venue) && picks.length < 4) continue;
+      picks.push(e); venues.add(e.venue);
+      if (picks.length === 5) break;
+    }
+    picks.sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => list.append(eventCard(e, score(e))));
+    sec.append(h, list);
+    box.append(sec);
+  }
+  if (scrollKey) document.getElementById("m-" + scrollKey)?.scrollIntoView({ block: "start" });
 }
 
 function syncRangeChips() {
@@ -535,6 +589,7 @@ function go(target) {
   if (target === "ahead") return show("ahead");
   state.cat = "all";
   state.range = { today: "today", lastminute: "today", weekend: "weekend", all: "4weeks" }[target] || "week";
+  state.sort = "date"; document.getElementById("sort").value = "date";
   document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === "all"));
   syncRangeChips();
   state.shown = PAGE;
@@ -552,6 +607,11 @@ function bind() {
     syncRangeChips(); show("discover"); renderDiscover();
   });
   document.getElementById("shuffle").onclick = renderSurprise;
+  document.getElementById("sheet-close").onclick = () => { document.getElementById("sheet").hidden = true; };
+  document.getElementById("sheet").onclick = (e) => { if (e.target.id === "sheet") e.target.hidden = true; };
+  document.querySelectorAll("#ahead-cats button").forEach((b, _, all) => b.onclick = () => {
+    aheadCat = b.dataset.cat; all.forEach((x) => x.classList.toggle("on", x === b)); renderAhead();
+  });
   document.getElementById("pref-name").onchange = (e) => { state.profile.name = e.target.value.trim(); saveProfile(); };
   const rangeChips = document.querySelectorAll("#range-chips button");
   const datePick = document.getElementById("date-pick");
@@ -578,7 +638,6 @@ function bind() {
   document.getElementById("size").onchange = (e) => { state.size = e.target.value; renderDiscover(); };
   document.getElementById("sort").onchange = (e) => { state.sort = e.target.value; renderDiscover(); };
   document.getElementById("lastminute").onchange = (e) => { state.lastminute = e.target.checked; renderDiscover(); };
-  document.getElementById("hide-disliked").onchange = (e) => { state.hideDisliked = e.target.checked; renderDiscover(); };
   document.getElementById("pref-artists").onchange = (e) => { state.profile.artists = e.target.value; saveProfile(); renderDiscover(); };
   document.getElementById("pref-block").onchange = (e) => { state.profile.block = e.target.value; saveProfile(); renderDiscover(); };
   document.getElementById("export").onclick = () => {

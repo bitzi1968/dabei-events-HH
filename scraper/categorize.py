@@ -6,7 +6,7 @@ import re
 # Tag -> Stichworte (Kleinschreibung, Regex-Teile)
 TAGS = {
     "klassik": [r"sinfonie", r"symphon", r"philharmoni", r"orchester", r"klavierabend", r"streichquartett",
-                r"kammermusik", r"beethoven", r"mozart", r"brahms", r"bach\b", r"mahler", r"schubert", r"klassik"],
+                r"kammermusik", r"beethoven", r"mozart", r"brahms", r"\bbach\b", r"mahler", r"schubert", r"klassik"],
     "oper": [r"\boper\b", r"opera", r"operette", r"libretto"],
     "ballett": [r"ballett", r"ballet"],
     "tanz": [r"\btanz", r"choreograf", r"choreograph", r"\bdance\b"],
