@@ -471,10 +471,10 @@ function renderHome() {
   const wt = topBy(weekend, 1, (e) => score(e).s + highlight(e) * 0.4)[0];
   document.getElementById("weekend-tip").textContent = wt ? `Tipp: ${wt.title}` : "";
 
-  document.getElementById("new-big").textContent = fresh.length;
+  document.getElementById("new-big").textContent = fresh.length || "bald";
   const nt = topBy(fresh, 1, highlight)[0];
   document.getElementById("new-tip").textContent = nt ? nt.title + " · " + (state.venues[nt.venue]?.name || "")
-    : "Ab dem nächsten täglichen Abruf siehst du hier, was neu dazukommt.";
+    : "Ab morgen siehst du hier neue Ankündigungen.";
   const badge = document.getElementById("new-count");
   badge.hidden = !freshVisit.length; badge.textContent = freshVisit.length;
 
