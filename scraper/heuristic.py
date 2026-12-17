@@ -43,7 +43,9 @@ def _block_date(el: Tag):
 
 TITLE_PRIORITY = ["h1, h2, h3, h4, h5", "[class*=title], [class*=headline], [class*=Title]",
                   "[class*=name], [class*=artist]", "a", "strong, b"]
-RE_NOISE = re.compile(r"^(tickets?|karten|info|mehr|details|merken|buchen|ausverkauft|restkarten|uhr|jetzt.*)$", re.I)
+RE_NOISE = re.compile(r"^[»›>\s]*(tickets?|karten( kaufen)?|infos?|mehr( infos?| erfahren)?|details|merken|buchen|ausverkauft|restkarten|uhr|"
+                      r"weiterlesen|zum (stück|event|ticket)|termine|jetzt.*|tickets? (kaufen|sichern)|wiederaufnahme.*|premiere|"
+                      r"großes haus|kleines haus|studio|foyer|bühne)[«‹<\s.!]*$", re.I)
 
 
 def _is_title_like(text: str) -> bool:
@@ -73,7 +75,7 @@ def _block_title(el: Tag) -> tuple[str, str | None]:
         link = el["href"]
     elif a:
         link = a["href"]
-        if not title:
+        if not title and _is_title_like(a.get_text(" ", strip=True)):
             title = a.get_text(" ", strip=True)
     return title, link
 
@@ -113,3 +115,70 @@ def extract(soup: BeautifulSoup, base_url: str, min_hits: int = 3) -> list[dict]
         if len(found) >= min_hits and len(found) > len(best):
             best = found
     return best
+
+
+RE_TIME_TOKEN = re.compile(r"^(?:ab\s*|beginn:?\s*)?([01]?\d|2[0-3])[:.]([0-5]\d)(?:\s*[-–]\s*\d{1,2}[:.]\d{2})?\s*(?:uhr)?\s*,?$", re.I)
+RE_WEEKDAY = re.compile(r"^(mo|di|mi|do|fr|sa|so|montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)\.?,?$", re.I)
+
+
+def extract_stream(soup: BeautifulSoup, base_url: str, title: str = "before", skip: str | None = None,
+                   carry_date: bool = False, fixed_title: str | None = None, max_len: int = 60) -> list[dict]:
+    """Liest den sichtbaren Text als Folge von Bausteinen.
+
+    title="before": Titel steht vor dem Datum (z. B. "Stück | 17.12.2026 · 20:00 Uhr")
+    title="after":  Titel steht nach Datum/Uhrzeit
+    carry_date:     Datum steht als Tagesüberschrift, jede Uhrzeit darunter ist eine Vorstellung
+    skip:           Regex für Bausteine, die kein Titel sind (z. B. Saalnamen)
+    """
+    for t in soup(["script", "style", "svg", "noscript", "head", "nav", "footer"]):
+        t.decompose()
+    tokens = [" ".join(x.split()) for x in soup.get_text("\n", strip=True).split("\n")]
+    tokens = [t for t in tokens if t]
+    rx_skip = re.compile(skip, re.I) if skip else None
+
+    def is_date(tok):
+        return len(tok) <= max_len and bool(re.search(r"\d", tok)) and parse_german(tok) is not None
+
+    def usable(tok):
+        if RE_TIME_TOKEN.match(tok) or RE_WEEKDAY.match(tok) or is_date(tok):
+            return False
+        if rx_skip and rx_skip.search(tok):
+            return False
+        return _is_title_like(tok) and len(tok) <= 160
+
+    def find_title(i, direction):
+        rng = range(i - 1, max(-1, i - 5), -1) if direction == "before" else range(i + 1, min(len(tokens), i + 7))
+        for j in rng:
+            if direction == "after" and (is_date(tokens[j]) or (carry_date and RE_TIME_TOKEN.match(tokens[j]))):
+                return None
+            if usable(tokens[j]):
+                return tokens[j]
+        return None
+
+    events, cur = [], None
+    for i, tok in enumerate(tokens):
+        dt = None
+        if is_date(tok):
+            dt = parse_german(tok)
+            if dt and dt.hour == 0 and dt.minute == 0:
+                for nxt in tokens[i + 1:i + 3]:
+                    m = RE_TIME_TOKEN.match(nxt.lstrip("· "))
+                    if m:
+                        dt = dt.replace(hour=int(m[1]), minute=int(m[2]))
+                        break
+            cur = dt
+            if carry_date:
+                continue
+        elif carry_date and cur is not None:
+            m = RE_TIME_TOKEN.match(tok)
+            if not m:
+                continue
+            dt = cur.replace(hour=int(m[1]), minute=int(m[2]))
+        if dt is None:
+            continue
+        name = fixed_title or find_title(i, title)
+        if not name:
+            continue
+        events.append({"title": name, "start": to_iso(dt), "url": base_url, "description": "",
+                       "_confidence": "stream"})
+    return events

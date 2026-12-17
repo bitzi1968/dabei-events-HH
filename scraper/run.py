@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import importlib
 import json
+import os
 import re
 import sys
 import time
@@ -20,8 +21,11 @@ import traceback
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import ssl
+
 import requests
 import yaml
+from requests.adapters import HTTPAdapter
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -30,12 +34,24 @@ import generic  # noqa: E402
 import heuristic  # noqa: E402
 from categorize import categorize  # noqa: E402
 from dates import TZ, parse_iso  # noqa: E402
+from sources import ticketmaster  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data"
 SNAP = ROOT / "debug" / "snapshots"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
+
+
+class LegacyTLSAdapter(HTTPAdapter):
+    """Für Server mit alten Cipher-Suites. Zertifikate werden weiterhin geprüft."""
+
+    def init_poolmanager(self, *args, **kwargs):
+        ctx = ssl.create_default_context()
+        ctx.set_ciphers("DEFAULT@SECLEVEL=1")
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        kwargs["ssl_context"] = ctx
+        return super().init_poolmanager(*args, **kwargs)
 
 
 class Fetcher:
@@ -69,6 +85,13 @@ class Fetcher:
                     path.write_text(text, encoding="utf-8")
                 time.sleep(1)  # höflich bleiben
                 return text
+            except requests.exceptions.SSLError as e:
+                last_err = e
+                if "CERTIFICATE_VERIFY_FAILED" not in str(e) and not getattr(self, "_legacy", False):
+                    self.session.mount("https://", LegacyTLSAdapter())
+                    self._legacy = True
+                    continue
+                break
             except requests.RequestException as e:
                 last_err = e
                 time.sleep(2 * (attempt + 1))
@@ -85,6 +108,11 @@ def scrape_venue(venue: dict, fetch: Fetcher) -> tuple[list[dict], str]:
     for url in venue["program"]:
         page = fetch.get(url)
         soup = BeautifulSoup(page, "lxml")
+        if venue.get("stream") is not None:
+            found = heuristic.extract_stream(soup, url, **(venue["stream"] or {}))
+            events += found
+            method = "stream"
+            continue
         found = generic.from_jsonld(soup, url)
         if found:
             events += found
@@ -130,6 +158,8 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
             continue
         seen.add(key)
         category, tags = categorize(ev, venue)
+        if ev.get("_category"):
+            category = ev["_category"]
         ev_id = hashlib.sha1(f"{venue['id']}|{start.isoformat()}|{title.lower()}".encode()).hexdigest()[:12]
         out.append({
             "id": ev_id,
@@ -149,8 +179,40 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
             "description": (ev.get("description") or "")[:400] or None,
             "image": ev.get("image"),
             "performers": ev.get("performers") or [],
+            "source": ev.get("_source") or "venue",
         })
-    return out
+    # Termine ohne Uhrzeit verwerfen, wenn dieselbe Vorstellung mit Uhrzeit vorliegt
+    timed = {(e["title"].lower(), e["start"][:10]) for e in out if e["has_time"]}
+    return [e for e in out if e["has_time"] or (e["title"].lower(), e["start"][:10]) not in timed]
+
+
+def _tokens(title: str) -> set[str]:
+    return {w for w in re.findall(r"[a-zäöüß0-9]{4,}", title.lower())}
+
+
+def merge_extra(all_events: list[dict], extra: list[dict], venues: dict, now: datetime) -> int:
+    """Fügt Events aus Zusatzquellen hinzu, ohne Doppelte (gleicher Ort, gleicher Tag, ähnlicher Titel)."""
+    index: dict[tuple, list[dict]] = {}
+    for e in all_events:
+        index.setdefault((e["venue"], e["start"][:10]), []).append(e)
+    added = 0
+    for raw in extra:
+        venue = venues[raw["_venue_id"]]
+        norm = normalize([raw], venue, now)
+        if not norm:
+            continue
+        ev = norm[0]
+        same_day = index.get((ev["venue"], ev["start"][:10]), [])
+        toks = _tokens(ev["title"])
+        dup = next((o for o in same_day if toks & _tokens(o["title"]) or o["title"].lower() == ev["title"].lower()), None)
+        if dup:
+            dup["ticket_url"] = dup.get("ticket_url") or ev["ticket_url"]
+            dup["price"] = dup.get("price") or ev["price"]
+            continue
+        all_events.append(ev)
+        index.setdefault((ev["venue"], ev["start"][:10]), []).append(ev)
+        added += 1
+    return added
 
 
 def main() -> int:
@@ -200,18 +262,48 @@ def main() -> int:
         flag = "OK " if events and not kept_old else "-- "
         print(f"{flag}{venue['id']:<22} {method:<18} {len(events):>4} events" + (f"  [{error}]" if error else ""), flush=True)
 
+    # ---------- Zusatzquelle: Ticketmaster ----------
+    extra_venues: dict[str, dict] = {}
+    if ticketmaster.enabled() and not args.offline and not args.only:
+        t0 = time.time()
+        try:
+            raw = ticketmaster.fetch_raw(os.environ["TICKETMASTER_API_KEY"], config.get("city", "Hamburg"), now)
+            tm_events, extra_venues = ticketmaster.to_events(raw, config["venues"])
+            all_venues = {v["id"]: v for v in config["venues"]} | extra_venues
+            added = merge_extra(all_events, tm_events, all_venues, now)
+            status.append({"venue": "ticketmaster", "method": "api", "count": added, "error": None,
+                           "kept_previous": False, "seconds": round(time.time() - t0, 1)})
+            print(f"OK ticketmaster           api               {added:>4} neue Events ({len(raw)} geladen)")
+        except Exception as e:  # noqa: BLE001
+            traceback.print_exc()
+            status.append({"venue": "ticketmaster", "method": "error", "count": 0, "error": f"{type(e).__name__}: {e}",
+                           "kept_previous": False, "seconds": round(time.time() - t0, 1)})
+    elif previous:
+        # Ohne Key/offline: Ticketmaster-Events aus dem letzten Lauf behalten
+        for evs in previous.values():
+            all_events += [e for e in evs if e.get("source") == "ticketmaster"
+                           and parse_iso(e["start"]) >= now - timedelta(hours=4)]
+        if prev_file.exists():
+            try:
+                extra_venues = {v["id"]: v for v in json.loads(prev_file.read_text(encoding="utf-8"))["venues"]
+                                if v.get("source") == "ticketmaster"}
+            except (json.JSONDecodeError, KeyError):
+                pass
+
     if args.only and prev_file.exists():
         # Teil-Lauf: andere Spielstätten aus der alten Datei übernehmen
         done = {v["id"] for v in venues}
         for vid, evs in previous.items():
             if vid not in done:
-                all_events += evs
+                all_events += [e for e in evs if e.get("source") != "ticketmaster"]
 
     all_events.sort(key=lambda e: (e["start"], e["title"]))
     venue_meta = [
         {k: v.get(k) for k in ("id", "name", "url", "categories", "size", "district", "resale")}
         for v in config["venues"]
     ]
+    used = {e["venue"] for e in all_events}
+    venue_meta += [v for v in extra_venues.values() if v["id"] in used]
     OUT.mkdir(parents=True, exist_ok=True)
     payload = {
         "generated": now.isoformat(timespec="minutes"),
