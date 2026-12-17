@@ -206,3 +206,42 @@ textarea { width: 100%; }
   #view-home { margin: -12px 0 0; }
   .hero { border-radius: 0 0 22px 22px; padding: 40px 32px; }
 }
+
+/* ---------- Heute noch Karten ---------- */
+.mini.light li { grid-template-columns: 52px 1fr auto; border-top-color: var(--line); }
+.mini.light .t { color: var(--accent); }
+.mini .buy { align-self: center; text-decoration: none; font-weight: 700; font-size: .82rem; color: #fff; background: var(--accent); border-radius: 99px; padding: 6px 12px; }
+
+/* ---------- Karten gesucht ---------- */
+.act.wanted { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.sheet { position: fixed; inset: 0; z-index: 40; background: rgba(10, 12, 18, .5); display: flex; align-items: flex-end; justify-content: center; }
+.sheet[hidden] { display: none; }
+.sheet-box { background: var(--card); color: var(--ink); width: 100%; max-width: 560px; border-radius: 22px 22px 0 0; padding: 22px 20px calc(18px + env(safe-area-inset-bottom)); }
+.sheet-box h3 { margin: 0 0 4px; font-size: 1.3rem; }
+.sheet-ev { margin: 0 0 12px; color: var(--muted); font-size: .9rem; }
+.sheet-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.sheet-list li { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.sheet-list a { font-weight: 800; color: var(--accent); text-decoration: none; }
+.sheet-list span { font-size: .86rem; color: var(--muted); }
+.sheet .btn.wide { width: 100%; margin: 0; }
+
+/* ---------- Toast ---------- */
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 45;
+  background: #16181f; color: #f3f1ec; border-radius: 14px; padding: 12px 14px; display: flex; gap: 14px; align-items: center;
+  font-size: .9rem; width: min(520px, calc(100% - 24px)); box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.toast[hidden] { display: none; }
+.toast button { margin-left: auto; background: none; border: 0; color: #FFB37D; font: inherit; font-weight: 800; cursor: pointer; white-space: nowrap; }
+
+/* ---------- Zeitleiste ---------- */
+#ahead-cats { margin: 10px 0 4px; }
+.timeline { display: grid; gap: 8px; }
+.tl-month { position: relative; padding-left: 18px; border-left: 3px solid color-mix(in srgb, var(--accent) 35%, var(--line)); padding-bottom: 8px; }
+.tl-month::before { content: ""; position: absolute; left: -9px; top: 22px; width: 15px; height: 15px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); }
+.tl-month header { display: flex; align-items: baseline; justify-content: space-between; padding: 14px 0 10px; }
+.tl-month h3 { margin: 0; font-size: 1.35rem; letter-spacing: -.02em; }
+.tl-month .link { background: none; border: 0; font: inherit; font-weight: 700; color: var(--accent); cursor: pointer; }
+.tl-month .link::after { content: " →"; }
+.lg-new, .lg-onsale { font-size: .75rem; font-weight: 700; border-radius: 6px; padding: 1px 6px; }
+.lg-new { background: var(--accent); color: #fff; }
+.lg-onsale { background: #16181f; color: #FFB37D; }
+@media (min-width: 720px) { .what { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

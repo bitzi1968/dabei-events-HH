@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <div id="splash" aria-hidden="true">
@@ -48,7 +48,11 @@
         <article class="tile tile-wide tile-dark" id="tile-tonight">
           <header><h2>Heute Abend</h2><button class="link" data-go="today">Alle zeigen</button></header>
           <ol class="mini" id="tonight-list"></ol>
-          <button class="pill" data-go="lastminute">Last Minute &amp; Restkarten</button>
+        </article>
+        <article class="tile tile-wide" id="tile-tickets">
+          <header><h2>Heute noch Karten</h2><button class="link" data-go="lastminute">Alle zeigen</button></header>
+          <p class="sub">Heute und morgen, mit freien Tickets</p>
+          <ol class="mini light" id="tickets-list"></ol>
         </article>
         <article class="tile" id="tile-weekend">
           <header><h2>Dieses Wochenende</h2></header>
@@ -73,6 +77,8 @@
             <button data-cat-go="buehne"><b>Bühne</b><span>Theater, Oper, Tanz</span></button>
             <button data-cat-go="vortrag"><b>Vorträge</b><span>Lesungen, Talks</span></button>
             <button data-cat-go="comedy"><b>Comedy</b><span>Kabarett, Stand-up</span></button>
+            <button data-cat-go="sport"><b>Sport</b><span>HSV, St. Pauli, Handball, Basketball</span></button>
+            <button data-go="ahead"><b>Vorausplanen</b><span>Highlights der nächsten Monate</span></button>
           </div>
         </article>
         <article class="tile tile-wide" id="tile-year">
@@ -85,15 +91,18 @@
 
     <!-- Vorschau / Langfristig -->
     <section id="view-ahead" class="view">
-      <h2 class="sec">Neu angekündigt</h2>
-      <p class="hint" id="new-hint"></p>
-      <div id="new-list" class="list"></div>
-      <h2 class="sec">Vorverkauf startet bald</h2>
-      <div id="onsale-list" class="list"></div>
-      <h2 class="sec">Highlights nach Monat</h2>
-      <div class="months" id="ahead-months"></div>
-      <div id="month-list" class="list"></div>
-      <button class="btn ghost wide" id="month-all" hidden>Alle Termine in diesem Monat</button>
+      <h2 class="sec">Die nächsten 12 Monate</h2>
+      <p class="hint">Die Highlights jedes Monats. <span class="lg-new">neu</span> = frisch angekündigt, <span class="lg-onsale">Vorverkauf ab …</span> = Karten gibt es bald.</p>
+      <div class="chips" id="ahead-cats">
+        <button data-cat="all" class="on">Alles</button>
+        <button data-cat="musik">Musik</button>
+        <button data-cat="buehne">Bühne</button>
+        <button data-cat="sport">Sport</button>
+        <button data-cat="comedy">Comedy</button>
+        <button data-cat="vortrag">Vorträge</button>
+        <button data-cat="new">Nur neue</button>
+      </div>
+      <div id="timeline" class="timeline"></div>
     </section>
 
     <section id="view-discover" class="view">
@@ -112,6 +121,7 @@
           <button data-cat="buehne">Bühne</button>
           <button data-cat="vortrag">Vorträge &amp; Lesungen</button>
           <button data-cat="comedy">Comedy &amp; Kabarett</button>
+          <button data-cat="sport">Sport</button>
           <button data-cat="party">Party</button>
         </div>
         <div class="row">
@@ -129,8 +139,7 @@
           </select>
         </div>
         <div class="row toggles">
-          <label><input type="checkbox" id="lastminute"> Last Minute (heute &amp; morgen, mit Restkarten-Links)</label>
-          <label><input type="checkbox" id="hide-disliked" checked> Abgelehntes ausblenden</label>
+          <label><input type="checkbox" id="lastminute"> Nur heute &amp; morgen mit freien Karten</label>
         </div>
       </div>
       <p class="summary" id="summary"></p>
@@ -200,16 +209,26 @@
         <div class="tags"></div>
         <div class="actions">
           <button class="act like" title="Gefällt mir">👍</button>
-          <button class="act dislike" title="Nicht mein Ding">👎</button>
+          <button class="act dislike" title="Nicht mein Ding – ausblenden">👎</button>
           <button class="act save" title="Auf die Merkliste">Merken</button>
           <a class="act tickets" target="_blank" rel="noopener">Tickets</a>
-          <span class="resale"></span>
+          <button class="act wanted" hidden>Karten gesucht?</button>
           <span class="match"></span>
         </div>
       </div>
     </article>
   </template>
 
-  <script src="app.js?v=5" type="module"></script>
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <h3 id="sheet-title">Karten gesucht?</h3>
+      <p class="sheet-ev" id="sheet-ev"></p>
+      <ul class="sheet-list" id="sheet-list"></ul>
+      <button class="btn wide" id="sheet-close">Schließen</button>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden><span id="toast-text"></span><button id="toast-undo">Rückgängig</button></div>
+
+  <script src="app.js?v=6" type="module"></script>
 </body>
 </html>

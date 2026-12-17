@@ -61,9 +61,9 @@ venues:
 
   - id: barclays-arena
     name: Barclays Arena
-    url: https://www.barclays-arena-hamburg.de/
-    program: [https://www.barclays-arena-hamburg.de/events]
-    categories: [musik]
+    url: https://www.barclays-arena.de/
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/barclays-arena-hamburg/]
+    categories: [musik, sport, comedy]
     size: gross
     district: Bahrenfeld
 
@@ -71,7 +71,7 @@ venues:
     name: Sporthalle Hamburg
     url: https://www.sporthallehamburg.de/
     program: [https://www.sporthallehamburg.de/]
-    categories: [musik]
+    categories: [musik, sport, comedy]
     size: gross
     district: Winterhude
 
@@ -360,3 +360,89 @@ venues:
     categories: [buehne, vortrag]
     size: klein
     district: Borgfelde
+
+  # ---------- Musicals ----------
+  - id: musicals
+    name: Musicals in Hamburg
+    url: https://www.hamburg-tourism.de/sehen-erleben/musicals-shows/musicaltheater/
+    program: [https://www.hamburg-tourism.de/sehen-erleben/musicals-shows/musicaltheater/]
+    categories: [buehne]
+    size: gross
+    district: verschiedene Theater
+
+  - id: theater-im-hafen
+    name: Stage Theater im Hafen
+    url: https://www.stage-entertainment.de/theater/stage-theater-im-hafen-hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-im-hafen-hamburg/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-im-hafen/]
+    categories: [buehne]
+    size: gross
+    district: Steinwerder
+
+  - id: theater-an-der-elbe
+    name: Stage Theater an der Elbe
+    url: https://www.stage-entertainment.de/theater/stage-theater-an-der-elbe-hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-an-der-elbe/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-an-der-elbe-hamburg/]
+    categories: [buehne]
+    size: gross
+    district: Steinwerder
+
+  - id: neue-flora
+    name: Stage Theater Neue Flora
+    url: https://www.stage-entertainment.de/theater/stage-theater-neue-flora-hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-neue-flora/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-neue-flora-hamburg/]
+    categories: [buehne]
+    size: gross
+    district: Altona
+
+  - id: operettenhaus
+    name: Stage Operettenhaus
+    url: https://www.stage-entertainment.de/theater/stage-operettenhaus-hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-operettenhaus/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-operettenhaus-hamburg/]
+    categories: [buehne]
+    size: gross
+    district: St. Pauli
+
+  - id: mehr-theater
+    name: Mehr! Theater am Großmarkt
+    url: https://www.mehr-theater.de/
+    program: [https://www.mehr-theater.de/]
+    categories: [buehne, musik]
+    size: gross
+    district: Hammerbrook
+
+  # ---------- Sport ----------
+  - id: volksparkstadion
+    name: Volksparkstadion (HSV)
+    url: https://www.hsv.de/
+    program: []
+    adapter: openligadb
+    team: Hamburger SV
+    categories: [sport]
+    size: gross
+    district: Bahrenfeld
+
+  - id: millerntor
+    name: Millerntor-Stadion (FC St. Pauli)
+    url: https://www.fcstpauli.com/
+    program: []
+    adapter: openligadb
+    team: St. Pauli
+    categories: [sport]
+    size: gross
+    district: St. Pauli
+
+  - id: towers
+    name: Inselpark Arena (Veolia Towers)
+    url: https://www.hamburgtowers.de/
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/inselpark-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/edel-optics-de-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/edel-opticsde-arena/]
+    categories: [sport, musik]
+    size: mittel
+    district: Wilhelmsburg
+
+  - id: etv-volleyball
+    name: CU Arena (ETV Volleyball)
+    url: https://www.etv-hamburg.de/
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/cu-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/cu-arena-hamburg/]
+    categories: [sport, musik]
+    size: mittel
+    district: Neugraben
