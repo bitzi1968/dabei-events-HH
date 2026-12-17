@@ -13,7 +13,7 @@ const PAGE = 150;
 
 const STORE_KEY = "dabei.profile.v1";
 const state = {
-  data: null, venues: {}, range: "week", date: null, cat: "all", q: "", size: "", sort: "match",
+  data: null, venues: {}, range: "week", date: null, cat: "all", q: "", size: "", sort: "date",
   lastminute: false, hideDisliked: true, shown: PAGE,
   profile: loadProfile(),
 };
@@ -101,6 +101,14 @@ function rate(ev, value) {
   render();
 }
 
+const isFav = (id) => (state.profile.venues[id] || 0) > 0;
+function toggleFav(id) {
+  if (isFav(id)) delete state.profile.venues[id]; else state.profile.venues[id] = 1;
+  saveProfile();
+  render();
+  if (document.getElementById("view-sources").classList.contains("active")) renderSources();
+}
+
 function toggleSave(ev) {
   const s = state.profile.saved;
   if (s[ev.id]) delete s[ev.id]; else s[ev.id] = ev;
@@ -132,7 +140,8 @@ function filtered() {
     if (!inRange) continue;
     if (state.cat !== "all" && ev.category !== state.cat) continue;
     const venue = state.venues[ev.venue] || {};
-    if (state.size && venue.size !== state.size) continue;
+    if (state.size === "fav") { if (!isFav(ev.venue)) continue; }
+    else if (state.size && venue.size !== state.size) continue;
     if (q && !(eventText(ev) + " " + (venue.name || "").toLowerCase() + " " + ev.tags.join(" ")).includes(q)) continue;
     const sc = score(ev);
     if (state.hideDisliked && sc.s <= -100) continue;
@@ -166,7 +175,12 @@ function eventCard(ev, sc) {
   node.querySelector(".date").textContent = f.date;
   node.querySelector(".time").textContent = f.time;
   node.querySelector(".cat").textContent = CAT_LABEL[ev.category] || ev.category;
-  node.querySelector(".venue").textContent = venue.name + (venue.district ? " · " + venue.district : "");
+  node.querySelector(".venue").textContent = venue.name;
+  node.querySelector(".district").textContent = venue.district || "";
+  const fav = node.querySelector(".fav");
+  fav.textContent = isFav(ev.venue) ? "★" : "☆";
+  fav.classList.toggle("on", isFav(ev.venue));
+  fav.onclick = () => toggleFav(ev.venue);
   const flags = node.querySelector(".flags");
   if (ev.cancelled) flags.insertAdjacentHTML("beforeend", '<span class="cancel">abgesagt</span>');
   if (ev.sold_out) flags.insertAdjacentHTML("beforeend", '<span class="sold">ausverkauft</span>');
@@ -217,7 +231,15 @@ function renderDiscover() {
     return;
   }
   const frag = document.createDocumentFragment();
-  items.slice(0, state.shown).forEach(({ ev, sc }) => frag.append(eventCard(ev, sc)));
+  let lastDay = null;
+  items.slice(0, state.shown).forEach(({ ev, sc }) => {
+    const card = eventCard(ev, sc);
+    const day = ev.start.slice(0, 10);
+    // doppelter Abstand zum Vortag (nur bei Sortierung nach Datum sinnvoll)
+    if (state.sort === "date" && lastDay && day !== lastDay) card.classList.add("new-day");
+    lastDay = day;
+    frag.append(card);
+  });
   list.append(frag);
   if (items.length > state.shown) {
     const more = document.createElement("button");
@@ -234,7 +256,14 @@ function renderSaved() {
   const list = document.getElementById("saved-list");
   list.replaceChildren();
   if (!saved.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt. Tippe ☆ bei einer Veranstaltung.</div>'; return; }
-  saved.forEach((ev) => list.append(eventCard(ev, score(ev))));
+  let lastDay = null;
+  saved.forEach((ev) => {
+    const card = eventCard(ev, score(ev));
+    const day = ev.start.slice(0, 10);
+    if (lastDay && day !== lastDay) card.classList.add("new-day");
+    lastDay = day;
+    list.append(card);
+  });
 }
 
 function triChips(container, entries, store) {
@@ -286,11 +315,15 @@ async function renderSources() {
     const s = byVenue[v.id];
     const row = document.createElement("div");
     row.className = "card src" + (!s || !s.count ? " bad" : "");
-    row.innerHTML = `<div><a class="n" target="_blank" rel="noopener"></a><div class="m"></div></div><div class="m"></div><div class="n"></div>`;
+    row.innerHTML = `<button class="star" title="Lieblingsort"></button><div><a class="n" target="_blank" rel="noopener"></a><div class="m"></div></div><div class="m"></div><div class="n"></div>`;
+    const star = row.querySelector(".star");
+    star.textContent = isFav(v.id) ? "★" : "☆";
+    star.classList.toggle("on", isFav(v.id));
+    star.onclick = () => toggleFav(v.id);
     const a = row.querySelector("a"); a.href = v.url; a.textContent = v.name;
     row.querySelector(".m").textContent = `${SIZE_LABEL[v.size] || ""} · ${v.district || ""}`;
-    row.children[1].textContent = s ? (s.error ? "Fehler" : s.kept_previous ? "alte Daten" : s.method) : "–";
-    row.children[2].textContent = s ? s.count : "–";
+    row.children[2].textContent = s ? (s.error ? "Fehler" : s.kept_previous ? "alte Daten" : s.count ? "aktiv" : "noch kein Parser") : "–";
+    row.children[3].textContent = s ? s.count : "–";
     box.append(row);
   }
 }
@@ -353,7 +386,15 @@ function bind() {
   };
 }
 
+function hideSplash(started) {
+  const splash = document.getElementById("splash");
+  if (!splash) return;
+  const wait = Math.max(0, 1800 - (Date.now() - started));
+  setTimeout(() => { splash.classList.add("gone"); setTimeout(() => splash.remove(), 600); }, wait);
+}
+
 async function init() {
+  const started = Date.now();
   bind();
   try {
     const res = await fetch("data/events.json", { cache: "no-cache" });
@@ -373,6 +414,7 @@ async function init() {
   }
   saveProfile();
   render();
+  hideSplash(started);
 }
 
 init();

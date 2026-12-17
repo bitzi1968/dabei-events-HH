@@ -25,10 +25,11 @@ MONTHS = {
 }
 
 _month_re = "|".join(sorted(MONTHS, key=len, reverse=True))
-RE_NUMERIC = re.compile(r"(?<!\d)(\d{1,2})\.\s?(\d{1,2})\.(?:\s?(\d{4}|\d{2})(?!\d))?")
+RE_NUMERIC = re.compile(r"(?<!\d)(\d{1,2})\.\s?(\d{1,2})\.(?:\s?(\d{4})(?!\d)|(\d{2})(?![\d:.]))?")
 RE_WORDY = re.compile(r"(?<!\d)(\d{1,2})\.?\s+(" + _month_re + r")\.?(?:\s+(\d{4}))?", re.I)
+RE_SLASH = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?:/(\d{4}|\d{2}))?(?![\d/])")
 RE_ISO = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
-RE_TIME = re.compile(r"(?<!\d)([01]?\d|2[0-3])[:.]([0-5]\d)(?!\d)\s*(?:uhr|h)?", re.I)
+RE_TIME = re.compile(r"(?<![\d.])([01]?\d|2[0-3])(?::([0-5]\d)(?!\d)|\.([0-5]\d)\s*(?:uhr|h)\b)", re.I)
 RE_TIME_UHR = re.compile(r"(?<!\d)([01]?\d|2[0-3])\s*uhr", re.I)
 
 
@@ -78,7 +79,7 @@ def parse_german(text: str, ref: date | None = None) -> datetime | None:
         if m:
             day, month = int(m[1]), int(m[2])
             if 1 <= month <= 12 and 1 <= day <= 31:
-                year = m[3]
+                year = m[3] or m[4]
                 if year:
                     year = int(year) + (2000 if len(year) == 2 else 0)
                 else:
@@ -97,6 +98,16 @@ def parse_german(text: str, ref: date | None = None) -> datetime | None:
             except ValueError:
                 d = None
     if d is None:
+        m = RE_SLASH.search(text)
+        if m:
+            day, month = int(m[1]), int(m[2])
+            if 1 <= month <= 12 and 1 <= day <= 31:
+                year = int(m[3]) + (2000 if m[3] and len(m[3]) == 2 else 0) if m[3] else _infer_year(month, day, ref)
+                try:
+                    d = date(year, month, day)
+                except ValueError:
+                    d = None
+    if d is None:
         return None
     hour, minute = 0, 0
     rest = text
@@ -105,7 +116,7 @@ def parse_german(text: str, ref: date | None = None) -> datetime | None:
     t = RE_TIME.search(rest) or RE_TIME_UHR.search(rest)
     if t:
         hour = int(t[1])
-        minute = int(t[2]) if t.lastindex and t.lastindex >= 2 else 0
+        minute = int(next((g for g in t.groups()[1:] if g), 0))
     return datetime(d.year, d.month, d.day, hour, minute, tzinfo=TZ)
 
 

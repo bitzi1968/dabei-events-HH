@@ -41,8 +41,31 @@ def _block_date(el: Tag):
     return parse_german(el.get_text(" ", strip=True)[:400])
 
 
+TITLE_PRIORITY = ["h1, h2, h3, h4, h5", "[class*=title], [class*=headline], [class*=Title]",
+                  "[class*=name], [class*=artist]", "a", "strong, b"]
+RE_NOISE = re.compile(r"^(tickets?|karten|info|mehr|details|merken|buchen|ausverkauft|restkarten|uhr|jetzt.*)$", re.I)
+
+
+def _is_title_like(text: str) -> bool:
+    if len(text) < 3 or RE_NOISE.match(text):
+        return False
+    if parse_german(text) and len(text) < 30:
+        return False
+    if re.fullmatch(r"[\d:.\s]+(uhr)?", text, re.I):
+        return False
+    return True
+
+
+def _pick_title(el: Tag) -> Tag | None:
+    for sel in TITLE_PRIORITY:
+        for node in el.select(sel):
+            if _is_title_like(node.get_text(" ", strip=True)):
+                return node
+    return None
+
+
 def _block_title(el: Tag) -> tuple[str, str | None]:
-    node = el.select_one(TITLE_SEL)
+    node = _pick_title(el)
     title = node.get_text(" ", strip=True) if node else ""
     link = None
     a = (node.find("a", href=True) if node else None) or el.find("a", href=True)
