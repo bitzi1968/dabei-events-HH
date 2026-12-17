@@ -53,6 +53,7 @@ function rangeBounds() {
       const a = new Date(y, m - 1, 1), b = new Date(y, m, 1);
       return [a < earliest ? earliest : a, b];
     }
+    case "all": return [earliest, new Date(8640000000000000)];
     case "date": { const d = startOfDay(new Date(state.date + "T00:00")); return [d < earliest ? earliest : d, addDays(d, 1)]; }
   }
   return [earliest, new Date(8640000000000000)];
@@ -216,6 +217,7 @@ function filtered() {
     if (q && !(eventText(ev) + " " + (venue.name || "").toLowerCase() + " " + ev.tags.join(" ")).includes(q)) continue;
     const sc = score(ev);
     if (sc.s <= -100) continue;
+    if (state.onlyNew && !isNew(ev)) continue;
     if (state.lastminute && (ev.sold_out || ev.cancelled)) continue;
     out.push({ ev, sc });
   }
@@ -301,7 +303,7 @@ function renderDiscover() {
   list.replaceChildren();
   const items = filtered();
   const venuesWithHits = new Set(items.map((i) => i.ev.venue)).size;
-  document.getElementById("summary").textContent =
+  document.getElementById("summary").textContent = (state.onlyNew ? "Neu angekündigt · " : "") +
     `${items.length} Veranstaltungen an ${venuesWithHits} Orten` + (state.data.generated ? ` · Stand ${new Date(state.data.generated).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })}` : "");
   if (!items.length) {
     list.innerHTML = '<div class="empty">Nichts gefunden. Probier einen anderen Zeitraum oder eine andere Kategorie.</div>';
@@ -410,7 +412,6 @@ function render() {
   renderDiscover();
   renderSaved();
   if (document.getElementById("view-home").classList.contains("active")) renderHome();
-  if (document.getElementById("view-ahead").classList.contains("active")) renderAhead();
   if (document.getElementById("view-profile").classList.contains("active")) renderProfile();
 }
 
@@ -432,33 +433,6 @@ function topBy(list, n, fn) {
 }
 
 function inRange(ev, [a, b]) { const s = new Date(ev.start); return s >= a && s < b; }
-
-function monthBuckets(events) {
-  const now = new Date();
-  const buckets = [];
-  for (let i = 0; i < 12; i++) {
-    const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
-    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
-    const evs = events.filter((e) => e.start.startsWith(key));
-    if (!evs.length) continue;
-    buckets.push({ key, label: MONTHS[d.getMonth()], year: d.getFullYear(), evs, top: topBy(evs, 1, highlight)[0] });
-  }
-  return buckets;
-}
-
-function renderMonths(container, onPick, active) {
-  container.replaceChildren();
-  for (const m of monthBuckets(upcoming())) {
-    const b = document.createElement("button");
-    b.className = "month" + (m.key === active ? " on" : "");
-    const l = document.createElement("b"); l.textContent = m.label + (m.year !== new Date().getFullYear() ? " " + m.year : "");
-    const c = document.createElement("span"); c.className = "n"; c.textContent = m.evs.length + " Termine";
-    const t = document.createElement("span"); t.className = "mtop"; t.textContent = m.top ? m.top.title : "";
-    b.append(l, c, t);
-    b.onclick = () => onPick(m.key);
-    container.append(b);
-  }
-}
 
 let surprisePool = [];
 function renderSurprise() {
@@ -482,6 +456,29 @@ function rangeFor(r) {
   return x;
 }
 
+function fillMini(id, events, emptyText, withBuy = false) {
+  const ol = document.getElementById(id); ol.replaceChildren();
+  for (const e of events) {
+    const li = miniRow(e);
+    const d = new Date(e.start), today = new Date();
+    if (d.toDateString() !== today.toDateString()) {
+      li.querySelector(".t").textContent = d.toDateString() === addDays(today, 1).toDateString() ? "morgen"
+        : `${DAYS[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`;
+    }
+    if (withBuy) {
+      const a = document.createElement("a"); a.className = "buy"; a.href = e.ticket_url || e.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Tickets";
+      li.append(a);
+    }
+    ol.append(li);
+  }
+  if (!events.length) ol.innerHTML = `<li class="empty-mini"></li>`, ol.firstChild.textContent = emptyText;
+}
+
+function pickTop(list, n, fn) {
+  const seen = new Set();
+  return topBy(list, n * 6, fn).filter((e) => !seen.has(e.title) && seen.add(e.title)).slice(0, n);
+}
+
 function renderHome() {
   const name = (state.profile.name || "").trim();
   document.getElementById("hero-hi").textContent = name ? `Hallo ${name},` : "Hallo,";
@@ -489,82 +486,16 @@ function renderHome() {
   const today = up.filter((e) => inRange(e, rangeFor("today")));
   const weekend = up.filter((e) => inRange(e, rangeFor("weekend")));
   const fresh = up.filter((e) => isNew(e));
-  const freshVisit = fresh.filter(isNewSinceVisit);
   document.getElementById("hero-stats").textContent =
     `Heute ${today.length} Veranstaltungen in ${state.data.city || "Hamburg"}` + (fresh.length ? ` · ${fresh.length} neu angekündigt` : "");
-
-  const tl = document.getElementById("tonight-list"); tl.replaceChildren();
+  const taste = (e) => score(e).s + highlight(e) * 0.4;
   const tonight = today.filter((e) => !e.has_time || new Date(e.start).getHours() >= 17 || new Date(e.start) > new Date());
-  topBy(tonight, 3, (e) => score(e).s + highlight(e) * 0.4).forEach((e) => tl.append(miniRow(e)));
-  if (!tl.children.length) tl.innerHTML = '<li class="empty-mini">Heute ist nichts mehr eingetragen.</li>';
-
-  const tk = document.getElementById("tickets-list"); tk.replaceChildren();
+  fillMini("tonight-list", pickTop(tonight, 3, taste).sort((a, b) => a.start.localeCompare(b.start)), "Heute ist nichts mehr eingetragen.");
   const soonAvail = up.filter((e) => inRange(e, [new Date(Date.now() - 3600e3), addDays(startOfDay(new Date()), 2)]) && !e.sold_out && (e.ticket_url || e.price));
-  const seenT = new Set();
-  topBy(soonAvail, 20, (e) => score(e).s + highlight(e) * 0.4).filter((e) => !seenT.has(e.title) && seenT.add(e.title)).slice(0, 4).sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => {
-    const li = miniRow(e);
-    const d = new Date(e.start);
-    if (d.getDate() !== new Date().getDate()) li.querySelector(".t").textContent = "morgen";
-    const a = document.createElement("a"); a.className = "buy"; a.href = e.ticket_url || e.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Tickets";
-    li.append(a); tk.append(li);
-  });
-  if (!tk.children.length) tk.innerHTML = '<li class="empty-mini">Gerade keine freien Karten mit Ticket-Link bekannt.</li>';
-  document.getElementById("weekend-count").textContent = weekend.length;
-  const wt = topBy(weekend, 1, (e) => score(e).s + highlight(e) * 0.4)[0];
-  document.getElementById("weekend-tip").textContent = wt ? `Tipp: ${wt.title}` : "";
-
-  document.getElementById("new-big").textContent = fresh.length || "bald";
-  const nt = topBy(fresh, 1, highlight)[0];
-  document.getElementById("new-tip").textContent = nt ? nt.title + " · " + (state.venues[nt.venue]?.name || "")
-    : "Ab morgen siehst du hier neue Ankündigungen.";
-  const badge = document.getElementById("new-count");
-  badge.hidden = !freshVisit.length; badge.textContent = freshVisit.length;
-
-  renderMonths(document.getElementById("home-months"), (key) => { show("ahead"); renderAhead(key); });
+  fillMini("tickets-list", pickTop(soonAvail, 3, taste).sort((a, b) => a.start.localeCompare(b.start)), "Gerade keine freien Karten mit Ticket-Link bekannt.", true);
+  fillMini("weekend-list", pickTop(weekend, 3, taste).sort((a, b) => a.start.localeCompare(b.start)), "Fürs Wochenende ist noch nichts eingetragen.");
+  fillMini("new-list", pickTop(fresh, 3, highlight), "Ab dem nächsten täglichen Abruf erscheinen hier neue Ankündigungen.");
   if (!document.getElementById("surprise").children.length) renderSurprise();
-}
-
-// ---------- Vorschau: 12-Monats-Zeitleiste ----------
-let aheadCat = "all";
-function renderAhead(scrollKey) {
-  const box = document.getElementById("timeline");
-  box.replaceChildren();
-  let evs = upcoming();
-  if (aheadCat === "new") evs = evs.filter((e) => isNew(e));
-  else if (aheadCat !== "all") evs = evs.filter((e) => e.category === aheadCat);
-  const buckets = monthBuckets(evs);
-  if (!buckets.length) {
-    box.innerHTML = aheadCat === "new"
-      ? '<p class="hint">Neue Ankündigungen erscheinen ab dem nächsten täglichen Abruf.</p>'
-      : '<p class="hint">Keine Termine gefunden.</p>';
-    return;
-  }
-  for (const m of buckets) {
-    const sec = document.createElement("section");
-    sec.className = "tl-month"; sec.id = "m-" + m.key;
-    const h = document.createElement("header");
-    const t = document.createElement("h3"); t.textContent = m.label + " " + m.year;
-    const all = document.createElement("button"); all.className = "link"; all.textContent = `Alle ${m.evs.length}`;
-    all.onclick = () => {
-      state.range = "month"; state.month = m.key; state.shown = PAGE;
-      state.cat = aheadCat === "all" || aheadCat === "new" ? "all" : aheadCat;
-      document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === state.cat));
-      syncRangeChips(); show("discover"); renderDiscover();
-    };
-    h.append(t, all);
-    const list = document.createElement("div"); list.className = "list";
-    // Highlights: max. 5, möglichst unterschiedliche Orte
-    const picks = [], venues = new Set();
-    for (const e of topBy(m.evs, 40, highlight)) {
-      if (venues.has(e.venue) && picks.length < 4) continue;
-      picks.push(e); venues.add(e.venue);
-      if (picks.length === 5) break;
-    }
-    picks.sort((a, b) => a.start.localeCompare(b.start)).forEach((e) => list.append(eventCard(e, score(e))));
-    sec.append(h, list);
-    box.append(sec);
-  }
-  if (scrollKey) document.getElementById("m-" + scrollKey)?.scrollIntoView({ block: "start" });
 }
 
 function syncRangeChips() {
@@ -572,11 +503,19 @@ function syncRangeChips() {
   document.getElementById("date-pick").parentElement.classList.toggle("on", state.range === "date");
 }
 
+function renderAbout() {
+  const g = state.data.generated ? new Date(state.data.generated).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }) : "–";
+  document.getElementById("about-stand").textContent =
+    `${state.data.events.length} Veranstaltungen aus ${Object.keys(state.venues).length} Quellen · zuletzt aktualisiert ${g}`;
+}
+
 function show(view) {
+  document.getElementById("menu").hidden = true;
+  document.getElementById("menu-btn").setAttribute("aria-expanded", "false");
   document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x.dataset.view === view));
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + view));
   if (view === "home") renderHome();
-  if (view === "ahead") renderAhead();
+  if (view === "about") renderAbout();
   if (view === "profile") renderProfile();
   if (view === "sources") renderSources();
   if (view === "saved") renderSaved();
@@ -586,9 +525,9 @@ function show(view) {
 function go(target) {
   state.lastminute = target === "lastminute";
   document.getElementById("lastminute").checked = state.lastminute;
-  if (target === "ahead") return show("ahead");
+  state.onlyNew = target === "new";
   state.cat = "all";
-  state.range = { today: "today", lastminute: "today", weekend: "weekend", all: "4weeks" }[target] || "week";
+  state.range = { today: "today", lastminute: "today", weekend: "weekend", all: "4weeks", new: "all" }[target] || "week";
   state.sort = "date"; document.getElementById("sort").value = "date";
   document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === "all"));
   syncRangeChips();
@@ -602,21 +541,23 @@ function bind() {
   document.querySelectorAll(".tab").forEach((t) => t.onclick = () => show(t.dataset.view));
   document.querySelectorAll("[data-go]").forEach((b) => b.onclick = () => go(b.dataset.go));
   document.querySelectorAll("[data-cat-go]").forEach((b) => b.onclick = () => {
-    state.cat = b.dataset.catGo; state.range = "4weeks"; state.shown = PAGE;
+    state.cat = b.dataset.catGo; state.range = "4weeks"; state.shown = PAGE; state.onlyNew = false; state.lastminute = false;
+    document.getElementById("lastminute").checked = false;
     document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === state.cat));
     syncRangeChips(); show("discover"); renderDiscover();
   });
   document.getElementById("shuffle").onclick = renderSurprise;
+  const menu = document.getElementById("menu"), menuBtn = document.getElementById("menu-btn");
+  menuBtn.onclick = (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; menuBtn.setAttribute("aria-expanded", String(!menu.hidden)); };
+  menu.querySelectorAll("button").forEach((b) => b.onclick = () => show(b.dataset.view));
+  document.addEventListener("click", (e) => { if (!menu.hidden && !menu.contains(e.target)) menu.hidden = true; });
   document.getElementById("sheet-close").onclick = () => { document.getElementById("sheet").hidden = true; };
   document.getElementById("sheet").onclick = (e) => { if (e.target.id === "sheet") e.target.hidden = true; };
-  document.querySelectorAll("#ahead-cats button").forEach((b, _, all) => b.onclick = () => {
-    aheadCat = b.dataset.cat; all.forEach((x) => x.classList.toggle("on", x === b)); renderAhead();
-  });
   document.getElementById("pref-name").onchange = (e) => { state.profile.name = e.target.value.trim(); saveProfile(); };
   const rangeChips = document.querySelectorAll("#range-chips button");
   const datePick = document.getElementById("date-pick");
   rangeChips.forEach((b) => b.onclick = () => {
-    state.range = b.dataset.range; state.shown = PAGE; datePick.value = "";
+    state.range = b.dataset.range; state.shown = PAGE; datePick.value = ""; state.onlyNew = false;
     rangeChips.forEach((x) => x.classList.toggle("on", x === b));
     datePick.parentElement.classList.remove("on");
     renderDiscover();
@@ -629,7 +570,7 @@ function bind() {
     renderDiscover();
   };
   document.querySelectorAll("#cat-chips button").forEach((b, _, all) => b.onclick = () => {
-    state.cat = b.dataset.cat; state.shown = PAGE;
+    state.cat = b.dataset.cat; state.shown = PAGE; state.onlyNew = false;
     all.forEach((x) => x.classList.toggle("on", x === b));
     renderDiscover();
   });
