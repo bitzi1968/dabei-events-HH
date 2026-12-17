@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <div id="splash" aria-hidden="true">
@@ -24,19 +24,22 @@
     <div class="brand">
       <span class="logo">dabei<span class="dot">.</span></span><span class="logo-sub">Events</span>
       <span class="city" id="city">Hamburg</span>
+      <button class="menu-btn" id="menu-btn" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
     <nav class="tabs" role="tablist">
-      <button class="tab active" data-view="home">Start</button>
-      <button class="tab" data-view="discover">Entdecken</button>
-      <button class="tab" data-view="ahead">Vorschau <span id="new-count" class="badge" hidden></span></button>
+      <button class="tab active" data-view="home">Überblick</button>
+      <button class="tab" data-view="discover">Suche</button>
       <button class="tab" data-view="saved">Merkliste <span id="saved-count" class="badge" hidden></span></button>
       <button class="tab" data-view="profile">Mein Geschmack</button>
-      <button class="tab" data-view="sources">Quellen</button>
     </nav>
+    <div class="menu" id="menu" hidden>
+      <button data-view="sources">Quellen</button>
+      <button data-view="about">Über dabei Events</button>
+    </div>
   </header>
 
   <main>
-    <!-- Entdecken -->
+    <!-- Überblick -->
     <section id="view-home" class="view active">
       <div class="hero">
         <p class="hero-claim">Mehr erleben. Nichts verpassen.</p>
@@ -45,6 +48,17 @@
         <p class="hero-stats" id="hero-stats"></p>
       </div>
       <div class="tiles">
+        <article class="tile tile-wide" id="tile-what">
+          <header><h2>Was suchst du?</h2></header>
+          <div class="what">
+            <button data-cat-go="musik"><b>Musik</b><span>Konzerte, Clubs, Klassik</span></button>
+            <button data-cat-go="buehne"><b>Bühne</b><span>Theater, Oper, Musical</span></button>
+            <button data-cat-go="vortrag"><b>Vorträge</b><span>Lesungen, Talks</span></button>
+            <button data-cat-go="comedy"><b>Comedy</b><span>Kabarett, Stand-up</span></button>
+            <button data-cat-go="sport"><b>Sport</b><span>Fußball, Handball, Basketball</span></button>
+            <button data-cat-go="party"><b>Party</b><span>Clubnächte, DJs</span></button>
+          </div>
+        </article>
         <article class="tile tile-wide tile-dark" id="tile-tonight">
           <header><h2>Heute Abend</h2><button class="link" data-go="today">Alle zeigen</button></header>
           <ol class="mini" id="tonight-list"></ol>
@@ -54,55 +68,29 @@
           <p class="sub">Heute und morgen, mit freien Tickets</p>
           <ol class="mini light" id="tickets-list"></ol>
         </article>
-        <article class="tile" id="tile-weekend">
-          <header><h2>Dieses Wochenende</h2></header>
-          <p class="big" id="weekend-count">–</p>
-          <p class="sub" id="weekend-tip"></p>
-          <button class="link" data-go="weekend">Ansehen</button>
+        <article class="tile tile-wide" id="tile-weekend">
+          <header><h2>Dieses Wochenende</h2><button class="link" data-go="weekend">Alle zeigen</button></header>
+          <ol class="mini light" id="weekend-list"></ol>
         </article>
-        <article class="tile tile-accent" id="tile-new">
-          <header><h2>Neu angekündigt</h2></header>
-          <p class="big" id="new-big">–</p>
-          <p class="sub" id="new-tip"></p>
-          <button class="link" data-go="ahead">Zur Vorschau</button>
+        <article class="tile tile-wide tile-accent" id="tile-new">
+          <header><h2>Neu angekündigt</h2><button class="link" data-go="new">Alle zeigen</button></header>
+          <ol class="mini light" id="new-list"></ol>
         </article>
         <article class="tile tile-wide" id="tile-surprise">
           <header><h2>Überrasch mich</h2><button class="link" id="shuffle">Noch ein Tipp</button></header>
           <div id="surprise"></div>
         </article>
-        <article class="tile tile-wide" id="tile-what">
-          <header><h2>Was suchst du?</h2></header>
-          <div class="what">
-            <button data-cat-go="musik"><b>Musik</b><span>Konzerte, Clubs, Klassik</span></button>
-            <button data-cat-go="buehne"><b>Bühne</b><span>Theater, Oper, Tanz</span></button>
-            <button data-cat-go="vortrag"><b>Vorträge</b><span>Lesungen, Talks</span></button>
-            <button data-cat-go="comedy"><b>Comedy</b><span>Kabarett, Stand-up</span></button>
-            <button data-cat-go="sport"><b>Sport</b><span>HSV, St. Pauli, Handball, Basketball</span></button>
-            <button data-go="ahead"><b>Vorausplanen</b><span>Highlights der nächsten Monate</span></button>
-          </div>
-        </article>
-        <article class="tile tile-wide" id="tile-year">
-          <header><h2>Das Jahr im Blick</h2><button class="link" data-go="ahead">Vorschau</button></header>
-          <div class="months" id="home-months"></div>
-        </article>
       </div>
       <button class="btn wide" data-go="all">Alles durchsuchen</button>
     </section>
 
-    <!-- Vorschau / Langfristig -->
-    <section id="view-ahead" class="view">
-      <h2 class="sec">Die nächsten 12 Monate</h2>
-      <p class="hint">Die Highlights jedes Monats. <span class="lg-new">neu</span> = frisch angekündigt, <span class="lg-onsale">Vorverkauf ab …</span> = Karten gibt es bald.</p>
-      <div class="chips" id="ahead-cats">
-        <button data-cat="all" class="on">Alles</button>
-        <button data-cat="musik">Musik</button>
-        <button data-cat="buehne">Bühne</button>
-        <button data-cat="sport">Sport</button>
-        <button data-cat="comedy">Comedy</button>
-        <button data-cat="vortrag">Vorträge</button>
-        <button data-cat="new">Nur neue</button>
+    <section id="view-about" class="view">
+      <div class="card pad about">
+        <div class="about-logo">dabei<span>.</span> <small>Events</small></div>
+        <p><b>dabei Events</b> ist eine private App, die den Nutzer auf Veranstaltungen in der Umgebung hinweisen möchte.</p>
+        <p>Ziel der App ist es, möglichst viele Live-Events zu erleben und keine zu verpassen.</p>
+        <p class="hint" id="about-stand"></p>
       </div>
-      <div id="timeline" class="timeline"></div>
     </section>
 
     <section id="view-discover" class="view">
@@ -229,6 +217,6 @@
   </div>
   <div id="toast" class="toast" hidden><span id="toast-text"></span><button id="toast-undo">Rückgängig</button></div>
 
-  <script src="app.js?v=6" type="module"></script>
+  <script src="app.js?v=7" type="module"></script>
 </body>
 </html>
