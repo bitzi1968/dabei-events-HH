@@ -1,0 +1,79 @@
+"""Ordnet Events Kategorien und Stil-Tags zu (einfache Stichwortliste)."""
+from __future__ import annotations
+
+import re
+
+# Tag -> Stichworte (Kleinschreibung, Regex-Teile)
+TAGS = {
+    "klassik": [r"sinfonie", r"symphon", r"philharmoni", r"orchester", r"klavierabend", r"streichquartett",
+                r"kammermusik", r"beethoven", r"mozart", r"brahms", r"bach\b", r"mahler", r"schubert", r"klassik"],
+    "oper": [r"\boper\b", r"opera", r"operette", r"libretto"],
+    "ballett": [r"ballett", r"ballet"],
+    "tanz": [r"\btanz", r"choreograf", r"choreograph", r"\bdance\b"],
+    "jazz": [r"\bjazz", r"swing", r"bebop", r"big ?band", r"quartet\b", r"\btrio\b"],
+    "neue musik": [r"neue musik", r"zeitgenössisch", r"contemporary music", r"elektroakust"],
+    "chor": [r"\bchor\b", r"choir", r"vokalensemble"],
+    "weltmusik": [r"weltmusik", r"world music", r"flamenco", r"fado", r"tango", r"klezmer", r"balkan", r"afro"],
+    "rock": [r"\brock\b", r"rock'n'roll", r"hard rock", r"stoner"],
+    "metal": [r"metal", r"doom", r"hardcore"],
+    "punk": [r"\bpunk", r"post-punk", r"emo\b"],
+    "indie": [r"\bindie", r"alternative", r"shoegaze", r"dream pop"],
+    "pop": [r"\bpop\b", r"popmusik", r"tour 20\d\d"],
+    "singer-songwriter": [r"singer.?songwriter", r"liedermacher", r"akustik", r"acoustic", r"unplugged"],
+    "folk": [r"\bfolk", r"americana", r"country", r"bluegrass"],
+    "elektronisch": [r"techno", r"\bhouse\b", r"electronic", r"elektronisch", r"\bdj\b", r"\bdjs\b", r"ambient", r"drum ?& ?bass", r"rave"],
+    "hiphop": [r"hip.?hop", r"\brap\b", r"rapper", r"\bgrime\b"],
+    "soul/funk": [r"\bsoul\b", r"\bfunk", r"r&b", r"rnb", r"motown", r"disco"],
+    "blues": [r"\bblues"],
+    "schlager": [r"schlager"],
+    "musical": [r"musical"],
+    "theater": [r"schauspiel", r"\bstück\b", r"inszenierung", r"premiere", r"\bregie\b", r"theater"],
+    "kabarett": [r"kabarett", r"satire", r"politsatire"],
+    "comedy": [r"comedy", r"stand.?up", r"comedian", r"impro"],
+    "lesung": [r"lesung", r"liest\b", r"\blesen\b", r"buchpremiere", r"roman", r"literatur", r"poetry slam", r"slam"],
+    "vortrag": [r"vortrag", r"vorlesung", r"\btalk\b", r"\bkeynote", r"lecture"],
+    "diskussion": [r"diskussion", r"podium", r"gespräch", r"im dialog", r"debatte"],
+    "wissenschaft": [r"wissenschaft", r"forschung", r"astronom", r"physik", r"klima", r"\bki\b", r"künstliche intelligenz"],
+    "politik": [r"politik", r"demokratie", r"europa", r"gesellschaft"],
+    "kinder": [r"kinder", r"familien", r"\bkids\b", r"ab \d jahren"],
+    "party": [r"\bparty\b", r"clubnacht", r"\bnight\b", r"tanzabend"],
+    "festival": [r"festival"],
+}
+
+CATEGORY_FROM_TAGS = {
+    "vortrag": {"lesung", "vortrag", "diskussion", "wissenschaft", "politik"},
+    "comedy": {"comedy", "kabarett"},
+    "buehne": {"theater", "oper", "ballett", "tanz", "musical"},
+    "party": {"party", "elektronisch"},
+}
+
+SCHEMA_CATEGORY = {
+    "musicevent": "musik", "theaterevent": "buehne", "comedyevent": "comedy",
+    "danceevent": "buehne", "literaryevent": "vortrag", "educationevent": "vortrag",
+}
+
+_compiled = {tag: re.compile("|".join(words), re.I) for tag, words in TAGS.items()}
+
+
+def tags_for(text: str) -> list[str]:
+    return [tag for tag, rx in _compiled.items() if rx.search(text or "")]
+
+
+def categorize(event: dict, venue: dict) -> tuple[str, list[str]]:
+    text = " ".join(filter(None, [event.get("title"), event.get("subtitle"), event.get("description")]))
+    tags = tags_for(text)
+    venue_cats = venue.get("categories") or ["musik"]
+    schema = event.get("schema_type")
+    if schema in SCHEMA_CATEGORY and SCHEMA_CATEGORY[schema] in venue_cats + ["musik", "buehne", "vortrag"]:
+        return SCHEMA_CATEGORY[schema], tags
+    tagset = set(tags)
+    # Stärkste Hinweise aus dem Text, aber nur wenn die Spielstätte das anbietet
+    # (oder der Hinweis sehr eindeutig ist).
+    for cat in ("vortrag", "comedy", "buehne", "party"):
+        if tagset & CATEGORY_FROM_TAGS[cat] and cat in venue_cats:
+            return cat, tags
+    if len(venue_cats) == 1:
+        return venue_cats[0], tags
+    if tagset & {"lesung", "vortrag", "diskussion"}:
+        return "vortrag", tags
+    return venue_cats[0], tags

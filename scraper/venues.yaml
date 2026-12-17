@@ -1,0 +1,317 @@
+# Hamburger Spielstätten, die regelmäßig abgefragt werden.
+#
+# Felder:
+#   id          eindeutiger Kurzname
+#   name        Anzeigename
+#   url         Startseite
+#   program     Programm-/Spielplanseite(n), die abgefragt werden
+#   categories  Standardkategorien: musik, buehne, vortrag, party, comedy
+#   size        gross | mittel | klein  (für die Mischung "große Häuser und kleine Clubs")
+#   district    Stadtteil
+#   adapter     optional: spezieller Parser in scraper/adapters/<adapter>.py
+#               ohne Angabe: generische Erkennung (schema.org JSON-LD, Microdata, iCal)
+#   resale      optional: offizielle Restkarten/Warteliste/Ticketbörse der Spielstätte
+#   enabled     false = vorübergehend aus
+
+city: Hamburg
+
+venues:
+  # ---------- Große Häuser ----------
+  - id: elbphilharmonie
+    name: Elbphilharmonie & Laeiszhalle
+    url: https://www.elbphilharmonie.de/
+    program: [https://www.elbphilharmonie.de/de/programm/]
+    categories: [musik]
+    size: gross
+    district: HafenCity / Neustadt
+    resale: https://www.elbphilharmonie.de/de/ticketboerse
+
+  - id: staatsoper
+    name: Staatsoper Hamburg
+    url: https://www.staatsoper-hamburg.de/
+    program: [https://www.staatsoper-hamburg.de/de/spielplan/]
+    categories: [musik, buehne]
+    size: gross
+    district: Neustadt
+
+  - id: thalia
+    name: Thalia Theater
+    url: https://www.thalia-theater.de/
+    program: [https://www.thalia-theater.de/spielplan]
+    categories: [buehne]
+    size: gross
+    district: Altstadt
+
+  - id: schauspielhaus
+    name: Deutsches Schauspielhaus
+    url: https://schauspielhaus.de/
+    program: [https://schauspielhaus.de/spielplan]
+    categories: [buehne]
+    size: gross
+    district: St. Georg
+
+  - id: kampnagel
+    name: Kampnagel
+    url: https://www.kampnagel.de/
+    program: [https://www.kampnagel.de/programm/]
+    categories: [buehne, musik]
+    size: gross
+    district: Winterhude
+
+  - id: barclays-arena
+    name: Barclays Arena
+    url: https://www.barclays-arena-hamburg.de/
+    program: [https://www.barclays-arena-hamburg.de/events]
+    categories: [musik]
+    size: gross
+    district: Bahrenfeld
+
+  - id: sporthalle
+    name: Sporthalle Hamburg
+    url: https://www.sporthallehamburg.de/
+    program: [https://www.sporthallehamburg.de/events/]
+    categories: [musik]
+    size: gross
+    district: Winterhude
+
+  - id: st-pauli-theater
+    name: St. Pauli Theater
+    url: https://www.st-pauli-theater.de/
+    program: [https://www.st-pauli-theater.de/spielplan/]
+    categories: [buehne]
+    size: gross
+    district: St. Pauli
+
+  - id: schmidts
+    name: Schmidt Theater & Schmidts Tivoli
+    url: https://www.tivoli.de/
+    program: [https://www.tivoli.de/spielplan/]
+    categories: [buehne, comedy]
+    size: gross
+    district: St. Pauli
+
+  - id: ernst-deutsch
+    name: Ernst Deutsch Theater
+    url: https://www.ernst-deutsch-theater.de/
+    program: [https://www.ernst-deutsch-theater.de/spielplan/]
+    categories: [buehne]
+    size: gross
+    district: Uhlenhorst
+
+  # ---------- Mittlere Clubs & Häuser ----------
+  - id: grosse-freiheit
+    name: Große Freiheit 36
+    url: https://www.grossefreiheit36.de/
+    program: [https://www.grossefreiheit36.de/]
+    categories: [musik]
+    size: mittel
+    district: St. Pauli
+
+  - id: docks
+    name: Docks & Prinzenbar
+    url: https://www.docks.de/
+    program: [https://www.docks.de/]
+    categories: [musik, party]
+    size: mittel
+    district: St. Pauli
+
+  - id: markthalle
+    name: Markthalle
+    url: https://www.markthalle-hamburg.de/
+    program: [https://www.markthalle-hamburg.de/]
+    categories: [musik]
+    size: mittel
+    district: Altstadt
+
+  - id: fabrik
+    name: Fabrik
+    url: https://www.fabrik.de/
+    program: [https://www.fabrik.de/programm/]
+    categories: [musik]
+    size: mittel
+    district: Ottensen
+
+  - id: uebel-gefaehrlich
+    name: Uebel & Gefährlich
+    url: https://www.uebelundgefaehrlich.com/
+    program: [https://www.uebelundgefaehrlich.com/]
+    categories: [musik, party]
+    size: mittel
+    district: St. Pauli
+
+  - id: mojo
+    name: Mojo Club
+    url: https://mojo.de/
+    program: [https://mojo.de/]
+    categories: [musik, party]
+    size: mittel
+    district: St. Pauli
+
+  - id: gruenspan
+    name: Gruenspan
+    url: https://www.gruenspan.de/
+    program: [https://www.gruenspan.de/]
+    categories: [musik]
+    size: mittel
+    district: St. Pauli
+
+  - id: knust
+    name: Knust
+    url: https://www.knusthamburg.de/
+    program: [https://www.knusthamburg.de/programm/]
+    categories: [musik]
+    size: mittel
+    district: St. Pauli
+
+  - id: kulturkirche
+    name: Kulturkirche Altona
+    url: https://www.kulturkirche.de/
+    program: [https://www.kulturkirche.de/veranstaltungen/]
+    categories: [musik]
+    size: mittel
+    district: Altona
+
+  - id: kammerspiele
+    name: Hamburger Kammerspiele
+    url: https://www.hamburger-kammerspiele.de/
+    program: [https://www.hamburger-kammerspiele.de/spielplan/]
+    categories: [buehne]
+    size: mittel
+    district: Rotherbaum
+
+  - id: literaturhaus
+    name: Literaturhaus Hamburg
+    url: https://www.literaturhaus-hamburg.de/
+    program: [https://www.literaturhaus-hamburg.de/programm/]
+    categories: [vortrag]
+    size: mittel
+    district: Uhlenhorst
+
+  - id: koerber-forum
+    name: KörberForum
+    url: https://koerber-stiftung.de/koerberforum/
+    program: [https://koerber-stiftung.de/veranstaltungen/]
+    categories: [vortrag]
+    size: mittel
+    district: HafenCity
+
+  - id: planetarium
+    name: Planetarium Hamburg
+    url: https://www.planetarium-hamburg.de/
+    program: [https://www.planetarium-hamburg.de/de/programm]
+    categories: [vortrag, musik]
+    size: mittel
+    district: Winterhude
+
+  # ---------- Kleine Clubs & Bühnen ----------
+  - id: molotow
+    name: Molotow
+    url: https://www.molotowclub.com/
+    program: [https://www.molotowclub.com/programm/]
+    categories: [musik]
+    size: klein
+    district: St. Pauli
+
+  - id: logo
+    name: Logo
+    url: https://www.logohamburg.de/
+    program: [https://www.logohamburg.de/]
+    categories: [musik]
+    size: klein
+    district: Rotherbaum
+
+  - id: nochtspeicher
+    name: Nochtspeicher
+    url: https://www.nochtspeicher.de/
+    program: [https://www.nochtspeicher.de/]
+    categories: [musik, vortrag]
+    size: klein
+    district: St. Pauli
+
+  - id: hafenklang
+    name: Hafenklang
+    url: https://hafenklang.club/
+    program: [https://hafenklang.club/]
+    categories: [musik]
+    size: klein
+    district: Altona
+
+  - id: golem
+    name: Golem
+    url: https://golem.kr/
+    program: [https://golem.kr/]
+    categories: [musik, vortrag, party]
+    size: klein
+    district: St. Pauli
+
+  - id: birdland
+    name: Jazzclub Birdland
+    url: https://www.jazzclub-birdland.de/
+    program: [https://www.jazzclub-birdland.de/]
+    categories: [musik]
+    size: klein
+    district: Eimsbüttel
+
+  - id: stage-club
+    name: Stage Club
+    url: https://www.stageclub.de/
+    program: [https://www.stageclub.de/]
+    categories: [musik]
+    size: klein
+    district: Altona
+
+  - id: freundlich-kompetent
+    name: Freundlich + Kompetent
+    url: https://freundlichundkompetent.de/
+    program: [https://freundlichundkompetent.de/]
+    categories: [musik]
+    size: klein
+    district: Horn
+
+  - id: haekken
+    name: Häkken
+    url: https://haekken.de/
+    program: [https://haekken.de/]
+    categories: [musik, party]
+    size: klein
+    district: St. Pauli
+
+  - id: resonanzraum
+    name: Resonanzraum (Bunker)
+    url: https://resonanzraum.club/
+    program: [https://resonanzraum.club/]
+    categories: [musik]
+    size: klein
+    district: St. Pauli
+
+  - id: lichthof
+    name: Lichthof Theater
+    url: https://lichthof-theater.de/
+    program: [https://lichthof-theater.de/spielplan/]
+    categories: [buehne]
+    size: klein
+    district: Bahrenfeld
+
+  - id: polittbuero
+    name: Polittbüro
+    url: https://www.polittbuero.de/
+    program: [https://www.polittbuero.de/]
+    categories: [comedy, buehne, vortrag]
+    size: klein
+    district: St. Georg
+
+  - id: monsun
+    name: Monsun Theater
+    url: https://www.monsun.theater/
+    program: [https://www.monsun.theater/]
+    categories: [buehne]
+    size: klein
+    district: Ottensen
+
+  - id: sprechwerk
+    name: Hamburger Sprechwerk
+    url: https://www.hamburgersprechwerk.de/
+    program: [https://www.hamburgersprechwerk.de/]
+    categories: [buehne, vortrag]
+    size: klein
+    district: Borgfelde
