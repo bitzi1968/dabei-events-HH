@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+        />
+        <script>
+        (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches))
+            ? document.documentElement.classList.add('dark')
+            : document.documentElement.classList.remove('dark');
+    </script>
+
+    
+      
+<title>
+    Startseite
+     &#124; 
+    monsun.theater
+</title>
+
+
+
+    <meta name="description" content="monsun.theater ist das älteste Off-Theater in Hamburg, besteht seit 1980 und befindet sich im Stadtteil Altona.">
+
+
+
+
+    
+
+
+
+
+    
+
+
+
+
+    <link rel="canonical" href="https://monsun.theater">
+
+
+
+
+
+
+
+    <script type="application/ld+json" id="schema">
+        
+            {
+                "@context": "http://schema.org",
+                "@type": "Organization",
+                "name": "monsun.theater",
+                "logo": "https://monsun.theater/assets/site-setup/logos/monsun-logo-wordmark.svg",
+            }
+        
+    </script>
+
+
+
+
+
+
+
+
+<meta property="og:site_name" content="monsun.theater">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE.utf8">
+
+    <meta property="og:title" content="monsun.theater">
+
+
+    <meta property="og:description" content="Das Monsun-Theater (Eigenschreibweise: monsun.theater) ist das älteste Off-Theater in Hamburg und besteht seit 1980. Es befindet sich im Stadtteil Altona.">
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+        <link rel="stylesheet" href="/css/site.css?id=5aaff7e12b6ce4c6127810e60318c559" />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="/assets/site-setup/favicons/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/assets/site-setup/favicons/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/assets/site-setup/favicons/favicon-16x16.png"
+        />
+        <link
+            rel="manifest"
+            href="/assets/site-setup/favicons/site.webmanifest"
+        />
+        <link
+            rel="mask-icon"
+            href="/assets/site-setup/favicons/safari-pinned-tab.svg"
+            color="#da532c"
+        />
+        <meta name="msapplication-TileColor" content="#da532c" />
+        <meta name="theme-color" content="#ffffff" />
+    </head>
+     
+
+    <body
+        class="flex flex-col min-h-screen "
+    >
+          
+<header class="bg-white dark:bg-black">
+    <div class="pt-2 px-3">
+        
+        <div class="block max-w-xs mx-auto sm:hidden px-8">
+            <a aria-label="Logo monsun.theater" href="/">
+    <picture>
+        <source
+            srcset="/assets/site-setup/logos/monsun-logo-wordmark.svg"
+            media="(prefers-color-scheme: dark)"
+        />
+        <img
+            src="/assets/site-setup/logos/monsun-logo-wordmark-black-text.svg"
+            alt="monsun.theater"
+        />
+    </picture>
+</a>
+
+        </div>
+        <nav x-data="{ isOpen: false, mobileNavOpen: false, searchQuery: '' }" class="hidden sm:block  dark:bg-black bg-white">
+    <div class="flex items-center justify-between pb-2 dark:text-white text-black">
+        <div class="flex space-x-2">
+            <button type="button" aria-label="Toggle Menu" @click="isOpen = !isOpen" class="dark:text-white text-black">
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" x-show="!isOpen" x-cloak fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" x-show="isOpen" x-cloak fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          
+            <button>
+              <div aria-label="Toggle Menu" @click="isOpen = !isOpen" class="tracking-widest dark:text-white text-black">MENU</div>
+            </button>
+          </div>
+          
+          <div>
+            <a aria-label="Logo monsun.theater" href="/">
+              <picture>
+                <source
+                  srcset="/assets/site-setup/logos/monsun-logo-wordmark.svg"
+                  media="(prefers-color-scheme: dark)"
+                />
+                <img
+                  class="h-10"
+                  src="/assets/site-setup/logos/monsun-logo-wordmark-black-text.svg"
+                  alt="monsun.theater"
+                />
+              </picture>
+            </a>
+          </div>
+          
+            <div class="flex space-x-2" x-data="{ isOpen: false, searchQuery: '' }" x-on:click.away="isOpen = false">
+
+                <button x-on:click="isOpen = !isOpen; setTimeout(() => $refs.input.focus(), 200)" class="tracking-widest text-black dark:text-white" aria-label="Suche">SUCHE</button>
+              
+                <li class="flex py-2 relative">
+                  <button x-on:click="isOpen = !isOpen; setTimeout(() => $refs.input.focus(), 200)" class="text-black dark:text-white" aria-label="Suche">
+                    <svg class="w-6 h-6 transition-colors" fill="currentColor" viewBox="0 0 39 40"><path d="M23.517 0c3.962 0 7.926 1.506 10.948 4.517 6.047 6.024 6.047 15.788 0 21.811a15.466 15.466 0 01-10.948 4.517c-3.214 0-6.428-.993-9.142-2.976L3.515 38.731a2 2 0 01-2.769.057 1.515 1.515 0 01-.571-2.013c.09-.32.26-.622.511-.873L11.48 25.11l-.09-.11c-4.83-6.054-4.44-14.883 1.18-20.482A15.467 15.467 0 0123.517 0zM23.5 4C17.149 4 12 9.149 12 15.5S17.149 27 23.5 27 35 21.851 35 15.5 29.851 4 23.5 4z"/></svg>
+                  </button>
+              
+                  <form action="/search" x-show.transition.origin.right.duration.200ms="isOpen" class="absolute inset-y-0 right-0 -mr-2 flex">
+                    <input x-ref="input" class="bg-white dark:bg-darkGray focus:bg-white dark:focus:bg-darkGray text-black dark:text-white w-52 h-full pr-10 border-darkGray focus:border-monsun focus:ring focus:ring-monsun motion-safe:transition" placeholder="Suche" type="text" :value="searchQuery" @input="searchQuery = $event.target.value" name="q">
+                    <button class="absolute inset-y-0 right-0 mr-2 flex items-center text-black dark:text-white hover:text-monsun" aria-label="Suche">
+                      <svg class="w-5 h-5 transition-colors" fill="currentColor" viewBox="0 0 39 40"><path d="M23.517 0c3.962 0 7.926 1.506 10.948 4.517 6.047 6.024 6.047 15.788 0 21.811a15.466 15.466 0 01-10.948 4.517c-3.214 0-6.428-.993-9.142-2.976L3.515 38.731a2 2 0 01-2.769.057 1.515 1.515 0 01-.571-2.013c.09-.32.26-.622.511-.873L11.48 25.11l-.09-.11c-4.83-6.054-4.44-14.883 1.18-20.482A15.467 15.467 0 0123.517 0zM23.5 4C17.149 4 12 9.149 12 15.5S17.149 27 23.5 27 35 21.851 35 15.5 29.851 4 23.5 4z"/></svg>
+                    </button>
+                  </form>
+                </li>
+              </div>
+              
+            
+            
+            
+    </div>
+    
+    <div x-cloak x-show="isOpen" class="hidden sm:block" x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 transform scale-90" x-transition:enter-end="opacity-100 transform scale-100"
+        x-transition:leave="transition ease-in duration-300" x-transition:leave-start="opacity-100 transform scale-100"
+        x-transition:leave-end="opacity-0 transform scale-90">
+        <div class="" @click.away="isOpen = false">
+            <!-- Primary Menu -->
+
+            <div class="grid grid-cols-12 gap-2 justify-items-left pb-3 pt-4">
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="https://monsuntheater.reservix.de/" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Ticketshop
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/spielplan" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Spielplan
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/karteninfo" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Karteninfo
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/vermittlung" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Vermittlung
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/backstage-festival" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        BACKSTAGE Festival
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/programmhefte" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Programmhefte
+                    </a>
+                    
+                </div>
+                
+                <div class="lowercase tracking-widest col-start-5 col-span-7">
+                    <a href="/newsletter" class="text-3xl lg:text-4xl hover:text-monsun text-black dark:text-white " >
+                        Newsletter
+                    </a>
+                    
+                </div>
+                
+
+            </div>
+            <!-- Secondary Menu -->
+            <div class="flex flex-wrap -mx-2 overflow-hidden pb-3">
+
+                <div class="my-2 px-2 w-1/3 overflow-hidden">
+                    <!-- Column Content -->
+                </div>
+
+                <div class="my-2 px-2 w-1/3 overflow-hidden">
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/presse" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Presse
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/kuenstler-innen" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Künstler:innen
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/archiv" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Archiv
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/anfahrt" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Anfahrt
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="my-2 px-2 w-1/3 overflow-hidden">
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/agb" class="text-md hover:text-monsun text-black dark:text-white " >
+                            AGB
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/datenschutz" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Datenschutz
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/impressum" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Impressum
+                        </a>
+                        
+                    </div>
+                    
+                    <div class="lowercase tracking-widest">
+                        <a href="/kontakt" class="text-md hover:text-monsun text-black dark:text-white " >
+                            Kontakt
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+    </div>
+    <!-- <button class="flex items-start justify-end pr-3 pt-3" @click="isOpen = false" type="button"
+                    aria-label="Close window" aria-hidden="true">
+                    <svg class="h-6 w-6" fill="#1a1a1a" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                        <path
+                            d="M10 8.586L2.929 1.515 1.515 2.929 8.586 10l-7.071 7.071 1.414 1.414L10 11.414l7.071 7.071 1.414-1.414L11.414 10l7.071-7.071-1.414-1.414L10 8.586z" />
+                    </svg>
+                </button> -->
+    </div>
+    </div>
+</nav>
+
+<nav class="sm:hidden pb-2" x-data="{ mobileNavOpen: false }">
+
+    <button
+        @click.prevent="mobileNavOpen = !mobileNavOpen, mobileNavOpen ? document.body.classList.add('no-scroll') : document.body.classList.remove('no-scroll')"
+        class="fixed bottom-0 z-30 h-14 flex font-bold outline uppercase justify-center items-center right-0 w-full bg-white dark:bg-black text-black dark:text-white text-base tracking-widest 
+        aria-label=" Toggle menu" x-text="mobileNavOpen ? 'Schließen' : 'Menu'">
+    </button>
+
+    <ul class="fixed z-20 inset-0 flex flex-col justify-center pt-3 items-center space-y-3 bg-white dark:bg-black overflow-auto"
+        x-show="mobileNavOpen" x-cloak>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="https://monsuntheater.reservix.de/" >
+                Ticketshop
+                
+            </a>
+            
+        </li>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="/spielplan" >
+                Spielplan
+                
+            </a>
+            
+        </li>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="/repertoire" >
+                Repertoire
+                
+            </a>
+            
+        </li>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="/aussicht-festival" >
+                AUSSICHT Festival
+                
+            </a>
+            
+        </li>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="/backstage-festival" >
+                BACKSTAGE Festival
+                
+            </a>
+            
+        </li>
+        
+        <li  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="/vermittlung" >
+                Vermittlung
+                
+            </a>
+            
+        </li>
+        
+        <li  x-data="{ mobileNavSubnavOpen: false }"  class="leading-none">
+            <a class="flex items-start text-2xl lowercase tracking-wide font-bold hover:text-monsun text-black dark:text-white"
+                 href="#" @click.prevent="mobileNavSubnavOpen = true"
+                @click.away="mobileNavSubnavOpen = false" >
+                Service
+                
+                <svg class="ml-1 w-2 text-black dark:text-white stroke-current overflow-visible transform"
+                    :class="{ 'rotate-180': mobileNavSubnavOpen }" aria-hidden="true" stroke-width="32"
+                    viewBox="0 0 140 140">
+                    <path d="M135.625 42.648l-62.533 62.527a4.37 4.37 0 01-6.184 0L4.375 42.648" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                
+            </a>
+            
+            <ul x-show="mobileNavSubnavOpen" class="mt-4 space-y-4 tracking-widest" :aria-expanded="mobileNavSubnavOpen"
+                x-cloak>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/karteninfo">
+                        Karteninfo
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/newsletter">
+                        Newsletter
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/presse">
+                        Presse
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/kuenstler-innen">
+                        Künstler:innen
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/programmhefte">
+                        Programmhefte
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="whitespace-nowrap font-medium lowercase hover:text-monsun text-black dark:text-white"
+                        href="/kontakt">
+                        Kontakt
+                    </a>
+                </li>
+                
+            </ul>
+            
+        </li>
+        
+        </div>
+        <li class="flex pt-10 relative">
+            <form action="/search" x-show.transition.origin.right.duration.200ms="mobileNavOpen" x-bind:class="{ 'inset-center': mobileNavOpen, '-mr-2': !mobileNavOpen }" class="flex">
+                <input x-ref="input" class="bg-white dark:bg-black focus:bg-white dark:focus:bg-darkGray text-black dark:text-white w-52 h-full pr-10  focus:border-monsun focus:ring focus:ring-monsun motion-safe:transition" placeholder="Suche" type="text" value="" name="q">
+                <button class="absolute inset-y-0 right-0 mr-2 flex items-center text-black dark:text-white hover:text-monsun" aria-label="Suche">
+                  <svg class="w-5 h-5 transition-colors" fill="currentColor" viewBox="0 0 39 40"><path d="M23.517 0c3.962 0 7.926 1.506 10.948 4.517 6.047 6.024 6.047 15.788 0 21.811a15.466 15.466 0 01-10.948 4.517c-3.214 0-6.428-.993-9.142-2.976L3.515 38.731a2 2 0 01-2.769.057 1.515 1.515 0 01-.571-2.013c.09-.32.26-.622.511-.873L11.48 25.11l-.09-.11c-4.83-6.054-4.44-14.883 1.18-20.482A15.467 15.467 0 0123.517 0zM23.5 4C17.149 4 12 9.149 12 15.5S17.149 27 23.5 27 35 21.851 35 15.5 29.851 4 23.5 4z"/></svg>
+                </button>
+              </form>
+              
+        </li>
+    </ul>
+
+</nav>
+    </div>
+</header>
+
+        <div class="bg-white dark:bg-black flex-grow">
+            <!-- Hero card -->
+
+<div class="relative">
+    <div class="max-w-full mx-auto">
+        <div class="relative shadow-xl overflow-hidden">
+            <div class="absolute inset-0">
+                
+    <picture>
+        
+            
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/db0372e1402ad547323b86e68a289300/mondfahrt_cover_c_g2_baraniak.webp 320w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/759b75ffb2fa59fe0493afaeab0bdf4a/mondfahrt_cover_c_g2_baraniak.webp 480w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/1ba6629f582a0dbb40e04ca9302ad2b1/mondfahrt_cover_c_g2_baraniak.webp 768w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e2811cf5b7f577c6bd5d2e41a92b898d/mondfahrt_cover_c_g2_baraniak.webp 1280w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/798a6f2b904daf68c348744a362ea477/mondfahrt_cover_c_g2_baraniak.webp 1440w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/594cb47832658e5922f3dfb37d9897ce/mondfahrt_cover_c_g2_baraniak.webp 1680w"
+                    sizes=""
+                    type="image/webp"
+                >
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/934a3b734beac995d37e6c6b24bfa2db/mondfahrt_cover_c_g2_baraniak.jpg 320w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/a5c20e9f8e1d774d4c5ae2f9f0b01e23/mondfahrt_cover_c_g2_baraniak.jpg 480w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/4b9f9201c256547330a3eb7226dac8a9/mondfahrt_cover_c_g2_baraniak.jpg 768w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e522c36d68f11a21b9604b593e969ce3/mondfahrt_cover_c_g2_baraniak.jpg 1280w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/d4bffaea3b2536d4073bf2155de8ac98/mondfahrt_cover_c_g2_baraniak.jpg 1440w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/91d389128da03d79cbe9b88d575b2954/mondfahrt_cover_c_g2_baraniak.jpg 1680w"
+                    sizes=""
+                    
+                        type="image/jpeg"
+                    
+                >
+                <img
+                    
+                        class="h-full w-full object-cover"
+                    
+                    src="/img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e522c36d68f11a21b9604b593e969ce3/mondfahrt_cover_c_g2_baraniak.jpg"
+                    alt=""
+                    
+                >
+            
+        
+    </picture>
+
+                <div class="absolute inset-0  mix-blend-multiply bg-neutral-300 "></div>
+            </div>            
+            <div class="relative px-4 py-16 sm:px-6 sm:py-24 lg:py-32 lg:px-8">
+                <h2 class="text-center text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+                    <span
+                        class="block break-words  text-white ">Annelieses & Peterchens Mondfahrt</span>
+                </h2>
+                
+                <p
+                    class="mt-6 max-w-lg mx-auto text-center font-medium   text-white  text-xl sm:max-w-3xl">
+                    Ein himmlisches Weihnachtsmärchen für Kinder ab 5 Jahren und die ganze Familie
+                </p>
+                <button aria-label="" class="mt-10 max-w-sm mx-auto sm:max-w-none flex justify-center">
+                    <div class="space-y-4 sm:mx-auto sm:inline">
+                        
+                        <a  class="flex items-center justify-center px-4
+                                        py-3 border-2   text-white  text-md font-bold tracking-wider uppercase shadow-sm
+                                          hover:bg-monsun sm:px-8"  
+    href="/veranstaltungen/annelieses-und-peterchens-mondfahrt"
+
+
+
+    title="Mehr lesen über Annelieses & Peterchens Mondfahrt"
+
+
+    aria-label="Mehr lesen über Annelieses & Peterchens Mondfahrt"
+ >Mehr lesen </a>
+                        
+                        <a  class="flex items-center justify-center px-4
+                                        py-3 border-2   text-white  text-md font-bold tracking-wider uppercase shadow-sm
+                                          hover:bg-monsun sm:px-8"  
+    href="https://monsuntheater.reservix.de/p/reservix/group/550336"
+
+
+
+    title="Tickets kaufen"
+
+
+    aria-label="Tickets kaufen"
+ >Tickets </a>
+                        
+                    </div>
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>
+<main class="outer-grid fluid-container">
+     
+
+<!-- Future Performances/Demnächst -->
+<div class="text-3xl text-black lg:text-4xl dark:text-white">Demnächst</div>
+
+<div
+    class="items-baseline grid-cols-12 gap-4 p-3 md:grid bg-darkWhite dark:bg-darkGray"
+>
+    <div class="col-span-4">
+        <!-- Event's category from the Kategorien taxonomy -->
+        <div class="pb-1">
+            <button
+                aria-label="Vorstellungen in der  Kinder  Kategorie Zeigen"
+                class="p-2 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+                style="background-color:  #237330;"
+            >
+                <a href="/veranstaltungen/kategorien/kinder">Kinder</a> 
+                <span>6+</span> 
+            </button>
+            <!-- Premiere Type -->
+            
+        </div>
+        <!-- Special event -->
+        
+        <!-- Event's date and time -->
+        <div class="text-black sm:text-lg dark:text-white">
+            Sonntag, 20. Dezember 2026
+        </div>
+        <div class="text-black sm:text-lg dark:text-white">
+            16:00 Uhr
+        </div>
+        <!-- Last performance -->
+        
+        <!-- monsun.digital -->
+        
+    </div>
+    <!-- Event's title and subtitle -->
+    <div class="col-span-8 pt-5 sm:text-lg md:py-0">
+        <div
+            class="text-2xl font-bold break-words leading-tight text-black sm:text-3xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/annelieses-und-peterchens-mondfahrt">Annelieses und Peterchens Mondfahrt</a>
+        </div>
+        
+        <div class="text-black sm:text-lg dark:text-white">
+            <a href="/veranstaltungen/annelieses-und-peterchens-mondfahrt">Ein himmlisches Weihnachtsmärchen für Kinder ab 5 Jahren und die ganze Familie</a>
+        </div>
+
+        <!-- Few tickets left -->
+        
+        <!-- Event's ticket URL -->
+        <!-- Tickets sold out -->
+        
+        <button
+            class="text-black uppercase dark:text-white hover:text-monsun dark:hover:text-monsun sm:text-lg"
+        >
+            <a class="block" href="https://monsuntheater.reservix.de/p/reservix/event/2605069">
+                <div class="pt-3 font-bold tracking-widest uppercase">
+                    <!-- Few tickets left -->
+                    Karten<span
+                        class="font-bold text-monsun"
+                        >&nbsp;→</span
+                    >
+                    
+                </div>
+            </a>
+        </button>
+        
+    </div>
+</div>
+
+
+
+<div
+    class="items-baseline grid-cols-12 gap-4 p-3 md:grid bg-darkWhite dark:bg-darkGray"
+>
+    <div class="col-span-4">
+        <!-- Event's category from the Kategorien taxonomy -->
+        <div class="pb-1">
+            <button
+                aria-label="Vorstellungen in der  Jugend  Kategorie Zeigen"
+                class="p-2 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+                style="background-color:  #AF2F13;"
+            >
+                <a href="/veranstaltungen/kategorien/jugend">Jugend</a> 
+            </button>
+            <!-- Premiere Type -->
+            
+            <div class="pt-1">
+                <button
+                    aria-label="Premieren Zeigen"
+                    class="p-2 text-xs font-bold tracking-widest bg-error-700 text-white uppercase sm:text-sm"
+                >
+                    <a href="/premieren">Premiere</a>
+                </button>
+            </div>
+            
+        </div>
+        <!-- Special event -->
+        
+        <!-- Event's date and time -->
+        <div class="text-black sm:text-lg dark:text-white">
+            Freitag, 15. Januar 2027
+        </div>
+        <div class="text-black sm:text-lg dark:text-white">
+            19:00 Uhr
+        </div>
+        <!-- Last performance -->
+        
+        <!-- monsun.digital -->
+        
+    </div>
+    <!-- Event's title and subtitle -->
+    <div class="col-span-8 pt-5 sm:text-lg md:py-0">
+        <div
+            class="text-2xl font-bold break-words leading-tight text-black sm:text-3xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">fucking beautiful</a>
+        </div>
+        
+        <div
+            class="text-sm font-bold leading-tight text-black sm:text-xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">Nach einem Text von Lili Roesing</a>
+        </div>
+        
+        <div class="text-black sm:text-lg dark:text-white">
+            <a href="/veranstaltungen/fucking-beautiful">StudiCompagnie des monsun.theaters</a>
+        </div>
+
+        <!-- Few tickets left -->
+        
+        <!-- Event's ticket URL -->
+        <!-- Tickets sold out -->
+        
+        <div
+            class="pt-3 font-bold tracking-widest uppercase text-black dark:text-white sm:text-lg"
+        >
+            Ausverkauft!
+        </div>
+        <!-- Event cancelled -->
+        
+    </div>
+</div>
+
+
+
+<div
+    class="items-baseline grid-cols-12 gap-4 p-3 md:grid bg-darkWhite dark:bg-darkGray"
+>
+    <div class="col-span-4">
+        <!-- Event's category from the Kategorien taxonomy -->
+        <div class="pb-1">
+            <button
+                aria-label="Vorstellungen in der  Jugend  Kategorie Zeigen"
+                class="p-2 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+                style="background-color:  #AF2F13;"
+            >
+                <a href="/veranstaltungen/kategorien/jugend">Jugend</a> 
+            </button>
+            <!-- Premiere Type -->
+            
+        </div>
+        <!-- Special event -->
+        
+        <!-- Event's date and time -->
+        <div class="text-black sm:text-lg dark:text-white">
+            Samstag, 16. Januar 2027
+        </div>
+        <div class="text-black sm:text-lg dark:text-white">
+            19:00 Uhr
+        </div>
+        <!-- Last performance -->
+        
+        <!-- monsun.digital -->
+        
+    </div>
+    <!-- Event's title and subtitle -->
+    <div class="col-span-8 pt-5 sm:text-lg md:py-0">
+        <div
+            class="text-2xl font-bold break-words leading-tight text-black sm:text-3xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">fucking beautiful</a>
+        </div>
+        
+        <div
+            class="text-sm font-bold leading-tight text-black sm:text-xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">Nach einem Text von Lili Roesing</a>
+        </div>
+        
+        <div class="text-black sm:text-lg dark:text-white">
+            <a href="/veranstaltungen/fucking-beautiful">StudiCompagnie des monsun.theaters</a>
+        </div>
+
+        <!-- Few tickets left -->
+        
+        <!-- Event's ticket URL -->
+        <!-- Tickets sold out -->
+        
+        <div
+            class="pt-3 font-bold tracking-widest uppercase text-black dark:text-white sm:text-lg"
+        >
+            Ausverkauft!
+        </div>
+        <!-- Event cancelled -->
+        
+    </div>
+</div>
+
+
+
+<div
+    class="items-baseline grid-cols-12 gap-4 p-3 md:grid bg-darkWhite dark:bg-darkGray"
+>
+    <div class="col-span-4">
+        <!-- Event's category from the Kategorien taxonomy -->
+        <div class="pb-1">
+            <button
+                aria-label="Vorstellungen in der  Jugend  Kategorie Zeigen"
+                class="p-2 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+                style="background-color:  #AF2F13;"
+            >
+                <a href="/veranstaltungen/kategorien/jugend">Jugend</a> 
+            </button>
+            <!-- Premiere Type -->
+            
+        </div>
+        <!-- Special event -->
+        
+        <!-- Event's date and time -->
+        <div class="text-black sm:text-lg dark:text-white">
+            Sonntag, 17. Januar 2027
+        </div>
+        <div class="text-black sm:text-lg dark:text-white">
+            18:00 Uhr
+        </div>
+        <!-- Last performance -->
+        
+        <div class="text-black dark:text-white sm:text-lg">
+            Zum letzten Mal!
+        </div>
+        
+        <!-- monsun.digital -->
+        
+    </div>
+    <!-- Event's title and subtitle -->
+    <div class="col-span-8 pt-5 sm:text-lg md:py-0">
+        <div
+            class="text-2xl font-bold break-words leading-tight text-black sm:text-3xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">fucking beautiful</a>
+        </div>
+        
+        <div
+            class="text-sm font-bold leading-tight text-black sm:text-xl md:leading-normal dark:text-white"
+        >
+            <a href="/veranstaltungen/fucking-beautiful">Nach einem Text von Lili Roesing</a>
+        </div>
+        
+        <div class="text-black sm:text-lg dark:text-white">
+            <a href="/veranstaltungen/fucking-beautiful">StudiCompagnie des monsun.theaters</a>
+        </div>
+
+        <!-- Few tickets left -->
+        
+        <!-- Event's ticket URL -->
+        <!-- Tickets sold out -->
+        
+        <div
+            class="pt-3 font-bold tracking-widest uppercase text-black dark:text-white sm:text-lg"
+        >
+            Ausverkauft!
+        </div>
+        <!-- Event cancelled -->
+        
+    </div>
+</div>
+
+
+
+
+
+
+<button aria-label="Spielplan Zeigen"
+    class="max-w-sm mx-auto sm:max-w-none flex justify-center text-black dark:text-white">
+    <a href="/spielplan" class="flex items-center justify-center px-4 py-3 border-2  text-md font-bold tracking-wider uppercase shadow-sm
+                              hover:bg-monsun dark:hover:bg-monsun sm:px-8">Zum Spielplan</a>
+</button>
+  <!-- Aktuelles w iso -->
+<div class="pt-3 text-3xl lg:text-4xl text-black dark:text-white">
+    Aktuelles
+</div>
+
+<div class="md:grid grid-cols-12 gap-4 items-baseline pb-3">
+    <div class="col-span-4">
+        <div class="sm:text-lg text-black dark:text-white">
+            Sonntag, 13. Dezember 2026
+        </div>
+    </div>
+    <div class="col-span-8">
+        <a href="/aktuelles/mit-anneliese-und-peterchen-gemeinsam-auf-den-mond-fliegen">
+            <div
+                class="text-2xl sm:text-3xl font-bold leading-tight text-black dark:text-white"
+            >
+                Mit Anneliese und Peterchen gemeinsam auf den Mond fliegen
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white">
+                
+            </div></a
+        >
+        <div></div>
+         
+        <div class="size-lg pb-3">
+            <div class="relative aspect-video">
+                <lite-vimeo
+                    videoid="1254920815"
+                ></lite-vimeo>
+            </div>
+        </div>
+        
+        <a
+            href=" /aktuelles/mit-anneliese-und-peterchen-gemeinsam-auf-den-mond-fliegen"
+            class="italic text-sm sm:text-base text-black dark:text-white hover:text-monsun dark:hover:text-monsun"
+        >
+               Unser nigelnagelneues Weihnachtsmärchen ist da. Maikäfer Sumsemann hat ein Problem- Seit ein böser Holzdieb vor vielen, vielen Jahren die Birke seines Ururgroßvaters fällte, fehlt den Maikäfern ein Beinchen. Und nun, tanzen die Maikäfererlein seit Generationen nur noch mit fünf statt sechs Beinchen.    <span
+                class="text-monsun font-bold"
+                >→</span
+            >
+        </a>
+    </div>
+    <span class="pb-6"></span>
+</div>
+
+
+    <!-- Spielplan -->
+    <div class="text-3xl lg:text-4xl text-black dark:text-white">
+        Spielzeit 2026-2027
+    </div>
+    <div class="md:grid grid-cols-12 gap-4 items-baseline">
+     
+    <div class="col-span-4">
+        <button
+            aria-label="Vorstellungen in der  Kinder  Kategorie Zeigen"
+            class="p-2 mb-1 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+            style="background-color:  #237330;"
+        >
+            
+            <a href="/veranstaltungen/kategorien/kinder"
+                >Kinder 
+                <span>6+</span> </a
+            >
+        </button>
+        
+
+        <div class="text-black sm:text-lg dark:text-white">monsun.theater</div>
+        
+    </div>
+    <div class="col-span-8 pb-6">
+        <a href=" /veranstaltungen/annelieses-und-peterchens-mondfahrt">
+            <div
+                class="text-2xl font-bold sm:text-3xl leading-tight text-black dark:text-white"
+            >
+                Annelieses und Peterchens Mondfahrt
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white font-medium">
+                
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white">
+                Ein himmlisches Weihnachtsmärchen für Kinder ab 5 Jahren und die ganze Familie
+            </div>
+            <figure class="pb-3">
+                
+    <picture>
+        
+            
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/db0372e1402ad547323b86e68a289300/mondfahrt_cover_c_g2_baraniak.webp 320w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/759b75ffb2fa59fe0493afaeab0bdf4a/mondfahrt_cover_c_g2_baraniak.webp 480w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/1ba6629f582a0dbb40e04ca9302ad2b1/mondfahrt_cover_c_g2_baraniak.webp 768w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e2811cf5b7f577c6bd5d2e41a92b898d/mondfahrt_cover_c_g2_baraniak.webp 1280w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/798a6f2b904daf68c348744a362ea477/mondfahrt_cover_c_g2_baraniak.webp 1440w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/594cb47832658e5922f3dfb37d9897ce/mondfahrt_cover_c_g2_baraniak.webp 1680w"
+                    sizes=""
+                    type="image/webp"
+                >
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/934a3b734beac995d37e6c6b24bfa2db/mondfahrt_cover_c_g2_baraniak.jpg 320w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/a5c20e9f8e1d774d4c5ae2f9f0b01e23/mondfahrt_cover_c_g2_baraniak.jpg 480w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/4b9f9201c256547330a3eb7226dac8a9/mondfahrt_cover_c_g2_baraniak.jpg 768w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e522c36d68f11a21b9604b593e969ce3/mondfahrt_cover_c_g2_baraniak.jpg 1280w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/d4bffaea3b2536d4073bf2155de8ac98/mondfahrt_cover_c_g2_baraniak.jpg 1440w,
+                        /img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/91d389128da03d79cbe9b88d575b2954/mondfahrt_cover_c_g2_baraniak.jpg 1680w"
+                    sizes=""
+                    
+                        type="image/jpeg"
+                    
+                >
+                <img
+                    
+                        class="w-full"
+                    
+                    src="/img/containers/assets/produktionen/2026/annelieses_und_peterchens_mondfahrt/mondfahrt_cover_c_g2_baraniak.jpg/e522c36d68f11a21b9604b593e969ce3/mondfahrt_cover_c_g2_baraniak.jpg"
+                    alt=""
+                    
+                        loading="lazy"
+                    
+                >
+            
+        
+    </picture>
+
+            </figure>
+        </a>
+
+        <a
+            href=" /veranstaltungen/annelieses-und-peterchens-mondfahrt"
+            class="italic text-sm sm:text-base text-black dark:text-white hover:text-monsun dark:hover:text-monsun"
+        >
+                Und zum Fürchten haben Anneliese und Peterchen wirklich keine Zeit. Denn Maikäfer Sumsemann braucht ihre Hilfe! Seit ein böser Holzdieb vor vielen, vielen Jahren die Birke seines Ururgroßvaters fällte, fehlt den Maikäfern ein Beinchen. Und nun, tanzen die Maikäfererlein seit Generationen nur noch    
+            <span class="text-monsun font-bold">→</span>
+        </a>
+    </div>
+     
+    <div class="col-span-4">
+        <button
+            aria-label="Vorstellungen in der  Jugend  Kategorie Zeigen"
+            class="p-2 mb-1 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+            style="background-color:  #AF2F13;"
+        >
+            
+            <a href="/veranstaltungen/kategorien/jugend"
+                >Jugend </a
+            >
+        </button>
+        
+
+        <div class="text-black sm:text-lg dark:text-white">monsun.theater</div>
+        
+    </div>
+    <div class="col-span-8 pb-6">
+        <a href=" /veranstaltungen/fucking-beautiful">
+            <div
+                class="text-2xl font-bold sm:text-3xl leading-tight text-black dark:text-white"
+            >
+                fucking beautiful
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white font-medium">
+                Nach einem Text von Lili Roesing
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white">
+                StudiCompagnie des monsun.theaters
+            </div>
+            <figure class="pb-3">
+                
+    <picture>
+        
+            
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/a6f722a45577ab2adfe6c41118b57066/fucking_beautiful_197_c_sibel_bicer.webp 320w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/02bcc2dbc12189290308bfe28e0348a6/fucking_beautiful_197_c_sibel_bicer.webp 480w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/23b817f176ef04f1206685b31c16530f/fucking_beautiful_197_c_sibel_bicer.webp 768w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/7ad5e398ad759c6946d1fe30f0ae7474/fucking_beautiful_197_c_sibel_bicer.webp 1280w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/400e086bcb92c828a8de94c289d317be/fucking_beautiful_197_c_sibel_bicer.webp 1440w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/5e38e8279ff224be409c77202d28a648/fucking_beautiful_197_c_sibel_bicer.webp 1680w"
+                    sizes=""
+                    type="image/webp"
+                >
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/7980b1a11b23c72ca176ef6ad995e6d2/fucking_beautiful_197_c_sibel_bicer.jpg 320w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/9215ac9d6e148675d95cd73f30a191a4/fucking_beautiful_197_c_sibel_bicer.jpg 480w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/0e95783e7d402fed0684ef55337a315e/fucking_beautiful_197_c_sibel_bicer.jpg 768w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/3c78b2676f5421acbb82e799da71b48d/fucking_beautiful_197_c_sibel_bicer.jpg 1280w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/eda766a4d8b9a5597a94bc0ad35e680a/fucking_beautiful_197_c_sibel_bicer.jpg 1440w,
+                        /img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/e9e34685620303fbae381fe3c14d2714/fucking_beautiful_197_c_sibel_bicer.jpg 1680w"
+                    sizes=""
+                    
+                        type="image/jpeg"
+                    
+                >
+                <img
+                    
+                        class="w-full"
+                    
+                    src="/img/containers/assets/produktionen/2026/fucking_beautiful/fucking_beautiful_197_c_sibel_bicer.jpg/3c78b2676f5421acbb82e799da71b48d/fucking_beautiful_197_c_sibel_bicer.jpg"
+                    alt=""
+                    
+                        loading="lazy"
+                    
+                >
+            
+        
+    </picture>
+
+            </figure>
+        </a>
+
+        <a
+            href=" /veranstaltungen/fucking-beautiful"
+            class="italic text-sm sm:text-base text-black dark:text-white hover:text-monsun dark:hover:text-monsun"
+        >
+                Wir existieren mittlerweile fast alle in mehreren Räumen. Im realen Leben und im digitalen Leben. Vielleicht sind wir alle schonmal beim scrollen auf Videos der Welnessculture gestoßen. Es wird Zeit sich auf sich zu konzentrieren, seinen eigenen „Peace zu protecten“, sich sein Leben zu    
+            <span class="text-monsun font-bold">→</span>
+        </a>
+    </div>
+     
+    <div class="col-span-4">
+        <button
+            aria-label="Vorstellungen in der  Schauspiel  Kategorie Zeigen"
+            class="p-2 mb-1 text-xs font-bold tracking-widest text-white uppercase sm:text-sm"
+            style="background-color:  #015089;"
+        >
+            
+            <a href="/veranstaltungen/kategorien/schauspiel"
+                >Schauspiel </a
+            >
+        </button>
+        
+
+        <div class="text-black sm:text-lg dark:text-white">monsun.theater</div>
+        
+    </div>
+    <div class="col-span-8 pb-6">
+        <a href=" /veranstaltungen/wir-doch-nicht">
+            <div
+                class="text-2xl font-bold sm:text-3xl leading-tight text-black dark:text-white"
+            >
+                Wir doch nicht
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white font-medium">
+                
+            </div>
+            <div class="sm:text-lg pb-2 text-black dark:text-white">
+                Nach dem gleichnamigen Roman von Nora Burgard-Arp
+            </div>
+            <figure class="pb-3">
+                
+    <picture>
+        
+            
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/cf9b8511353c3a7840982434708a36d3/wir_doch_nicht_49_c_g2_baraniak.webp 320w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/f1ff73e2142601a0490ed0b436097200/wir_doch_nicht_49_c_g2_baraniak.webp 480w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/74c57ce8fa6e660741da021126b43e44/wir_doch_nicht_49_c_g2_baraniak.webp 768w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/8f03ec4bd581bdeaca0dc5125ccff45b/wir_doch_nicht_49_c_g2_baraniak.webp 1280w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/73a4bd92e70c1ae0875afab03234f8e8/wir_doch_nicht_49_c_g2_baraniak.webp 1440w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/b47c4aad3f2008e82b5a6e82309f2bc8/wir_doch_nicht_49_c_g2_baraniak.webp 1680w"
+                    sizes=""
+                    type="image/webp"
+                >
+                <source
+                    srcset="
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/90075a500671585b0766c90d3f2882c4/wir_doch_nicht_49_c_g2_baraniak.jpg 320w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/0f5c503b392c04f81f8c8ba3b8a3846d/wir_doch_nicht_49_c_g2_baraniak.jpg 480w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/74a787920e6d7a14c9c6e0fb78da245e/wir_doch_nicht_49_c_g2_baraniak.jpg 768w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/acfdbe91ded7ec7004cb25ba8d0b9d00/wir_doch_nicht_49_c_g2_baraniak.jpg 1280w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/387af477e86e061db7b5daeccae58619/wir_doch_nicht_49_c_g2_baraniak.jpg 1440w,
+                        /img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/c97cf4633c1220e8519994e4810f95c9/wir_doch_nicht_49_c_g2_baraniak.jpg 1680w"
+                    sizes=""
+                    
+                        type="image/jpeg"
+                    
+                >
+                <img
+                    
+                        class="w-full"
+                    
+                    src="/img/containers/assets/produktionen/2026/wir_doch_nicht/wir_doch_nicht_49_c_g2_baraniak.jpg/acfdbe91ded7ec7004cb25ba8d0b9d00/wir_doch_nicht_49_c_g2_baraniak.jpg"
+                    alt=""
+                    
+                        loading="lazy"
+                    
+                >
+            
+        
+    </picture>
+
+            </figure>
+        </a>
+
+        <a
+            href=" /veranstaltungen/wir-doch-nicht"
+            class="italic text-sm sm:text-base text-black dark:text-white hover:text-monsun dark:hover:text-monsun"
+        >
+                Zwei Menschen. Ein geschlossenes System. Fragen über Fragen. Routinen, Beziehungen und ein Raum, der langsam auseinanderfällt. Wände werden zu durchlässigen Grenzen. Eine Tür öffnet sich, doch niemand geht hindurch. Die  Zukunft: Deutschland wird von einer autoritären Partei regiert, die Leben,    
+            <span class="text-monsun font-bold">→</span>
+        </a>
+    </div>
+    
+</div>
+
+    <div class="md:grid grid-cols-12 gap-4 items-baseline">
+        <div class="col-span-4"></div>
+        <div class="col-span-8">
+            <button
+                aria-label="Unseres Repertoire Zeigen"
+                class="max-w-sm mx-auto sm:max-w-none flex justify-center text-black dark:text-white"
+            >
+                <a
+                    href="/repertoire"
+                    class="flex items-center justify-center px-4 py-3 border-2 text-md font-bold tracking-wider uppercase shadow-sm hover:bg-monsun dark:hover:bg-monsun sm:px-8 focus-visible:ring-2 focus-visible:border-monsun"
+                    >Zum Repertoire</a
+                >
+            </button>
+        </div>
+    </div>
+     <section class="grid md:grid-cols-12 gap-y-4">
+    <div class="md:col-start-5 md:col-span-8 bg-darkWhite dark:bg-darkGray p-3">
+        <h2 class="text-3xl lg:text-4xl font-normal leading-tight text-black mb-4 dark:text-white">Newsletter</h2> <p class="mt-0 mb-8 last:mb-0 text-black dark:text-white">Bleiben Sie im Kontakt mit dem monsun.theater! Einmal im Monat aktuelle Informationen zu unseren Veranstaltungen: Premieren, Festivals, Extra-Events und ein Blick hinter die Kulissen.</p>  <form method="POST" action="https://monsun.theater/!/forms/contact" id="form" class="flex flex-wrap" x-ref="form" x-data="sending()" @submit.prevent="sendForm()"><input type="hidden" name="_token" value="STATAMIC_CSRF_TOKEN" autocomplete="off">
+        <div class="w-full grid md:grid-cols-12 gap-y-6 md:gap-x-6">
+            
+            <div class="hidden">
+                <label class="font-bold" for="fax"
+                    >Fax
+                    <sup class="text-notice-400">*</sup></label
+                >
+                <input
+                    class="form-input w-full"
+                    id="fax"
+                    type="fax"
+                    name="fax"
+                    tabindex="-1"
+                    autocomplete="off"
+                />
+            </div>
+
+            
+            <div
+                class="flex flex-col space-y-1 
+                        
+                        
+                        
+                        
+                        
+                        md:col-span-12"
+            >
+                
+                <label
+                    class="text-black dark:text-white text-sm font-normal"
+                    for="email"
+                    >Ihre E-Mail <sup class="text-notice-400">*</sup></label
+                >
+                
+                <template x-if="errors.email">
+                    <div class="rounded bg-error-50 p-4 ">
+    <div class="flex">
+        <div class="flex-shrink-0">
+            
+                <svg class="h-5 w-5 text-error-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/>
+                </svg>
+            
+        </div>
+        <div class="ml-3">
+            <h3 class="text-sm leading-5 font-bold text-error-800" x-text='errors.email'>
+                
+            </h3>
+        </div>
+    </div>
+</div>
+                </template>
+                <input class="w-full focus:border-primary-300 focus:ring focus:ring-primary-300 motion-safe:transition"
+    :class="{ 'border-error-600 focus:border-error-600': errors.email }" id="email" name="email"
+    placeholder="Ihre E-Mail" type="text"    />
+            </div>
+             
+            <div class="md:col-span-12 flex justify-start">
+                <button x-bind:disabled="sending"
+                x-bind:class="&#123;&#39;opacity-25 cursor-default&#39;:
+                sending&#125;"
+    class="font-bold break-words align-center tracking-widest uppercase pt-3 leading-none select-none whitespace-normal text-md hover:text-monsun text-black dark:text-white dark:hover:text-monsun"
+     
+
+
+ >
+    Senden <span class="text-monsun font-bold">&nbsp;→</span>
+</button>
+            </div>
+            <template x-if="success">
+                <div class="rounded bg-success-50 p-4 md:col-span-12">
+    <div class="flex">
+        <div class="flex-shrink-0">
+            
+                <svg class="h-5 w-5 text-success-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+            
+        </div>
+        <div class="ml-3">
+            <h3 class="text-sm leading-5 font-bold text-success-800" >
+                Vielen Dank!
+            </h3>
+        </div>
+    </div>
+</div>
+            </template>
+        </div>
+        </form>
+        <div class="pt-3 prose text-xs dark:prose-dark">
+            <p>Wir nutzen MailChimp als Software für den Versand unseres Newsletter. Nach Bestätigen des Buttons &quot;SENDEN&quot; erhalten Sie innerhalb weniger Minuten eine E-Mail mit einem Bestätigungslink, um Ihre Anmeldung abzuschließen. Sie willigen hiermit in die Verarbeitung Ihrer Daten zu diesem Zweck ein. Ihre Daten werden nur zu diesem Zweck verwendet und nicht an Dritte weitergegeben. Sie können den Newsletter jederzeit wieder durch einen Klick auf das entsprechende Feld am Ende des Newsletters abbestellen. Ihre E-Maildaten werden dann automatisch aus dem Verteiler ausgetragen. Hinweise zum Datenschutz finden Sie <a href="/datenschutz">hier</a>.</p>
+        </div>
+         
+            <script>
+                if (document.querySelectorAll('form input[name="_token"]').length > 0) {
+                    async function setToken() {
+                        let token = await fetch('/!/DynamicToken/refresh')
+                            .then((res) => res.json())
+                            .then((data) => { 
+                                return data.csrf_token 
+                            })
+                            .catch(function (error) {
+                                console.error('Error:', error)
+                            })
+                        document.querySelectorAll('form input[name="_token"]').forEach(function(item) {
+                            item.value = token
+                        });
+                    }
+            
+                    setToken()
+            
+                    setInterval(setToken, 15 * 60 * 1000)
+                }
+            </script>
+         
+        <script>
+            function sending() {
+                return {
+                    error: false,
+                    errors: [],
+                    sending: false,
+                    success: false,
+                    sendForm() {
+                        this.sending = true;
+                        fetch(this.$refs.form.action, {
+                            headers: {
+                                "X-Requested-With": "XMLHttpRequest",
+                            },
+                            method: "POST",
+                            body: new FormData(this.$refs.form),
+                        })
+                            .then((res) => res.json())
+                            .then((json) => {
+                                var t = this; // re-assign this
+
+                                if (json["success"]) {
+                                    t.errors = [];
+                                    t.success = true;
+                                    t.error = false;
+                                    t.sending = false;
+                                    t.$refs.form.reset();
+
+                                    setTimeout(function () {
+                                        t.success = false; // to hide the success message
+                                    }, 4500);
+                                }
+                                if (json["error"]) {
+                                    t.sending = false;
+                                    t.error = true;
+                                    t.success = false;
+                                    t.errors = json["error"];
+                                }
+                            })
+                            .catch((err) => {
+                                err.text().then((errorMessage) => {
+                                    this.sending = false;
+                                });
+                            });
+                    },
+                };
+            }
+        </script>
+    </div>
+</section>
+ 
+</main>
+
+        </div>
+        <footer class="w-full">
+    <div class="bg-white dark:bg-black">
+        <div class="fluid-container outer-grid">      
+        </div>
+        <div class="bg-white dark:bg-black bottom-0">
+            <div class="fluid-container outer-grid">
+                <div class="flex justify-between">
+                    <div class="flex items-center justify-start space-x-2">
+                        
+<button type="button" class="text-white">
+    <a href="https://www.facebook.com/monsuntheater" rel="noopener" aria-label="Facebook" target="_blank">
+        <img class="h-6 w-6 text-white fill-white"  src="/assets/site-setup/social-media-icons/icon-facebook.svg" 
+            alt="Startseite Icon">
+    </a>
+</button>
+<button type="button" class="text-white">
+    <a href="https://www.instagram.com/monsun.theater/" rel="noopener" aria-label="Instagram" target="_blank">
+        <img class="h-6 w-6 text-white fill-white"  src="/assets/site-setup/social-media-icons/icon-instagram.svg" 
+            alt="Startseite Icon">
+    </a>
+</button>
+<button type="button" class="text-white">
+    <a href="https://www.youtube.com/channel/UCzHWAr2bLp8W0YfOVlVXSWg" rel="noopener" aria-label="Youtube" target="_blank">
+        <img class="h-6 w-6 text-white fill-white"  src="/assets/site-setup/social-media-icons/icon-youtube.svg" 
+            alt="Startseite Icon">
+    </a>
+</button>
+<button type="button" class="text-white">
+    <a href="https://www.vimeo.com/monsuntheater" rel="noopener" aria-label="Vimeo" target="_blank">
+        <img class="h-6 w-6 text-white fill-white"  src="/assets/site-setup/social-media-icons/icon-vimeo.svg" 
+            alt="Startseite Icon">
+    </a>
+</button>
+                    </div>
+                    <div class="flex items-center justify-end pl-3 pt-3">
+                        <div class="text-xs sm:text-sm text-center text-black dark:text-white">Billrothstraße 79, 22767 <span class="sm:hidden"></br></span> Hamburg-Altona, <span class="md:hidden"></br></span><a
+                                href="tel:040 - 3903148">040 - 3903148</a><a href=" mailto:&#105;&#110;&#102;&#x6f;&#64;&#109;&#111;&#x6e;&#115;&#x75;&#x6e;&#46;&#x74;&#104;&#x65;&#x61;&#116;&#101;&#x72;">, &#105;n&#x66;&#x6f;&#x40;&#x6d;on&#115;&#x75;n.t&#104;ea&#x74;e&#114;</a> </div>
+                        
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:flex justify-between pt-3 pb-16 sm:pb-0">
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/presse">
+                            Presse</a>
+                    </button>
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/kontakt">
+                            Kontakt</a>
+                    </button>
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/newsletter">
+                            Newsletter</a>
+                    </button>
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/agb">
+                            AGB</a>
+                    </button>
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/impressum">
+                            Impressum</a>
+                    </button>
+                    
+                    <button
+                        class="text-black dark:text-white text-xs lowercase sm:text-base sm:flex  tracking-widest hover:text-monsun"><a
+                            class="block" href="/datenschutz">
+                            Datenschutz</a>
+                    </button>
+                    
+                </div>
+            </div>
+        </div>
+</footer>
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
+        ></script>
+        <script src="/js/site.js?id=42f034495dc0f8f72d8e141a850ffb94" defer></script>
+        <script
+            type="module"
+            src="https://cdn.jsdelivr.net/npm/@slightlyoff/lite-vimeo@0.1.1/lite-vimeo.js"
+        ></script>
+    <script>(function() {
+    function createMap() {
+        var map = {};
+        var els = document.getElementsByClassName('nocache');
+        for (var i = 0; i < els.length; i++) {
+            var section = els[i].getAttribute('data-nocache');
+            map[section] = els[i];
+        }
+        return map;
+    }
+
+    var map = createMap();
+
+    fetch('/!/nocache', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            url: window.location.href.split('#')[0],
+            sections: Object.keys(map)
+        })
+    })
+    .then((response) => response.json())
+    .then((data) => {
+        map = createMap(); // Recreate map in case the DOM changed.
+
+        const regions = data.regions;
+        for (var key in regions) {
+            if (map[key]) map[key].outerHTML = regions[key];
+        }
+
+        for (const input of document.querySelectorAll('input[value="STATAMIC_CSRF_TOKEN"]')) {
+            input.value = data.csrf;
+        }
+
+        for (const meta of document.querySelectorAll('meta[content="STATAMIC_CSRF_TOKEN"]')) {
+            meta.content = data.csrf;
+        }
+
+        for (const input of document.querySelectorAll('script[data-csrf="STATAMIC_CSRF_TOKEN"]')) {
+            input.setAttribute('data-csrf', data.csrf);
+        }
+
+        if (window.hasOwnProperty('livewire_token')) {
+            window.livewire_token = data.csrf
+        }
+
+        if (window.hasOwnProperty('livewireScriptConfig')) {
+            window.livewireScriptConfig.csrf = data.csrf
+        }
+
+        document.dispatchEvent(new CustomEvent('statamic:nocache.replaced', { detail: data }));
+    });
+})();</script></body>
+</html>

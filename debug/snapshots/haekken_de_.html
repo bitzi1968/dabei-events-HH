@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HÄKKEN – Feiern im Klubhaus St. Pauli</title>
+  <meta name="description" content="Konzert- und Mietlocation auf St. Pauli. Feines Musikprogramm und Events mit dem gewissen Extra.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#000000">
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  <style>
+    /* Lokale Inter Variable-Fonts */
+    @font-face {
+      font-family: "Inter";
+      src: url("Inter-VariableFont_opsz,wght.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("Inter-Italic-VariableFont_opsz,wght.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    :root {
+      --black: #000;
+      --yellow: #f3f604;
+      --text: #ffffff;
+      --muted: #d0d0d0;
+      --focus: #ffffff;
+
+      --logo-size: clamp(130px, 22vw, 190px);
+      --logo-overlap: 0.5;        /* 50 % außerhalb des Kastens */
+      --logo-text-gap: 0.05;       /* 1/2 Logo-Höhe Abstand zum Text */
+
+      --body-font-size: 1.1rem;
+      --body-line-height: 1.4;
+      --underline-thickness: 0.1em;
+      --footer-bg: rgba(0,0,0,0.82);
+      --social-gap: 1.25rem;
+      --legal-gap: 1rem;
+      --hint-size: 0.8rem;
+      --copyright-size: 0.8rem;
+      --page-padding-x: 1.5rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.4;
+      text-align: center;
+      background-color: var(--black);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Vollflächiges Hintergrundbild, ca. 20 % transparent  */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url("Haekken-Hamburg_Livekonzert-scaled.jpg");
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      opacity: 0.45;
+      z-index: -1;
+    }
+
+    img { max-width: 100%; height: auto; }
+
+    a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    a:hover { opacity: 0.9; }
+    a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    :focus:not(:focus-visible) { outline: none; }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2.5rem var(--page-padding-x) 1.5rem;
+    }
+
+    .hero-wrapper {
+      width: 100%;
+      max-width: 60rem;
+      margin: 0 auto;
+    }
+
+    .hero-panel {
+      position: relative;
+      margin: 0 auto;
+      max-width: 80%;
+      background: var(--yellow);
+      color: #000;
+      /* Abstand Logo-Unterkante → Text = 1/2 Logo-Höhe */
+      /* padding-top = sichtbare Logo-Höhe im Kasten + halbe Logo-Höhe */
+      padding: calc(var(--logo-size) * (1 - var(--logo-overlap) + var(--logo-text-gap)))
+               2.25rem
+               2.5rem;
+      text-align: center;
+    }
+
+    .hero-logo-wrapper {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translate(-50%, calc(-1 * var(--logo-size) * var(--logo-overlap)));
+      width: var(--logo-size);
+      height: var(--logo-size);
+    }
+
+    .hero-logo-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    h1 { display: none; }
+
+    .hero-text {
+      margin: 0;
+      max-width: 60ch;
+      font-size: var(--body-font-size);
+      line-height: var(--body-line-height);
+      color: #000;
+      font-weight: 500;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      padding: 1.75rem var(--page-padding-x) 2.25rem;
+      background: var(--footer-bg);
+    }
+
+    .footer-inner {
+      max-width: 60rem;
+      margin: 0 auto;
+    }
+
+    .footer-top .hint {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 0.4rem;
+      font-size: var(--hint-size);
+      text-align: center;
+    }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--social-gap);
+      margin: 0;
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+
+    .footer-social a {
+      position: relative;
+      padding: 0.15rem 0.05rem 0.35rem;
+    }
+    .footer-social a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0.1rem;
+      height: var(--underline-thickness);
+      background: var(--yellow);
+    }
+
+    .legal-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--legal-gap);
+      margin: 1rem 0 0.75rem;
+      font-size: 0.75rem;
+    }
+
+    .legal-links a {
+      position: relative;
+      padding: 0.15rem 0.05rem 0.35rem;
+    }
+    .legal-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0.1rem;
+      height: var(--underline-thickness);
+      background: var(--yellow);
+    }
+
+    .copyright {
+      color: var(--muted);
+      font-size: var(--copyright-size);
+      margin: 0;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-panel {
+        max-width: 90%;
+        padding: calc(var(--logo-size) * (1 - var(--logo-overlap) + var(--logo-text-gap)))
+                 1.5rem
+                 2rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      :root {
+        --logo-size: clamp(110px, 36vw, 150px);
+      }
+
+      .hero-panel {
+        max-width: 94%;
+      }
+
+      .hero-text {
+        font-size: 1rem;
+      }
+
+      .footer-social {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main id="content" tabindex="-1">
+    <div class="hero-wrapper">
+      <section class="hero-panel" aria-labelledby="haekken-heading">
+        <div class="hero-logo-wrapper">
+          <img src="Haekken_Logo_auf_Weiß.svg" alt="HÄKKEN Logo">
+        </div>
+        <h1 id="haekken-heading">HÄKKEN</h1>
+        <p class="hero-text">
+          Das Häkken befindet sich seit dem 31.12.2025 nicht länger im Klubhaus St. Pauli.<br><br>
+          Anfragen zu Veranstaltungen oder Vermietung können aktuell nicht bearbeitet oder beantwortet werden.<br>
+          Wir sind auf der Suche nach neuen Räumlichkeiten für das Häkken und melden uns hier wieder, sobald es dazu Neues gibt.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer aria-label="Seitenfuß">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <p class="hint">Das HÄKKEN bei</p>
+        <p class="footer-social" aria-label="Social Media">
+          <a href="https://www.facebook.com/haekkenstpauli/" target="_blank" rel="noopener">FACEBOOK</a>
+          <span aria-hidden="true"> / </span>
+          <a href="https://www.instagram.com/haekken/" target="_blank" rel="noopener">INSTAGRAM</a>
+          <span aria-hidden="true"> / </span>
+          <a href="https://soundcloud.com/haekken_hamburg" target="_blank" rel="noopener">SOUNDCLOUD</a>
+        </p>
+      </div>
+      <div class="footer-bottom">
+        <nav class="legal-links" aria-label="Rechtliches &amp; Kontakt">
+          <a href="mailto:kontakt@haekken.de">Kontakt</a>
+          <span aria-hidden="true"> / </span>
+          <a href="legal.html#impressum">Impressum</a>
+          <span aria-hidden="true"> / </span>
+          <a href="legal.html#datenschutz">Datenschutz</a>
+        </nav>
+        <p class="copyright">© HÄKKEN</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
