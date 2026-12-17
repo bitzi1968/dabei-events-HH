@@ -104,9 +104,13 @@ def scrape_venue(venue: dict, fetch: Fetcher) -> tuple[list[dict], str]:
         mod = importlib.import_module(f"adapters.{venue['adapter']}")
         return mod.scrape(venue, fetch), f"adapter:{venue['adapter']}"
 
-    events, method = [], ""
+    events, method, errors = [], "", []
     for url in venue["program"]:
-        page = fetch.get(url)
+        try:
+            page = fetch.get(url)
+        except Exception as e:  # noqa: BLE001
+            errors.append(e)
+            continue
         soup = BeautifulSoup(page, "lxml")
         if venue.get("stream") is not None:
             found = heuristic.extract_stream(soup, url, **(venue["stream"] or {}))
@@ -138,7 +142,15 @@ def scrape_venue(venue: dict, fetch: Fetcher) -> tuple[list[dict], str]:
         if found:
             events += found
             method = "heuristic"
+    if errors and not events and len(errors) == len(venue["program"]):
+        raise errors[0]
     return events, method or "none"
+
+
+# Kategorien, die manche Kalender (z. B. hamburg-tourism.de) an den Titel hängen
+RE_CAT_SUFFIX = re.compile(r"\s+(Konzerte & Musik|Theater & Bühnenkunst|Musical & Shows|Sport & Bewegung|Motorsport|"
+                           r"Comedy & Kabarett|Lesungen|Vorträge & Diskussionsrunden|Party & Clubbing|Kinder & Familie|"
+                           r"Ausstellungen|Feste & Märkte|Führungen|Film & Kino)$")
 
 
 def _iso_or_none(value) -> str | None:
@@ -172,7 +184,7 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
     out, seen = [], set()
     horizon = now + timedelta(days=540)
     for ev in raw:
-        title = (ev.get("title") or "").strip()
+        title = RE_CAT_SUFFIX.sub("", (ev.get("title") or "").strip()).strip()
         start = parse_iso(ev.get("start") or "")
         if not title or not start:
             continue

@@ -38,9 +38,12 @@ TAGS = {
     "kinder": [r"kinder", r"familien", r"\bkids\b", r"ab \d jahren"],
     "party": [r"\bparty\b", r"clubnacht", r"\bnight\b", r"tanzabend"],
     "festival": [r"festival"],
+    "sport": [r"\bvs\.?\s", r"handball", r"basketball", r"volleyball", r"eishockey", r"bundesliga", r"\bhsv\b", r"\bhch\b",
+              r"towers", r"motorsport", r"freestyle", r"darts", r"boxen", r"\bufc\b", r"wrestling", r"tennis"],
 }
 
 CATEGORY_FROM_TAGS = {
+    "sport": {"sport"},
     "vortrag": {"lesung", "vortrag", "diskussion", "wissenschaft", "politik"},
     "comedy": {"comedy", "kabarett"},
     "buehne": {"theater", "oper", "ballett", "tanz", "musical"},
@@ -75,6 +78,8 @@ def categorize(event: dict, venue: dict) -> tuple[str, list[str]]:
         return "comedy", tags
     # Stärkste Hinweise aus dem Text, aber nur wenn die Spielstätte das anbietet
     # (oder der Hinweis sehr eindeutig ist).
+    if "sport" in tagset and ("sport" in venue_cats or set(tags_for(event.get("title") or "")) & {"sport"}):
+        return "sport", tags
     for cat in ("vortrag", "comedy", "buehne", "party"):
         if tagset & CATEGORY_FROM_TAGS[cat] and cat in venue_cats:
             return cat, tags

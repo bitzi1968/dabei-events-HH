@@ -62,8 +62,8 @@ venues:
   - id: barclays-arena
     name: Barclays Arena
     url: https://www.barclays-arena.de/
-    program: [https://www.barclays-arena.de/events, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/barclays-arena-hamburg/]
-    categories: [musik]
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/barclays-arena-hamburg/]
+    categories: [musik, sport, comedy]
     size: gross
     district: Bahrenfeld
 
@@ -365,7 +365,7 @@ venues:
   - id: theater-im-hafen
     name: Stage Theater im Hafen
     url: https://www.stage-entertainment.de/theater/stage-theater-im-hafen-hamburg
-    program: [https://www.stage-entertainment.de/theater/stage-theater-im-hafen-hamburg]
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-im-hafen-hamburg/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-im-hafen/, https://www.hamburg-tourism.de/sehen-erleben/musicals-shows/musicaltheater/]
     categories: [buehne]
     size: gross
     district: Steinwerder
@@ -373,7 +373,7 @@ venues:
   - id: theater-an-der-elbe
     name: Stage Theater an der Elbe
     url: https://www.stage-entertainment.de/theater/stage-theater-an-der-elbe-hamburg
-    program: [https://www.stage-entertainment.de/theater/stage-theater-an-der-elbe-hamburg]
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-an-der-elbe/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-an-der-elbe-hamburg/]
     categories: [buehne]
     size: gross
     district: Steinwerder
@@ -381,7 +381,7 @@ venues:
   - id: neue-flora
     name: Stage Theater Neue Flora
     url: https://www.stage-entertainment.de/theater/stage-theater-neue-flora-hamburg
-    program: [https://www.stage-entertainment.de/theater/stage-theater-neue-flora-hamburg]
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-neue-flora/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-theater-neue-flora-hamburg/]
     categories: [buehne]
     size: gross
     district: Altona
@@ -389,7 +389,7 @@ venues:
   - id: operettenhaus
     name: Stage Operettenhaus
     url: https://www.stage-entertainment.de/theater/stage-operettenhaus-hamburg
-    program: [https://www.stage-entertainment.de/theater/stage-operettenhaus-hamburg]
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-operettenhaus/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stage-operettenhaus-hamburg/]
     categories: [buehne]
     size: gross
     district: St. Pauli
@@ -426,19 +426,15 @@ venues:
   - id: towers
     name: Veolia Towers Hamburg (Inselpark Arena)
     url: https://www.hamburgtowers.de/
-    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/basketball-1bl100~team_id-7134.html]
-    adapter: hessenschau
-    team: Towers
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/inselpark-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/edel-optics-de-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/edel-opticsde-arena/]
     categories: [sport]
     size: mittel
     district: Wilhelmsburg
 
   - id: hsvh
-    name: HSV Hamburg Handball
+    name: Handball Club Hamburg (HCH)
     url: https://hamburg-handball.de/
-    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-1bl100~team_id-293.html]
-    adapter: hessenschau
-    team: HSV Hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/sporthalle-hamburg/]
     categories: [sport]
     size: gross
     district: Bahrenfeld / Winterhude
@@ -446,9 +442,7 @@ venues:
   - id: etv-volleyball
     name: ETV Hamburg Volleyball (CU Arena)
     url: https://www.etv-hamburg.de/
-    program: [https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~team_id-10040.html]
-    adapter: hessenschau
-    team: Hamburg
+    program: [https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/cu-arena/, https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/cu-arena-hamburg/]
     categories: [sport]
     size: mittel
     district: Neugraben
