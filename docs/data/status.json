@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T19:41+01:00",
+ "generated": "2026-12-18T05:54+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
    "method": "heuristic",
-   "count": 11,
+   "count": 13,
    "error": null,
    "kept_previous": false,
    "seconds": 2.0
@@ -15,12 +15,12 @@
    "count": 54,
    "error": null,
    "kept_previous": false,
-   "seconds": 7.1
+   "seconds": 6.4
   },
   {
    "venue": "thalia",
    "method": "stream",
-   "count": 8,
+   "count": 10,
    "error": null,
    "kept_previous": false,
    "seconds": 2.6
@@ -28,10 +28,10 @@
   {
    "venue": "schauspielhaus",
    "method": "heuristic",
-   "count": 23,
+   "count": 21,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.4
+   "seconds": 2.3
   },
   {
    "venue": "kampnagel",
@@ -39,7 +39,7 @@
    "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.2
+   "seconds": 2.8
   },
   {
    "venue": "barclays-arena",
@@ -47,7 +47,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.3
+   "seconds": 2.0
   },
   {
    "venue": "sporthalle",
@@ -55,7 +55,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 5.2
+   "seconds": 5.0
   },
   {
    "venue": "st-pauli-theater",
@@ -63,7 +63,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.4
   },
   {
    "venue": "schmidts",
@@ -76,42 +76,42 @@
   {
    "venue": "ernst-deutsch",
    "method": "heuristic",
-   "count": 27,
+   "count": 26,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.0
+   "seconds": 1.9
   },
   {
    "venue": "grosse-freiheit",
    "method": "heuristic",
-   "count": 3,
+   "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.1
+   "seconds": 7.5
   },
   {
    "venue": "docks",
    "method": "heuristic",
-   "count": 3,
+   "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.1
+   "seconds": 1.9
   },
   {
    "venue": "markthalle",
    "method": "heuristic",
-   "count": 12,
+   "count": 11,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.9
+   "seconds": 3.8
   },
   {
    "venue": "fabrik",
    "method": "jsonld",
-   "count": 116,
+   "count": 115,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.4
+   "seconds": 3.0
   },
   {
    "venue": "uebel-gefaehrlich",
@@ -119,7 +119,7 @@
    "count": 78,
    "error": null,
    "kept_previous": false,
-   "seconds": 11.5
+   "seconds": 2.0
   },
   {
    "venue": "mojo",
@@ -127,7 +127,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.3
+   "seconds": 2.8
   },
   {
    "venue": "gruenspan",
@@ -135,15 +135,15 @@
    "count": 12,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   {
    "venue": "knust",
    "method": "heuristic",
-   "count": 153,
+   "count": 152,
    "error": null,
    "kept_previous": false,
-   "seconds": 5.5
+   "seconds": 5.1
   },
   {
    "venue": "kulturkirche",
@@ -151,7 +151,7 @@
    "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.8
+   "seconds": 3.9
   },
   {
    "venue": "kammerspiele",
@@ -159,7 +159,7 @@
    "count": 6,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.9
+   "seconds": 4.5
   },
   {
    "venue": "literaturhaus",
@@ -167,7 +167,7 @@
    "count": 9,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.8
+   "seconds": 2.4
   },
   {
    "venue": "koerber-forum",
@@ -175,7 +175,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.8
+   "seconds": 1.7
   },
   {
    "venue": "planetarium",
@@ -183,23 +183,23 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.1
+   "seconds": 2.3
   },
   {
    "venue": "komoedie-winterhude",
    "method": "stream",
-   "count": 280,
+   "count": 279,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.9
+   "seconds": 2.6
   },
   {
    "venue": "ohnsorg",
    "method": "jsonld",
-   "count": 259,
+   "count": 256,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 2.2
   },
   {
    "venue": "altonaer-theater",
@@ -215,7 +215,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.2
+   "seconds": 2.0
   },
   {
    "venue": "quatsch-comedy",
@@ -223,7 +223,7 @@
    "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.4
+   "seconds": 3.0
   },
   {
    "venue": "molotow",
@@ -231,7 +231,7 @@
    "count": 7,
    "error": null,
    "kept_previous": false,
-   "seconds": 5.2
+   "seconds": 7.8
   },
   {
    "venue": "logo",
@@ -239,7 +239,7 @@
    "count": 14,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.4
   },
   {
    "venue": "nochtspeicher",
@@ -263,7 +263,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "venue": "birdland",
@@ -279,15 +279,15 @@
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://stageclub.geo.io",
    "kept_previous": false,
-   "seconds": 13.2
+   "seconds": 13.6
   },
   {
    "venue": "freundlich-kompetent",
    "method": "heuristic",
-   "count": 14,
+   "count": 13,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.0
+   "seconds": 1.9
   },
   {
    "venue": "haekken",
@@ -295,7 +295,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.5
+   "seconds": 2.2
   },
   {
    "venue": "resonanzraum",
@@ -303,7 +303,7 @@
    "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.5
+   "seconds": 1.7
   },
   {
    "venue": "lichthof",
@@ -311,7 +311,7 @@
    "count": 23,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.4
+   "seconds": 5.5
   },
   {
    "venue": "polittbuero",
@@ -319,7 +319,7 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.polittbuero.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "venue": "monsun",
@@ -327,7 +327,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.2
+   "seconds": 2.0
   },
   {
    "venue": "sprechwerk",
@@ -335,12 +335,12 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.hamburgersprechwerk.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "venue": "musicals",
    "method": "heuristic",
-   "count": 8,
+   "count": 10,
    "error": null,
    "kept_previous": false,
    "seconds": 2.2
@@ -351,7 +351,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 17.1
+   "seconds": 16.8
   },
   {
    "venue": "theater-an-der-elbe",
@@ -359,7 +359,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.4
+   "seconds": 20.0
   },
   {
    "venue": "neue-flora",
@@ -367,15 +367,15 @@
    "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.0
+   "seconds": 15.6
   },
   {
    "venue": "operettenhaus",
    "method": "heuristic",
-   "count": 6,
+   "count": 7,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.0
+   "seconds": 15.6
   },
   {
    "venue": "mehr-theater",
@@ -383,7 +383,7 @@
    "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.3
+   "seconds": 2.2
   },
   {
    "venue": "volksparkstadion",
@@ -391,7 +391,7 @@
    "count": 11,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.2
+   "seconds": 4.0
   },
   {
    "venue": "millerntor",
@@ -399,7 +399,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.6
+   "seconds": 3.4
   },
   {
    "venue": "towers",
@@ -407,7 +407,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 31.1
+   "seconds": 30.8
   },
   {
    "venue": "etv-volleyball",
@@ -415,7 +415,7 @@
    "count": 6,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.0
+   "seconds": 15.6
   }
  ]
 }
