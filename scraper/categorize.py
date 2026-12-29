@@ -50,6 +50,16 @@ CATEGORY_FROM_TAGS = {
     "party": {"party", "elektronisch"},
 }
 
+# Nur für Ausstellungen, weil Wörter wie "Geschichte" sonst auf fast jedes Theaterstück passen
+ART_TAGS = {
+    "malerei": [r"malerei", r"gemälde", r"\bpaint", r"monet\b", r"picasso", r"impressionis", r"expressionis", r"aquarell"],
+    "fotografie": [r"\bfoto", r"photo", r"fotograf"],
+    "design": [r"design", r"\bcraft\b", r"kunsthandwerk", r"\bmode\b", r"plakat", r"keramik"],
+    "skulptur": [r"skulptur", r"plastik", r"bildhauer", r"sculpt"],
+    "gegenwartskunst": [r"gegenwartskunst", r"zeitgenössisch", r"contemporary", r"arbeitsstipendium", r"neue medien", r"21st century"],
+    "geschichte": [r"geschichte", r"histor", r"jüdisch", r"kolonial"],
+}
+
 SCHEMA_CATEGORY = {
     "musicevent": "musik", "theaterevent": "buehne", "comedyevent": "comedy",
     "danceevent": "buehne", "literaryevent": "vortrag", "educationevent": "vortrag",
@@ -58,12 +68,21 @@ SCHEMA_CATEGORY = {
 _compiled = {tag: re.compile("|".join(words), re.I) for tag, words in TAGS.items()}
 
 
+_compiled_art = {tag: re.compile("|".join(words), re.I) for tag, words in ART_TAGS.items()}
+
+
+def art_tags_for(text: str) -> list[str]:
+    return [tag for tag, rx in _compiled_art.items() if rx.search(text or "")]
+
+
 def tags_for(text: str) -> list[str]:
     return [tag for tag, rx in _compiled.items() if rx.search(text or "")]
 
 
 def categorize(event: dict, venue: dict) -> tuple[str, list[str]]:
     text = " ".join(filter(None, [event.get("title"), event.get("subtitle"), event.get("description")]))
+    if event.get("_category") == "ausstellung":
+        return "ausstellung", art_tags_for(text) or list(venue.get("default_tags") or [])
     tags = tags_for(text)
     venue_cats = venue.get("categories") or ["musik"]
     schema = event.get("schema_type")

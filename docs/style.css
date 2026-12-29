@@ -259,3 +259,8 @@ textarea { width: 100%; }
 .about-logo span { color: #FFB37D; }
 .about-logo small { font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 .about p { font-size: 1.05rem; line-height: 1.55; }
+
+/* ---------- Ausstellungen ---------- */
+.chips[hidden], .row[hidden], .tile[hidden] { display: none; }
+.what .full { grid-column: 1 / -1; }
+.flags .ending { background: color-mix(in srgb, var(--bad) 16%, var(--card)); color: var(--bad); }

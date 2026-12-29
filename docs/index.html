@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <div id="splash" aria-hidden="true">
@@ -57,6 +57,7 @@
             <button data-cat-go="comedy"><b>Comedy</b><span>Kabarett, Stand-up</span></button>
             <button data-cat-go="sport"><b>Sport</b><span>Fußball, Handball, Basketball</span></button>
             <button data-cat-go="party"><b>Party</b><span>Clubnächte, DJs</span></button>
+            <button class="full" data-cat-go="ausstellung"><b>Ausstellungen</b><span>Museen, Kunst, Fotografie, Design</span></button>
           </div>
         </article>
         <article class="tile tile-wide tile-dark" id="tile-tonight">
@@ -71,6 +72,11 @@
         <article class="tile tile-wide" id="tile-weekend">
           <header><h2>Dieses Wochenende</h2><button class="link" data-go="weekend">Alle zeigen</button></header>
           <ol class="mini light" id="weekend-list"></ol>
+        </article>
+        <article class="tile tile-wide" id="tile-ending" hidden>
+          <header><h2>Letzte Chance</h2><button class="link" data-go="ending">Alle zeigen</button></header>
+          <p class="sub">Ausstellungen, die bald enden</p>
+          <ol class="mini light" id="ending-list"></ol>
         </article>
         <article class="tile tile-wide tile-accent" id="tile-new">
           <header><h2>Neu angekündigt</h2><button class="link" data-go="new">Alle zeigen</button></header>
@@ -111,6 +117,12 @@
           <button data-cat="comedy">Comedy &amp; Kabarett</button>
           <button data-cat="sport">Sport</button>
           <button data-cat="party">Party</button>
+          <button data-cat="ausstellung">Ausstellungen</button>
+        </div>
+        <div class="chips" id="exh-chips" aria-label="Laufzeit" hidden>
+          <button data-exh="running" class="on">Läuft gerade</button>
+          <button data-exh="ending">Endet bald</button>
+          <button data-exh="soon">Demnächst</button>
         </div>
         <div class="row">
           <input type="search" id="q" placeholder="Suche: Künstler, Stück, Ort …" autocomplete="off">
@@ -217,6 +229,6 @@
   </div>
   <div id="toast" class="toast" hidden><span id="toast-text"></span><button id="toast-undo">Rückgängig</button></div>
 
-  <script src="app.js?v=7" type="module"></script>
+  <script src="app.js?v=8" type="module"></script>
 </body>
 </html>

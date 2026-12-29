@@ -43,6 +43,11 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
 
 
+# Manche Seiten liefern versehentlich eigene Zugangsschlüssel mit aus. Die gehören nicht in dieses öffentliche Repo
+# (GitHub lehnt den Push dann auch ab), deshalb vor dem Speichern der Schnappschüsse schwärzen.
+RE_SECRET = re.compile(r"\b(?:sk|tk)\.eyJ[\w-]+\.[\w-]+")
+
+
 class LegacyTLSAdapter(HTTPAdapter):
     """Für Server mit alten Cipher-Suites. Zertifikate werden weiterhin geprüft."""
 
@@ -82,7 +87,7 @@ class Fetcher:
                 text = r.text
                 if self.save:
                     SNAP.mkdir(parents=True, exist_ok=True)
-                    path.write_text(text, encoding="utf-8")
+                    path.write_text(RE_SECRET.sub("ENTFERNT", text), encoding="utf-8")
                 time.sleep(1)  # höflich bleiben
                 return text
             except requests.exceptions.SSLError as e:
@@ -161,9 +166,10 @@ def _iso_or_none(value) -> str | None:
 def stamp_first_seen(events: list[dict], prev_payload: dict | None, now: datetime) -> str:
     """Merkt sich, seit wann ein Event bekannt ist. Gibt das Basisdatum (erster Lauf) zurück."""
     today = now.date().isoformat()
-    seen, baseline = {}, None
+    seen, baseline, known = {}, None, set()
     if prev_payload:
         baseline = prev_payload.get("baseline")
+        known = {v["id"] for v in prev_payload.get("venues", [])}
         for e in prev_payload.get("events", []):
             if e.get("first_seen"):
                 seen[e["id"]] = e["first_seen"]
@@ -171,7 +177,9 @@ def stamp_first_seen(events: list[dict], prev_payload: dict | None, now: datetim
     if not baseline:
         baseline = today  # erster Lauf mit Tracking: alles Bekannte zählt nicht als neu
     for e in events:
-        e["first_seen"] = seen.get(e["id"]) or seen.get(_series_key(e)) or today
+        # Kommt ein ganzer Ort neu dazu, ist sein bestehendes Programm keine Neuankündigung
+        fallback = today if e["venue"] in known or e.get("source") == "ticketmaster" else baseline
+        e["first_seen"] = seen.get(e["id"]) or seen.get(_series_key(e)) or fallback
     return baseline
 
 
@@ -295,7 +303,7 @@ def main() -> int:
         kept_old = False
         if not events and previous.get(venue["id"]):
             # Bei Fehlern alte (noch nicht vergangene) Daten behalten
-            events = [e for e in previous[venue["id"]] if parse_iso(e["start"]) >= now - timedelta(hours=4)]
+            events = [e for e in previous[venue["id"]] if parse_iso(e.get("end") or e["start"]) >= now - timedelta(hours=4)]
             kept_old = bool(events)
         all_events += events
         status.append({
