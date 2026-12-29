@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-29T06:55+01:00",
+"generated": "2026-12-29T11:47+01:00",
 "city": "Hamburg",
 "baseline": "2026-12-17",
 "venues": [
@@ -596,6 +596,72 @@
 "size": "mittel",
 "district": "Neugraben",
 "resale": null
+},
+{
+"id": "kunsthalle",
+"name": "Hamburger Kunsthalle",
+"url": "https://www.hamburger-kunsthalle.de/",
+"categories": [
+"ausstellung"
+],
+"size": "gross",
+"district": "Altstadt",
+"resale": null
+},
+{
+"id": "deichtorhallen",
+"name": "Deichtorhallen Hamburg",
+"url": "https://www.deichtorhallen.de/",
+"categories": [
+"ausstellung"
+],
+"size": "gross",
+"district": "Altstadt",
+"resale": null
+},
+{
+"id": "mkg",
+"name": "Museum für Kunst und Gewerbe",
+"url": "https://www.mkg-hamburg.de/",
+"categories": [
+"ausstellung"
+],
+"size": "gross",
+"district": "St. Georg",
+"resale": null
+},
+{
+"id": "bucerius",
+"name": "Bucerius Kunst Forum",
+"url": "https://www.buceriuskunstforum.de/",
+"categories": [
+"ausstellung"
+],
+"size": "mittel",
+"district": "Altstadt",
+"resale": null
+},
+{
+"id": "kunstverein",
+"name": "Kunstverein in Hamburg",
+"url": "https://www.kunstverein.de/",
+"categories": [
+"ausstellung"
+],
+"size": "mittel",
+"district": "Altstadt",
+"resale": null
+},
+{
+"id": "kunsthaus",
+"name": "Kunsthaus Hamburg",
+"url": "https://kunsthaushamburg.de/",
+"categories": [
+"ausstellung"
+],
+"size": "klein",
+"district": "Altstadt",
+"resale": null
 }
 ],
 "events": [
@@ -624,6 +690,331 @@
 "performers": [
 "Mae Ann Jorolan, Jonas Hein, Gavin Turnbull"
 ],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "24310cf89fad",
+"title": "Foto: Hans Hansen",
+"subtitle": null,
+"venue": "mkg",
+"start": "2026-04-17T00:00+02:00",
+"end": "2027-01-10T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"fotografie"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/museum-fuer-kunst-und-gewerbe-hamburg/ausstellungen/foto-hans-hansen",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "4b63ccd5f033",
+"title": "Sara Sallam – Fürsorge. Fotografie neu ordnen",
+"subtitle": null,
+"venue": "mkg",
+"start": "2026-06-05T00:00+02:00",
+"end": "2027-01-10T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"fotografie"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/museum-fuer-kunst-und-gewerbe-hamburg/ausstellungen/sara-sallam-fuersorge-fotografie-neu-ordnen",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "9d55c49be78b",
+"title": "THIS IS THE MODERN WORLD. Durchbrüche in der Kunst 1900–1960",
+"subtitle": null,
+"venue": "kunsthalle",
+"start": "2026-09-04T00:00+02:00",
+"end": "2028-05-07T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [],
+"url": "https://kunstmeile-hamburg.de/haeuser/hamburger-kunsthalle/ausstellungen/this-is-the-modern-world-durchbrueche-in-der-kunst-1900-1960",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "0887e0c1eeed",
+"title": "Von Monet bis Picasso. Jüdische Kunstsammler:innen in Deutschland",
+"subtitle": null,
+"venue": "bucerius",
+"start": "2026-09-11T00:00+02:00",
+"end": "2027-03-29T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"malerei",
+"geschichte"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/bucerius-kunst-forum/ausstellungen/von-monet-bis-picasso-juedische-kunstsammler-innen-in-deutschland",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "f4112af87fae",
+"title": "David Novros. Painting",
+"subtitle": null,
+"venue": "kunsthalle",
+"start": "2026-10-09T00:00+02:00",
+"end": "2027-02-21T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"malerei"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/hamburger-kunsthalle/ausstellungen/david-novros-painting",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "23acf041840e",
+"title": "Hella Jongerius: Whispering Things",
+"subtitle": null,
+"venue": "mkg",
+"start": "2026-10-23T00:00+02:00",
+"end": "2027-06-13T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"design"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/museum-fuer-kunst-und-gewerbe-hamburg/ausstellungen/hella-jongerius-whispering-things",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "fdc786f3291f",
+"title": "Hito Steyerl – Deine Mudda macht Show",
+"subtitle": null,
+"venue": "deichtorhallen",
+"start": "2026-10-30T00:00+01:00",
+"end": "2027-03-29T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/deichtorhallen-hamburg/ausstellungen/hito-steyerl-deine-mudda-macht-show",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "a0a235cf57c5",
+"title": "Angelika Oehms",
+"subtitle": null,
+"venue": "kunstverein",
+"start": "2026-11-07T00:00+01:00",
+"end": "2027-02-28T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/kunstverein-in-hamburg/ausstellungen/angelika-oehms",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "e92e72cc8404",
+"title": "Karen Kilimnik in the Kunstverein",
+"subtitle": null,
+"venue": "kunstverein",
+"start": "2026-11-07T00:00+01:00",
+"end": "2027-02-28T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/kunstverein-in-hamburg/ausstellungen/karen-kilimnik-in-the-kunstverein",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "56c5058df7d3",
+"title": "TOMORROW’S GHOSTS – (ZEIT-)GEISTER DES FOTOGRAFISCHEN EXPANDED HORIZONS – NEUE FOTOGRAFISCHE PERSPEKTIVEN",
+"subtitle": null,
+"venue": "deichtorhallen",
+"start": "2026-11-20T00:00+01:00",
+"end": "2027-04-04T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"fotografie"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/deichtorhallen-hamburg/ausstellungen/tomorrows-ghosts-zeit-geister-des-fotografischen-expanded-horizons",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "584dd2aca706",
+"title": "UNSTABLE MEDIA IN THE 21st CENTURY. Highlights der Sammlung Neue Medien des Centre Pompidou",
+"subtitle": null,
+"venue": "kunsthalle",
+"start": "2026-11-20T00:00+01:00",
+"end": "2027-05-02T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/hamburger-kunsthalle/ausstellungen/unstable-media-in-the-21st-century-highlights-der-sammlung-neue-medien-des-centre-pompidou",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "f98365d8a737",
+"title": "Future Continuous: Hamburger Arbeitsstipendium für bildende Kunst 2026",
+"subtitle": null,
+"venue": "kunsthaus",
+"start": "2026-11-21T00:00+01:00",
+"end": "2027-01-10T23:59+01:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/kunsthaus-hamburg/ausstellungen/future-continuous",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
+"source": "venue",
+"first_seen": "2026-12-17"
+},
+{
+"id": "5a7bff951a37",
+"title": "Contemporary Craft: Kobina Adusah",
+"subtitle": null,
+"venue": "mkg",
+"start": "2026-11-27T00:00+01:00",
+"end": "2027-04-25T23:59+02:00",
+"has_time": false,
+"category": "ausstellung",
+"tags": [
+"design",
+"gegenwartskunst"
+],
+"url": "https://kunstmeile-hamburg.de/haeuser/museum-fuer-kunst-und-gewerbe-hamburg/ausstellungen/contemporary-craft-kobina-adusah",
+"ticket_url": null,
+"price": null,
+"onsale": null,
+"presale": null,
+"sold_out": false,
+"cancelled": false,
+"description": null,
+"image": null,
+"performers": [],
 "source": "venue",
 "first_seen": "2026-12-17"
 },

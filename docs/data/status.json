@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:55+01:00",
+ "generated": "2026-12-29T11:47+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
@@ -416,6 +416,54 @@
    "error": null,
    "kept_previous": false,
    "seconds": 15.2
+  },
+  {
+   "venue": "kunsthalle",
+   "method": "adapter:kunstmeile",
+   "count": 3,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 1.6
+  },
+  {
+   "venue": "deichtorhallen",
+   "method": "adapter:kunstmeile",
+   "count": 2,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "mkg",
+   "method": "adapter:kunstmeile",
+   "count": 4,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "bucerius",
+   "method": "adapter:kunstmeile",
+   "count": 1,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "kunstverein",
+   "method": "adapter:kunstmeile",
+   "count": 2,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "kunsthaus",
+   "method": "adapter:kunstmeile",
+   "count": 1,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
   }
  ]
 }

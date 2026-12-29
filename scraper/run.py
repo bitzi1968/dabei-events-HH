@@ -26,7 +26,7 @@ import ssl
 import requests
 import yaml
 from requests.adapters import HTTPAdapter
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
 sys.path.insert(0, str(Path(__file__).parent))
 
@@ -41,6 +41,27 @@ OUT = ROOT / "docs" / "data"
 SNAP = ROOT / "debug" / "snapshots"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
+
+
+KEEP_ATTRS = {"class", "id", "href", "datetime", "itemprop"}
+
+
+def strip_page(text: str) -> str:
+    """Nur Struktur und sichtbarer Text, ohne Skripte und Datenattribute.
+
+    Manche Seiten liefern eigene Zugangsschlüssel mit aus. Die gehören nicht in dieses öffentliche Repo
+    (GitHub lehnt den Push dann auch ab).
+    """
+    soup = BeautifulSoup(text, "lxml")
+    for tag in soup(["script", "style", "noscript", "svg", "template", "iframe"]):
+        tag.decompose()
+    for comment in soup.find_all(string=lambda t: isinstance(t, Comment)):
+        comment.extract()
+    for tag in soup.find_all(True):
+        tag.attrs = {k: v for k, v in tag.attrs.items() if k in KEEP_ATTRS}
+        if "href" in tag.attrs:
+            tag["href"] = tag["href"].split("?")[0]
+    return str(soup)
 
 
 class LegacyTLSAdapter(HTTPAdapter):
@@ -66,7 +87,7 @@ class Fetcher:
         slug = re.sub(r"[^a-zA-Z0-9]+", "_", url.split("://", 1)[-1])[:120]
         return SNAP / f"{slug}.html"
 
-    def get(self, url: str) -> str:
+    def get(self, url: str, strip: bool = False) -> str:
         path = self._snap_name(url)
         if self.offline:
             if not path.exists():
@@ -82,7 +103,7 @@ class Fetcher:
                 text = r.text
                 if self.save:
                     SNAP.mkdir(parents=True, exist_ok=True)
-                    path.write_text(text, encoding="utf-8")
+                    path.write_text(strip_page(text) if strip else text, encoding="utf-8")
                 time.sleep(1)  # höflich bleiben
                 return text
             except requests.exceptions.SSLError as e:
@@ -161,9 +182,10 @@ def _iso_or_none(value) -> str | None:
 def stamp_first_seen(events: list[dict], prev_payload: dict | None, now: datetime) -> str:
     """Merkt sich, seit wann ein Event bekannt ist. Gibt das Basisdatum (erster Lauf) zurück."""
     today = now.date().isoformat()
-    seen, baseline = {}, None
+    seen, baseline, known = {}, None, set()
     if prev_payload:
         baseline = prev_payload.get("baseline")
+        known = {v["id"] for v in prev_payload.get("venues", [])}
         for e in prev_payload.get("events", []):
             if e.get("first_seen"):
                 seen[e["id"]] = e["first_seen"]
@@ -171,7 +193,9 @@ def stamp_first_seen(events: list[dict], prev_payload: dict | None, now: datetim
     if not baseline:
         baseline = today  # erster Lauf mit Tracking: alles Bekannte zählt nicht als neu
     for e in events:
-        e["first_seen"] = seen.get(e["id"]) or seen.get(_series_key(e)) or today
+        # Kommt ein ganzer Ort neu dazu, ist sein bestehendes Programm keine Neuankündigung
+        fallback = today if e["venue"] in known or e.get("source") == "ticketmaster" else baseline
+        e["first_seen"] = seen.get(e["id"]) or seen.get(_series_key(e)) or fallback
     return baseline
 
 
@@ -295,7 +319,7 @@ def main() -> int:
         kept_old = False
         if not events and previous.get(venue["id"]):
             # Bei Fehlern alte (noch nicht vergangene) Daten behalten
-            events = [e for e in previous[venue["id"]] if parse_iso(e["start"]) >= now - timedelta(hours=4)]
+            events = [e for e in previous[venue["id"]] if parse_iso(e.get("end") or e["start"]) >= now - timedelta(hours=4)]
             kept_old = bool(events)
         all_events += events
         status.append({
@@ -339,6 +363,12 @@ def main() -> int:
         for vid, evs in previous.items():
             if vid not in done:
                 all_events += [e for e in evs if e.get("source") != "ticketmaster"]
+
+        try:  # Abrufstatus der übrigen Orte behalten
+            old = json.loads((OUT / "status.json").read_text(encoding="utf-8"))["venues"]
+            status = [x for x in old if x["venue"] not in done] + status
+        except (OSError, json.JSONDecodeError, KeyError):
+            pass
 
     all_events.sort(key=lambda e: (e["start"], e["title"]))
     baseline = stamp_first_seen(all_events, prev_payload, now)

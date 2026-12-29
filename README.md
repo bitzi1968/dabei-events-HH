@@ -1,7 +1,7 @@
 # dabei · Kultur in Hamburg
 
 Private WebApp, die täglich das Programm Hamburger Spielstätten einsammelt (Musik, Bühne,
-Vorträge & Lesungen, Comedy, Party) und nach Zeitraum, Kategorie und persönlichem Geschmack filtert.
+Vorträge & Lesungen, Comedy, Party, Ausstellungen) und nach Zeitraum, Kategorie und persönlichem Geschmack filtert.
 
 ## Wie es funktioniert (ohne laufende Kosten)
 
@@ -19,6 +19,7 @@ Vorträge & Lesungen, Comedy, Party) und nach Zeitraum, Kategorie und persönlic
 - Zeiträume: heute, diese Woche, nächstes Wochenende, 4 Wochen, langfristig, konkretes Datum
 - Last Minute: heute & morgen, mit Links zu Restkarten (Ticketbörse der Spielstätte, TicketSwap, Websuche)
 - Sortierung „Passt zu mir“: Kategorien, Stile, Lieblingsorte, Künstler-Stichworte und gelernte Bewertungen
+- Ausstellungen mit Laufzeit statt Termin: „Läuft gerade“, „Endet bald“, „Demnächst“ und „Letzte Chance“ im Überblick
 - Filter nach Größe der Spielstätte, Volltextsuche, Merkliste
 
 ## Lokal entwickeln
