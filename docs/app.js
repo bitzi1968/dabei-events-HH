@@ -552,6 +552,7 @@ function setCat(cat, exh = "running") {
   document.querySelectorAll("#cat-chips button").forEach((x) => x.classList.toggle("on", x.dataset.cat === cat));
   document.querySelectorAll("#exh-chips button").forEach((x) => x.classList.toggle("on", x.dataset.exh === state.exh));
   document.getElementById("exh-chips").hidden = !exhMode;
+  document.querySelector('#exh-chips [data-exh="soon"]').hidden = !state.data?.events.some((e) => isExh(e) && !exhRunning(e));
   // gewählte Kategorie in den sichtbaren Bereich der Leiste holen
   requestAnimationFrame(() => {
     const row = document.getElementById("cat-chips"), on = row.querySelector(".on");

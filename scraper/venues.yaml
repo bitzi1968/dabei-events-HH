@@ -5,11 +5,13 @@
 #   name        Anzeigename
 #   url         Startseite
 #   program     Programm-/Spielplanseite(n), die abgefragt werden
-#   categories  Standardkategorien: musik, buehne, vortrag, party, comedy
+#   categories  Standardkategorien: musik, buehne, vortrag, party, comedy, sport, ausstellung
 #   size        gross | mittel | klein  (für die Mischung "große Häuser und kleine Clubs")
 #   district    Stadtteil
 #   adapter     optional: spezieller Parser in scraper/adapters/<adapter>.py
 #               ohne Angabe: generische Erkennung (schema.org JSON-LD, Microdata, iCal)
+#   house       nur adapter kunstmeile: Kurzname des Hauses in der Adresse
+#   default_tags nur Ausstellungen: Stichworte, wenn der Titel keine hergibt
 #   resale      optional: offizielle Restkarten/Warteliste/Ticketbörse der Spielstätte
 #   enabled     false = vorübergehend aus
 
@@ -447,12 +449,67 @@ venues:
     size: mittel
     district: Neugraben
 
-  # ---------- Museen & Ausstellungshäuser ----------
+  # ---------- Museen & Ausstellungshäuser (Laufzeit statt Termin) ----------
   - id: kunsthalle
     name: Hamburger Kunsthalle
     url: https://www.hamburger-kunsthalle.de/
     program: []
     adapter: kunstmeile
+    house: hamburger-kunsthalle
     categories: [ausstellung]
     size: gross
+    district: Altstadt
+
+  - id: deichtorhallen
+    name: Deichtorhallen Hamburg
+    url: https://www.deichtorhallen.de/
+    program: []
+    adapter: kunstmeile
+    house: deichtorhallen-hamburg
+    categories: [ausstellung]
+    default_tags: [gegenwartskunst]
+    size: gross
+    district: Altstadt
+
+  - id: mkg
+    name: Museum für Kunst und Gewerbe
+    url: https://www.mkg-hamburg.de/
+    program: []
+    adapter: kunstmeile
+    house: museum-fuer-kunst-und-gewerbe-hamburg
+    categories: [ausstellung]
+    default_tags: [design]
+    size: gross
+    district: St. Georg
+
+  - id: bucerius
+    name: Bucerius Kunst Forum
+    url: https://www.buceriuskunstforum.de/
+    program: []
+    adapter: kunstmeile
+    house: bucerius-kunst-forum
+    categories: [ausstellung]
+    size: mittel
+    district: Altstadt
+
+  - id: kunstverein
+    name: Kunstverein in Hamburg
+    url: https://www.kunstverein.de/
+    program: []
+    adapter: kunstmeile
+    house: kunstverein-in-hamburg
+    categories: [ausstellung]
+    default_tags: [gegenwartskunst]
+    size: mittel
+    district: Altstadt
+
+  - id: kunsthaus
+    name: Kunsthaus Hamburg
+    url: https://kunsthaushamburg.de/
+    program: []
+    adapter: kunstmeile
+    house: kunsthaus-hamburg
+    categories: [ausstellung]
+    default_tags: [gegenwartskunst]
+    size: klein
     district: Altstadt

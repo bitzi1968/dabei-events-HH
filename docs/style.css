@@ -264,3 +264,4 @@ textarea { width: 100%; }
 .chips[hidden], .row[hidden], .tile[hidden] { display: none; }
 .what .full { grid-column: 1 / -1; }
 .flags .ending { background: color-mix(in srgb, var(--bad) 16%, var(--card)); color: var(--bad); }
+.chips button[hidden] { display: none; }

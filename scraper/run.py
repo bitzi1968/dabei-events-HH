@@ -364,6 +364,12 @@ def main() -> int:
             if vid not in done:
                 all_events += [e for e in evs if e.get("source") != "ticketmaster"]
 
+        try:  # Abrufstatus der übrigen Orte behalten
+            old = json.loads((OUT / "status.json").read_text(encoding="utf-8"))["venues"]
+            status = [x for x in old if x["venue"] not in done] + status
+        except (OSError, json.JSONDecodeError, KeyError):
+            pass
+
     all_events.sort(key=lambda e: (e["start"], e["title"]))
     baseline = stamp_first_seen(all_events, prev_payload, now)
     venue_meta = [
