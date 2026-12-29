@@ -253,7 +253,7 @@ textarea { width: 100%; }
 .menu[hidden] { display: none; }
 .menu button { text-align: left; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; padding: 12px 14px; border-radius: 10px; cursor: pointer; }
 .menu button:hover, .menu button:focus-visible { background: var(--bg); }
-@media (min-width: 720px) { .what { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tabs { justify-content: start; gap: 18px; } }
+@media (min-width: 720px) { .what { grid-template-columns: repeat(4, minmax(0, 1fr)); } .tabs { justify-content: start; gap: 18px; } }
 /* ---------- Über ---------- */
 .about-logo { font-weight: 800; font-size: 2.4rem; letter-spacing: -.03em; color: var(--accent); margin-bottom: 8px; }
 .about-logo span { color: #FFB37D; }
@@ -262,6 +262,5 @@ textarea { width: 100%; }
 
 /* ---------- Ausstellungen ---------- */
 .chips[hidden], .row[hidden], .tile[hidden] { display: none; }
-.what .full { grid-column: 1 / -1; }
 .flags .ending { background: color-mix(in srgb, var(--bad) 16%, var(--card)); color: var(--bad); }
 .chips button[hidden] { display: none; }
