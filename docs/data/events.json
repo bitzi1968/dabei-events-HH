@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-29T06:55+01:00",
+"generated": "2026-12-29T11:44+01:00",
 "city": "Hamburg",
 "baseline": "2026-12-17",
 "venues": [
@@ -595,6 +595,17 @@
 ],
 "size": "mittel",
 "district": "Neugraben",
+"resale": null
+},
+{
+"id": "kunsthalle",
+"name": "Hamburger Kunsthalle",
+"url": "https://www.hamburger-kunsthalle.de/",
+"categories": [
+"ausstellung"
+],
+"size": "gross",
+"district": "Altstadt",
 "resale": null
 }
 ],
