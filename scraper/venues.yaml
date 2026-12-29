@@ -446,3 +446,13 @@ venues:
     categories: [sport, musik]
     size: mittel
     district: Neugraben
+
+  # ---------- Museen & Ausstellungshäuser ----------
+  - id: kunsthalle
+    name: Hamburger Kunsthalle
+    url: https://www.hamburger-kunsthalle.de/
+    program: []
+    adapter: kunstmeile
+    categories: [ausstellung]
+    size: gross
+    district: Altstadt
