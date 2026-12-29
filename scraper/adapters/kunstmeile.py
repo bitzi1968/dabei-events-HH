@@ -5,5 +5,5 @@ URL = "https://kunstmeile-hamburg.de/ausstellungen"
 
 
 def scrape(venue: dict, fetch) -> list[dict]:
-    fetch.get(URL)
+    fetch.get(URL, strip=True)
     return []

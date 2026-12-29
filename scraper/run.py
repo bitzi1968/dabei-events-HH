@@ -26,7 +26,7 @@ import ssl
 import requests
 import yaml
 from requests.adapters import HTTPAdapter
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
 sys.path.insert(0, str(Path(__file__).parent))
 
@@ -43,9 +43,25 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36 dabei-events-hh/0.1 (private, nicht-kommerziell)")
 
 
-# Manche Seiten liefern versehentlich eigene Zugangsschlüssel mit aus. Die gehören nicht in dieses öffentliche Repo
-# (GitHub lehnt den Push dann auch ab), deshalb vor dem Speichern der Schnappschüsse schwärzen.
-RE_SECRET = re.compile(r"\b(?:sk|tk)\.eyJ[\w-]+\.[\w-]+")
+KEEP_ATTRS = {"class", "id", "href", "datetime", "itemprop"}
+
+
+def strip_page(text: str) -> str:
+    """Nur Struktur und sichtbarer Text, ohne Skripte und Datenattribute.
+
+    Manche Seiten liefern eigene Zugangsschlüssel mit aus. Die gehören nicht in dieses öffentliche Repo
+    (GitHub lehnt den Push dann auch ab).
+    """
+    soup = BeautifulSoup(text, "lxml")
+    for tag in soup(["script", "style", "noscript", "svg", "template", "iframe"]):
+        tag.decompose()
+    for comment in soup.find_all(string=lambda t: isinstance(t, Comment)):
+        comment.extract()
+    for tag in soup.find_all(True):
+        tag.attrs = {k: v for k, v in tag.attrs.items() if k in KEEP_ATTRS}
+        if "href" in tag.attrs:
+            tag["href"] = tag["href"].split("?")[0]
+    return str(soup)
 
 
 class LegacyTLSAdapter(HTTPAdapter):
@@ -71,7 +87,7 @@ class Fetcher:
         slug = re.sub(r"[^a-zA-Z0-9]+", "_", url.split("://", 1)[-1])[:120]
         return SNAP / f"{slug}.html"
 
-    def get(self, url: str) -> str:
+    def get(self, url: str, strip: bool = False) -> str:
         path = self._snap_name(url)
         if self.offline:
             if not path.exists():
@@ -87,7 +103,7 @@ class Fetcher:
                 text = r.text
                 if self.save:
                     SNAP.mkdir(parents=True, exist_ok=True)
-                    path.write_text(RE_SECRET.sub("ENTFERNT", text), encoding="utf-8")
+                    path.write_text(strip_page(text) if strip else text, encoding="utf-8")
                 time.sleep(1)  # höflich bleiben
                 return text
             except requests.exceptions.SSLError as e:
