@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /images/
-
-Sitemap: http://www.fux-lichtspiele.de/sitemap.xml

@@ -1,8 +1,0 @@
-User-agent: * # all robots
-Disallow: /cgi-bin/
-Disallow: /css/
-Disallow: /images/
-Disallow: /js/
-Disallow: /test/
-Disallow: /forms/
-Disallow: /nappes/

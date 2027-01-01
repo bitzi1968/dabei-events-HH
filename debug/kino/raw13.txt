@@ -1,6 +1,0 @@
-User-agent: *
-Disallow: /intern
-Disallow: /cinuru
-Disallow: /export
-
-Sitemap: https://bergedorf-kino.de/sitemap.xml
