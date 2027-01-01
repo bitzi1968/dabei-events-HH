@@ -23,6 +23,23 @@ def allowed(u):
 mask = lambda s: re.sub(r"(?i)((?:api[-_]?key|token|secret|authorization)[\"']?\s*[:=]\s*[\"']?)[\w.\-]{12,}", r"\1XXX", re.sub(r"(AIza|sk_|pk_|eyJ)[\w.\-]{15,}", "XXX", s))
 def slug(u): return re.sub(r"[^a-zA-Z0-9]+", "_", u.split("://")[1])[:110]
 report = []
+RAW = [l.split(" ", 1) for l in Path("kino/probe_raw.txt").read_text().splitlines() if l.strip()]
+for i, (u, *body) in enumerate(RAW):
+    row = {"url": u, "raw": i, "json": []}; report.append(row)
+    try:
+        row["robots"] = allowed(u)
+        if u.endswith("robots.txt"): row["robots"] = True
+        if not row["robots"]: continue
+        h = {"User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9"}
+        r = requests.post(u, json=json.loads(body[0]), headers=h, timeout=30) if body else requests.get(u, headers=h, timeout=30)
+        row["status"] = r.status_code; row["final"] = r.url
+        t = mask(r.text)
+        if "html" in r.headers.get("content-type", ""):
+            s = BeautifulSoup(t, "lxml")
+            for x in s(["style", "svg", "noscript"]): x.decompose()
+            t = str(s)
+        (OUT / f"raw{i}.txt").write_text(t[:900000])
+    except Exception as e: row["error"] = str(e)[:300]
 with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome")
     for u in Path("kino/probe.txt").read_text().split():
