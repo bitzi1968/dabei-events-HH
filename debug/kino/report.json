@@ -1,0 +1,836 @@
+[
+ {
+  "url": "https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/jetzt-im-kino",
+  "title": "Kino in Hamburg-Dammtor | Kinoprogramm | CinemaxX Dammtor",
+  "ld": 0,
+  "times": 24,
+  "json": [
+   [
+    "https://www.cinemaxx.de/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.5820696223578732:1798823425:yjT92WB5ttgFXCDHNe8YoP00KP029DRJ2m6-odmmm4M/a73337972c12fe58",
+    "POST",
+    "KZgmculcQXdV63ceE0wMK3WAcEb13b$AR5+bb-0BgGfBr2Z-h2i2x3zUdlfpvh9gDF8F-2Obq44gsg93mfsUQkyisXaiaE17rz7+vQ4$yGsCznw+D62mq2KuZMDO+dEVbxUSdXnKlajcU1SMq$Bs3Z9M$Qnb4QiIX6VkLlOd2X8P-+6auB86MXsxmR-VoizmxA4vtiVbLsLgLwZBFe81dnKmxx1j8q5jW9$2Q6o$VNhh7APGw+h-WWP8z3oBKCKPZpnJhSgqGN575$sUQKgNEjydv4p0RNIAwacyqtCN$s4BzDl98Z1iB0G+Z64eetLr$92Fo7IMhmMam185sfdMITXZga41$C9mmJoxw2gu5WzPbwrEuUOYq2AvlgxmAz85NwiPv6Z+5oavLzUVY2$YhdFpZakDvMhWoD-1EDOGX-CCd7ntiL3Bn8VyGXIcg25GJpJrDasZbA90aJmnJ$y+BqSjThT-X6xKNLznf7eIwfsLbR3D45jq",
+    18
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films/statuses?filmId=HO00001610&filmId=HO00001815&filmId=HO00001696",
+    "GET",
+    "",
+    166
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films",
+    "GET",
+    "",
+    85349
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates",
+    "GET",
+    "",
+    4953
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas",
+    "GET",
+    "",
+    8020
+   ],
+   [
+    "https://www.cinemaxx.de/api/ShowingListings/screenAttributeColorRules",
+    "GET",
+    "",
+    165
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates?cinemaId=1206&minEmbargoLevel=2&forNextWeek=true",
+    "GET",
+    "",
+    1012
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas/1206/films?showingDate=2027-01-01T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true",
+    "GET",
+    "",
+    27632
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/attributes/showingAttributeGroups?cinemaId=1206&minEmbargoLevel=2",
+    "GET",
+    "",
+    2032
+   ],
+   [
+    "https://www.cinemaxx.de/_next/data/tivugx3pi89/de-DE/film/avengers-doomsday.json?path=avengers-doomsday",
+    "GET",
+    "",
+    69421
+   ]
+  ]
+ },
+ {
+  "url": "https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/jetzt-im-kino",
+  "title": "Kino in Hamburg-Wandsbek | Kinoprogramm | CinemaxX",
+  "ld": 0,
+  "times": 16,
+  "json": [
+   [
+    "https://www.cinemaxx.de/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.5820696223578732:1798823425:yjT92WB5ttgFXCDHNe8YoP00KP029DRJ2m6-odmmm4M/a73337c82fb5f55a",
+    "POST",
+    "KZgmculcQXdV63ceE0wMK3W8cOb13b$AR5+bb-0BgGfBr2a-XZAqxqO354$ZO6FQBP6m3lqqLn+QqJzslQBQDlUbaseWcmt7nz7rzJb$yYYNsy6gcjGQF9mv1JEfO9XcX7po+IxclyreYXfuzO1l9FLrjwFUvku4q6y-qkbWPOK83tpwJt0-0-dqAak5Bysm8FLlbPGiKfQ1A7d68+BF3Igcf+rL9fZ8MxzLgV58FQNm7cv66oZQrUBY$llVfh2FL9UPi7GsOLzfDfiQMMAGNorPwlly-Za8vbsACXJdcfVaGgLr8Pu6eeK7NIYdg6BxMEETxSocic5WdN-lkgmMKSMeUdR+NOdamAxfX94DxOSLWhWo5NGhJ5psS0d9vCxR-IiPjxe3OSZF7Rhdvfae4sOEz+4RrjBMz7-kz4$YcagbasUsnNiwmdKD0Al6d0cnhDIumyVCQo1WCgl7u51UC5QhPip-pQ9X+GFGFLhvcBDT7DRTrflT",
+    18
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films/statuses?filmId=HO00001610&filmId=HO00001815&filmId=HO00001696",
+    "GET",
+    "",
+    166
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates",
+    "GET",
+    "",
+    4953
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films",
+    "GET",
+    "",
+    85349
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas",
+    "GET",
+    "",
+    8020
+   ],
+   [
+    "https://www.cinemaxx.de/api/ShowingListings/screenAttributeColorRules",
+    "GET",
+    "",
+    165
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates?cinemaId=1208&minEmbargoLevel=2&forNextWeek=true",
+    "GET",
+    "",
+    1013
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas/1208/films?showingDate=2027-01-01T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true",
+    "GET",
+    "",
+    20476
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/attributes/showingAttributeGroups?cinemaId=1208&minEmbargoLevel=2",
+    "GET",
+    "",
+    1186
+   ],
+   [
+    "https://www.cinemaxx.de/_next/data/tivugx3pi89/de-DE/film/avengers-doomsday.json?path=avengers-doomsday",
+    "GET",
+    "",
+    69421
+   ]
+  ]
+ },
+ {
+  "url": "https://www.cinemaxx.de/kinoprogramm/hamburg-harburg",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/jetzt-im-kino",
+  "title": "Kino in Hamburg-Harburg | Kinoprogramm | CinemaxX Harburg",
+  "ld": 0,
+  "times": 22,
+  "json": [
+   [
+    "https://www.cinemaxx.de/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.5820696223578732:1798823425:yjT92WB5ttgFXCDHNe8YoP00KP029DRJ2m6-odmmm4M/a73337f6edb71867",
+    "POST",
+    "KZgmculcQXdV63ceE0wMK3W8Q9b13b$AR5+bb-0BgGfBr2e-FN0WlBGUAsfwvFdgtC3m3lq424hc41MYlBmg6vUy2skbq51b+3LDM2l$QMYPcE$-JlGQF9mv1JEfO9XcX7po+IxclyreYXfuzO1l9FLrjwFUvku4q6y-qkbWPOK83tpwJt0-0-dqAak5Bysm8FLlbPGiKfQ1A7d68+BF3Igcf+rL9fZ8MxzLgV58FQNm7cv66oZQrUBY$llVfh2FL9UPi7GsOLzfDOqg-QIYO6aFwsKk$vV0n10-OZOswew71U8Piy-0AtR5D3ze547rK0caOiIDXnhsXsj5GF51csGogOQ24DUXEoVrXo6Vt+giFi6EjbXTO29O5gPsLVrAydxPjWk-SomFUX$oRofXcA9eu5BpbOEMOWTa$jVzBIQ7ssEsF6I9mIBvW1mopAa11MIrLlr$f9EnSvdv2dz$glq$CyPki9fykWgcVq0yJhTe27tEJLJy",
+    18
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films/statuses?filmId=HO00001815&filmId=HO00001610&filmId=HO00001696",
+    "GET",
+    "",
+    166
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/films",
+    "GET",
+    "",
+    85349
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates",
+    "GET",
+    "",
+    4953
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas",
+    "GET",
+    "",
+    8020
+   ],
+   [
+    "https://www.cinemaxx.de/api/ShowingListings/screenAttributeColorRules",
+    "GET",
+    "",
+    165
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/showingDates?cinemaId=1207&minEmbargoLevel=2&forNextWeek=true",
+    "GET",
+    "",
+    1013
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/cinemas/1207/films?showingDate=2027-01-01T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true",
+    "GET",
+    "",
+    25189
+   ],
+   [
+    "https://www.cinemaxx.de/api/microservice/showings/attributes/showingAttributeGroups?cinemaId=1207&minEmbargoLevel=2",
+    "GET",
+    "",
+    1088
+   ],
+   [
+    "https://www.cinemaxx.de/_next/data/tivugx3pi89/de-DE/film/werwulf.json?path=werwulf",
+    "GET",
+    "",
+    67983
+   ]
+  ]
+ },
+ {
+  "url": "https://www.uci-kinowelt.de/kinoprogramm/hh-mundsburg/52",
+  "robots": true,
+  "status": 403,
+  "final": "https://www.uci-kinowelt.de/kinoprogramm/hh-mundsburg/52",
+  "title": "Attention Required! | Cloudflare",
+  "ld": 0,
+  "times": 0,
+  "json": []
+ },
+ {
+  "url": "https://www.uci-kinowelt.de/kinoprogramm/hh-wandsbek-smart-city/54/day",
+  "robots": true,
+  "status": 403,
+  "final": "https://www.uci-kinowelt.de/kinoprogramm/hh-wandsbek-smart-city/54/day",
+  "title": "Attention Required! | Cloudflare",
+  "ld": 0,
+  "times": 0,
+  "json": []
+ },
+ {
+  "url": "https://www.kinopolis.de/hc",
+  "robots": true,
+  "status": 404,
+  "final": "https://www.kinopolis.de/",
+  "title": "Kinoauswahl – KINOPOLIS",
+  "error": "Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+ },
+ {
+  "url": "https://hamburg.premiumkino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://hamburg.premiumkino.de/",
+  "title": "ASTOR Film Lounge HafenCity Hamburg",
+  "ld": 0,
+  "times": 0,
+  "json": [
+   [
+    "https://hamburg.premiumkino.de/assets/runtime-config.json?_=1798824307030",
+    "GET",
+    "",
+    276
+   ],
+   [
+    "https://hamburg.premiumkino.de/assets/runtime-config.json?_=1798824307174",
+    "GET",
+    "",
+    276
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/language",
+    "GET",
+    "",
+    219
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/start",
+    "GET",
+    "",
+    23
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/config",
+    "GET",
+    "",
+    59833
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/navigation",
+    "GET",
+    "",
+    4917
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/intro",
+    "GET",
+    "",
+    4
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/shop",
+    "GET",
+    "",
+    37806
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/content/home",
+    "GET",
+    "",
+    2034
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/program",
+    "GET",
+    "",
+    163502
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/hamburg/cart-state",
+    "GET",
+    "",
+    44
+   ]
+  ]
+ },
+ {
+  "url": "https://savoy.premiumkino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://savoy.premiumkino.de/",
+  "title": "SAVOY movie theatre Hamburg",
+  "ld": 0,
+  "times": 0,
+  "json": [
+   [
+    "https://savoy.premiumkino.de/assets/runtime-config.json?_=1798824315222",
+    "GET",
+    "",
+    276
+   ],
+   [
+    "https://savoy.premiumkino.de/assets/runtime-config.json?_=1798824315371",
+    "GET",
+    "",
+    276
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/savoy/start",
+    "GET",
+    "",
+    23
+   ],
+   [
+    "https://backend.premiumkino.de/v1/de/savoy/language",
+    "GET",
+    "",
+    369
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/config",
+    "GET",
+    "",
+    54413
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/navigation",
+    "GET",
+    "",
+    5770
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/intro",
+    "GET",
+    "",
+    4
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/shop",
+    "GET",
+    "",
+    33498
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/program",
+    "GET",
+    "",
+    197845
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/content/home",
+    "GET",
+    "",
+    722
+   ],
+   [
+    "https://backend.premiumkino.de/v1/en/savoy/cart-state",
+    "GET",
+    "",
+    44
+   ]
+  ]
+ },
+ {
+  "url": "https://www.das-passage.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.das-passage.de/",
+  "title": "Passage Kino Hamburg",
+  "ld": 0,
+  "times": 16,
+  "json": []
+ },
+ {
+  "url": "https://www.blankeneserkino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.blankeneserkino.de/",
+  "title": "Aktuelles - Blankeneser Kino",
+  "ld": 1,
+  "times": 33,
+  "json": []
+ },
+ {
+  "url": "https://www.elbe-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.elbe-kino.de/",
+  "title": "Aktuelles - Elbe Filmtheater",
+  "ld": 1,
+  "times": 12,
+  "json": []
+ },
+ {
+  "url": "https://www.korallekino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.korallekino.de/",
+  "title": "Aktuelles - Koralle Kino",
+  "ld": 1,
+  "times": 86,
+  "json": []
+ },
+ {
+  "url": "https://www.magazinfilmkunst.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.magazinfilmkunst.de/",
+  "title": "MAGAZIN-Filmkunsttheater Hamburg-Winterhude › Programmvorschau",
+  "ld": 0,
+  "times": 115,
+  "json": [
+   [
+    "https://newassets.hcaptcha.com/captcha/v1/92a7232b01b2bdaccf053f62773e278fa43010c5/static/i18n/de.json",
+    "GET",
+    "",
+    16537
+   ],
+   [
+    "https://api.hcaptcha.com/checksiteconfig?v=92a7232b01b2bdaccf053f62773e278fa43010c5&host=www.magazinfilmkunst.de&sitekey=b6237287-3789-40b3-8dd2-5e5cae437b29&sc=1&swa=1&spst=1",
+    "POST",
+    "",
+    917
+   ]
+  ]
+ },
+ {
+  "url": "https://www.studio-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.studio-kino.de/",
+  "title": "Aktuelles - Studio Kino",
+  "ld": 1,
+  "times": 35,
+  "json": []
+ },
+ {
+  "url": "https://www.zeise.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.zeise.de/",
+  "title": "Aktuell | zeise kinos",
+  "ld": 0,
+  "times": 19,
+  "json": [
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQ39DTHBCmhNQcEN68zhwQu9vTHBCBzc4cEJmNsQUQtcDTHBCIjbgiEL7X0xwQ5N7THBD1ldMcELuMuCIQ0NfTHBCP-9McEPG00BwQ0PTTHBDTpNIcEL2KsAUQl6_SHBDJ1NMcEJmv0hwQ1tLTHBDI0tMcENj90xwQ_erTHBCJj9QcEJzp0hwQvO_THBCd29McENO50xwQnL7THBCR8NMcEPH10xwQl_DTHBCV8NMcEJPw0xwQworUHBDG0NMcEN2y0xwQ99TTHBCO9tMcEJz-0xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCb2dEcEM_-0xwQjuTRHBC45M4cENr3zhwQh6zOHBDkutMcENOK0xwQzN-uBRDf0NMcEKaE1BwQ3rzOHBC729McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBDk3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvoqwBRCXr9IcEMnU0xwQma_SHBDW0tMcEMjS0xwQ2P3THBD96tMcEIiP1BwQwMTTHBC979McEJ3b0xwQ1LnTHBCcvtMcEJHw0xwQ8fXTHBCX8NMcEJXw0xwQk_DTHBDDitQcEMXQ0xwQ3bLTHBCfidIcEI320xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQ39DTHBCmhNQcEN68zhwQu9vTHBCBzc4cEJmNsQUQtcDTHBCIjbgiEL7X0xwQsIbPHBDk3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcEOm90xwQ06TSHBC-irAFEJev0hwQydTTHBCZr9IcENbS0xwQyNLTHBDX_dMcEP3q0xwQiY_UHBDAxNMcELzv0xwQndvTHBDUudMcEJy-0xwQkfDTHBDx9dMcEJfw0xwQlfDTHBCT8NMcEMKK1BwQ0cbRHBDF0NMcEN2y0xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQgenTHBC45M4cENr3zhwQh6zOHBDkutMcENOK0xwQzN-uBRDf0NMcEKaE1BwQ3rzOHBC729McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBDk3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcEOi90xwQ06TSHBC-irAFEJev0hwQydTTHBCZr9IcENbS0xwQyNLTHBDX_dMcEP3q0xwQiY_UHBDBxNMcEJvp0hwQvO_THBCd29McENS50xwQnL7THBCR8NMcEPH10xwQl_DTHBCV8NMcEJPw0xwQw4rUHBDF0NMcEM6o0Rw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQgenTHBC45M4cENr3zhwQh6zOHBDkutMcENOK0xwQzN-uBRDf0NMcEKaE1BwQ3rzOHBC729McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBCvhs8cEOTe0xwQ9ZXTHBC7jLgiENDX0xwQj_vTHBDxtNAcEND00xwQkYHTHBDTpNIcEL2KsAUQl6_SHBDJ1NMcEJmv0hwQ1tLTHBDQ0tMcEMjS0xwQ2P3THBD96tMcEIiP1BwQm-nSHBDRz9McEL3v0xwQndvTHBDUudMcEJy-0xwQkfDTHBDx9dMcEJfw0xwQlfDTHBCT8NMcEMKK1Bw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRD4itQcEKuR1BwQz_7THBCO5NEcELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FELa1gBMQ39DTHBCmhNQcEN68zhwQu9vTHBCBzc4cEJmNsQUQtcDTHBCIjbgiEL7X0xwQ5d7THBD1ldMcELuMuCIQ0NfTHBCP-9McEPG00BwQ0PTTHBDTpNIcEL2KsAUQl6_SHBDJ1NMcEJmv0hwQ1tLTHBDI0tMcENf90xwQ_erTHBCJj9QcENHP0xwQvO_THBCd29McENS50xwQnL7THBCR8NMcEPH10xwQl_DTHBCV8NMcEJPw0xwQw4rUHBDG0NMcEM6o0Rw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRD4itQcEKyR1BwQz_7THBCO5NEcELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FEN_Q0xwQpoTUHBDevM4cELvb0xwQgc3OHBCZjbEFELXA0xwQiI24IhC-19McEOTe0xwQ9ZXTHBC7jLgiENDX0xwQj_vTHBDxtNAcEND00xwQ06TSHBC-irAFEPCcsAUQl6_SHBDJ1NMcEJmv0hwQr9fTHBDW0tMcEM_S0xwQyNLTHBCvmdIcENf90xwQ_erTHBCJj9QcEMHE0xwQ0c_THBC879McEJ3b0xwQ07nTHBCcvtMcEJHw0xwQ8fXTHBCX8NMcEJXw0xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcELjggBMQzN-uBRC1tYATEN_Q0xwQpoTUHBDevM4cELvb0xwQgc3OHBCZjbEFELXA0xwQiI24IhC-19McEOTe0xwQ9ZXTHBC7jLgiENDX0xwQj_vTHBDxtNAcEND00xwQ06TSHBC9irAFEPCcsAUQ45WwBRCXr9IcEMnU0xwQma_SHBDW0tMcENDS0xwQyNLTHBDX_dMcEP3q0xwQiI_UHBC879McEJ3b0xwQ1LnTHBCcvtMcEJHw0xwQ8fXTHBCX8NMcEJXw0xwQk_DTHBDCitQcEMbQ0xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQtbWAExDf0NMcEKaE1BwQ3rzOHBC729McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBDk3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBCQpNMcEND00xwQ06TSHBC-irAFEJev0hwQydTTHBCZr9IcENbS0xwQyNLTHBCumdIcENj90xwQ_erTHBCIj9QcELzv0xwQndvTHBDTudMcEJy-0xwQkfDTHBDx9dMcEJfw0xwQlfDTHBCT8NMcEMKK1BwQxdDTHBDdstMcEI320xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQtrWAExDf0NMcEKaE1BwQ3rzOHBC729McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBDl3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBCQpNMcEND00xwQ06TSHBC9irAFEPGcsAUQl6_SHBDJ1NMcEJmv0hwQ1tLTHBDI0tMcENj90xwQ_erTHBCIj9QcEJzp0hwQ0c_THBC879McEJ3b0xwQ07nTHBCcvtMcEJHw0xwQ8fXTHBCX8NMcEJXw0xwQk_DTHBDDitQcEMXQ0xw",
+    28
+   ],
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CLXD39kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQ39DTHBCmhNQcEN68zhwQu9vTHBCBzc4cEJmNsQUQtcDTHBCIjbgiEL7X0xwQ5N7THBD1ldMcELuMuCIQ0NfTHBCP-9McEPG00BwQ0PTTHBDTpNIcEL2KsAUQl6_SHBDJ1NMcEJmv0hwQ1tLTHBDI0tMcENj90xwQ_erTHBCJj9QcEJzp0hwQvO_THBCd29McENO50xwQnL7THBCR8NMcEPH10xwQl_DTHBCV8NMcEJPw0xwQworUHBDG0NMcEN2y0xwQ99TTHBCO9tMcEJz-0xw",
+    28
+   ]
+  ]
+ },
+ {
+  "url": "https://www.abaton.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.abaton.de/page.pl?index",
+  "title": "ABATON-Kino, Hamburg",
+  "error": "Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+ },
+ {
+  "url": "https://www.3001-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.3001-kino.de/",
+  "title": "3001 KINO",
+  "ld": 0,
+  "times": 5,
+  "json": []
+ },
+ {
+  "url": "https://www.alabama-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://alabama-kino.com/",
+  "title": "Filmprogramm",
+  "ld": 0,
+  "times": 0,
+  "json": []
+ },
+ {
+  "url": "https://www.b-movie.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.b-movie.de/",
+  "title": "B-Movie - Das Programm-Kino in Hamburg, St. Pauli",
+  "ld": 0,
+  "times": 6,
+  "json": []
+ },
+ {
+  "url": "https://www.filmraum.net/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.filmraum.net/",
+  "title": "filmRaum",
+  "ld": 1,
+  "times": 0,
+  "json": [
+   [
+    "https://www.kinoheld.de/dist/icons/icons.6c668e1a092e34ea.json",
+    "GET",
+    "",
+    18807
+   ],
+   [
+    "https://www.kinoheld.de/ajax/getShowsForCinemas?cinemaIds[]=1649&lang=de",
+    "GET",
+    "",
+    85742
+   ]
+  ]
+ },
+ {
+  "url": "https://www.fux-lichtspiele.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.fux-lichtspiele.de/",
+  "title": "Start | fux Lichtspiele",
+  "ld": 0,
+  "times": 0,
+  "json": []
+ },
+ {
+  "url": "https://jim.honigfabrik.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://jim.honigfabrik.de/",
+  "title": "Honigfabrik Wilhelmsburg - Honigfabrik Wilhelmsburg",
+  "ld": 0,
+  "times": 5,
+  "json": []
+ },
+ {
+  "url": "https://www.lichtmess-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://lichtmess-kino.de/",
+  "title": "Lichtmeß Kino",
+  "ld": 1,
+  "times": 0,
+  "json": [
+   [
+    "https://gateway.umami.is/api/send",
+    "POST",
+    "{\"type\":\"event\",\"payload\":{\"website\":\"d29697ee-e883-4e4b-bd92-7af8bc2652fc\",\"screen\":\"1280x720\",\"language\":\"de-DE\",\"title\":\"Lichtmeß Kino\",\"hostname\":\"lichtmess-kino.de\",\"url\":\"https://lichtmess-kino.de/\",\"referrer\":\"\"}}",
+    439
+   ]
+  ]
+ },
+ {
+  "url": "https://www.metropoliskino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.metropoliskino.de/home",
+  "title": "METROPOLIS KINO HAMBURG     ",
+  "ld": 0,
+  "times": 28,
+  "json": [
+   [
+    "https://www.metropoliskino.de/?eID=lsAjax&type=makeCalendars",
+    "GET",
+    "",
+    13775
+   ],
+   [
+    "https://www.metropoliskino.de/?eID=lsAjax&type=listFilmDays&data=1798758000001&first=1",
+    "GET",
+    "",
+    14767
+   ]
+  ]
+ },
+ {
+  "url": "https://nestkino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://nestkino.de/",
+  "title": "nestkino hamburg : hello",
+  "ld": 1,
+  "times": 0,
+  "json": [
+   [
+    "https://www.kinoheld.de/dist/icons/icons.6c668e1a092e34ea.json",
+    "GET",
+    "",
+    18807
+   ],
+   [
+    "https://www.kinoheld.de/ajax/getShowsForCinemas?cinemaIds[]=3919&lang=de",
+    "GET",
+    "",
+    91972
+   ],
+   [
+    "https://graph.kinoheld.de/graphql/v1/query?lang=de",
+    "POST",
+    "{\"query\":\"{        banner(cinemaId: \\\"3919\\\", context: WIDGET, path: \\\"shows\\\") {          image {            url          }          link          name          text        }      }\",\"variables\":{}}",
+    24
+   ]
+  ]
+ },
+ {
+  "url": "https://bergedorf-kino.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://bergedorf-kino.de/",
+  "title": "Hansa Filmstudio",
+  "ld": 0,
+  "times": 34,
+  "json": [
+   [
+    "https://cdn.radiantmediatechs.com/rmp/rr/vgrp-o.json",
+    "GET",
+    "",
+    33393
+   ],
+   [
+    "https://cdn.radiantmediatechs.com/rmp/rr/vgrp-o.json",
+    "GET",
+    "",
+    33393
+   ]
+  ]
+ },
+ {
+  "url": "https://www.holi-kino.de/",
+  "robots": true,
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.holi-kino.de/\nCall log:\n  - navigating to \"https://www.holi-kino.de/\", waiting until \"domcontentloaded\"\n"
+ },
+ {
+  "url": "https://holi.premiumkino.de/",
+  "robots": true,
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://holi.premiumkino.de/\nCall log:\n  - navigating to \"https://holi.premiumkino.de/\", waiting until \"domcontentloaded\"\n"
+ },
+ {
+  "url": "https://insellichtspiel.wordpress.com/",
+  "robots": true,
+  "status": 403,
+  "final": "https://insellichtspiel.wordpress.com/",
+  "title": "Checking your browser...",
+  "error": "Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+ },
+ {
+  "url": "https://cineville.de/de-DE/filme",
+  "robots": true,
+  "status": 200,
+  "final": "https://cineville.de/de-DE/filme",
+  "title": "Filme",
+  "ld": 0,
+  "times": 0,
+  "json": [
+   [
+    "https://cineville.de/monitoring?o=105910&p=4506740360740864",
+    "POST",
+    "{\"sent_at\":\"2027-01-01T17:28:07.292Z\",\"sdk\":{\"name\":\"sentry.javascript.nextjs\",\"version\":\"7.120.4\"},\"dsn\":\"https://75295d7e68ffb707984e33ee39209e8a@o105910.ingest.sentry.io/4506740360740864\"}\n{\"type\":\"session\"}\n{\"sid\":\"023b0f4a59d648e6888df894d3a3dcaa\",\"init\":true,\"started\":\"2027-01-01T17:28:07.292Z\",\"timestamp\":\"2027-01-01T17:28:07.292Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"cd61bcc59781e81cb3a560e6fc173e27bb4f8656\",\"environment\":\"vercel-production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux ",
+    2
+   ],
+   [
+    "https://cineville.de/api/auth/session",
+    "GET",
+    "",
+    2
+   ],
+   [
+    "https://api.cineville.de/productions/search",
+    "POST",
+    "{\"event\":{\"isHidden\":{\"eq\":false},\"startDate\":{\"gte\":\"2026-12-31T23:00:00.000Z\",\"lte\":\"2027-01-07T03:00:00.000Z\"},\"venue\":{}},\"sort\":{\"title\":\"asc\"},\"page\":{\"limit\":21}}",
+    46893
+   ]
+  ]
+ },
+ {
+  "url": "https://cineville.de/de-DE/kinos",
+  "robots": true,
+  "status": 200,
+  "final": "https://cineville.de/de-DE/kinos",
+  "title": "Kinos",
+  "ld": 0,
+  "times": 0,
+  "json": [
+   [
+    "https://cineville.de/monitoring?o=105910&p=4506740360740864",
+    "POST",
+    "{\"sent_at\":\"2027-01-01T17:28:14.134Z\",\"sdk\":{\"name\":\"sentry.javascript.nextjs\",\"version\":\"7.120.4\"},\"dsn\":\"https://75295d7e68ffb707984e33ee39209e8a@o105910.ingest.sentry.io/4506740360740864\"}\n{\"type\":\"session\"}\n{\"sid\":\"a9300975b8b54f4b97fcef086efdab50\",\"init\":true,\"started\":\"2027-01-01T17:28:14.134Z\",\"timestamp\":\"2027-01-01T17:28:14.134Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"cd61bcc59781e81cb3a560e6fc173e27bb4f8656\",\"environment\":\"vercel-production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux ",
+    2
+   ],
+   [
+    "https://cineville.de/api/auth/session",
+    "GET",
+    "",
+    2
+   ],
+   [
+    "https://api.maptiler.com/maps/019f8f43-f650-7b8d-afa6-6874548a19f0/style.json?key=573WZ7JV5GuYWGNcFwy9&mtsid=641a6d3b-68fb-4382-9904-c8c6dc1e5ca0",
+    "GET",
+    "",
+    43730
+   ],
+   [
+    "https://api.maptiler.com/tiles/v4/tiles.json?key=573WZ7JV5GuYWGNcFwy9&mtsid=641a6d3b-68fb-4382-9904-c8c6dc1e5ca0",
+    "GET",
+    "",
+    100823
+   ],
+   [
+    "https://api.cineville.de/venues?sort%5Bname%5D=asc&collection%5Bcities%5D%5Bin%5D%5B0%5D=aachen&collection%5Bcities%5D%5Bin%5D%5B1%5D=Berlin&collection%5Bcities%5D%5Bin%5D%5B2%5D=bonn&collection%5Bcities%5D%5Bin%5D%5B3%5D=braunschweig&collection%5Bcities%5D%5Bin%5D%5B4%5D=bremen&collection%5Bcities%5D%5Bin%5D%5B5%5D=duesseldorf&collection%5Bcities%5D%5Bin%5D%5B6%5D=freiburg&collection%5Bcities%5D%5Bin%5D%5B7%5D=fuerth&collection%5Bcities%5D%5Bin%5D%5B8%5D=hamburg&collection%5Bcities%5D%5Bin%5D%5B9%5D=koeln&collection%5Bcities%5D%5Bin%5D%5B10%5D=leipzig&collection%5Bcities%5D%5Bin%5D%5B11%5D=leverkusen&collection%5Bcities%5D%5Bin%5D%5B12%5D=nuernberg&collection%5Bcities%5D%5Bin%5D%5B13%5D=potsdam&collection%5Bcities%5D%5Bin%5D%5B14%5D=wuppertal&collection%5Bcities%5D%5Bin%5D%5B15%5D=wuerzburg&isHidden%5Beq%5D=false&page%5Blimit%5D=1000",
+    "GET",
+    "",
+    119446
+   ],
+   [
+    "https://api.maptiler.com/tiles/v4/tiles.json?key=573WZ7JV5GuYWGNcFwy9",
+    "GET",
+    "",
+    100823
+   ]
+  ]
+ },
+ {
+  "url": "https://www.hamburg.de/kultur/kino",
+  "robots": true,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hamburg.de/kultur/kino\", waiting until \"domcontentloaded\"\n"
+ },
+ {
+  "url": "https://www.kulturladen.com/",
+  "robots": true,
+  "status": 200,
+  "final": "https://kulturladen.com/",
+  "title": "KULTURLADEN ST. GEORG e.V. / Hamburg – STADTTEILKULTURZENTRUM / COMMUNITY CENTER",
+  "ld": 0,
+  "times": 33,
+  "json": [
+   [
+    "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "POST",
+    "{\"context\":{\"client\":{\"hl\":\"de\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261222.00.00\",\"configInfo\":{\"appInstallData\":\"CP_E39kGEMn2gBMQyvuAExDBj9AcEI3-_xIQvbauBRDP_tMcEI7k0RwQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEMzfrgUQ39DTHBCmhNQcEN68zhwQu9vTHBCBzc4cEJmNsQUQtcDTHBCIjbgiEL7X0xwQ5t7THBDl3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvoqwBRDxnLAFEJev0hwQydTTHBCZr9IcENjGzxwQ1tLTHBDI0tMcENf90xwQ_erTHBCIj9QcEL3v0xwQndvTHBDUudMcEJy-0xwQkfDTHBDx9dMcEJfw0xwQlfDTHBCT8NMcEMKK1BwQxdDTHBDdstMcEJ6J0hw",
+    28
+   ]
+  ]
+ }
+]
