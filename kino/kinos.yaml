@@ -1,0 +1,25 @@
+# Kinos im Hamburger Stadtgebiet. quelle = Funktion in quellen.py
+- {id: 3001, name: 3001 Kino, district: Sternschanze, address: Schanzenstraße 75, url: "https://www.3001-kino.de/spielplan/", quelle: k3001}
+- {id: abaton, name: Abaton, district: Rotherbaum, address: Allende-Platz 3, url: "https://www.abaton.de/page.pl?index", quelle: abaton}
+- {id: astor, name: Astor Film Lounge HafenCity, short: Astor HafenCity, district: HafenCity, address: Am Sandtorkai 46a, url: "https://hamburg.premiumkino.de/", quelle: premiumkino, mandant: hamburg}
+- {id: b-movie, name: B-Movie, district: St. Pauli, address: Brigittenstraße 5, url: "https://www.b-movie.de/programm/", quelle: bmovie, selten: true}
+- {id: blankenese, name: Blankeneser Kino, district: Blankenese, address: Blankeneser Bahnhofstraße 4, url: "https://www.blankeneserkino.de/", quelle: ftbj}
+- {id: cinemaxx-dammtor, name: CinemaxX Dammtor, district: Neustadt, address: Dammtordamm 1, url: "https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/jetzt-im-kino", quelle: cinemaxx, nr: 1206}
+- {id: cinemaxx-harburg, name: CinemaxX Harburg, district: Harburg, address: Moorstraße 1, url: "https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/jetzt-im-kino", quelle: cinemaxx, nr: 1207}
+- {id: cinemaxx-wandsbek, name: CinemaxX Wandsbek, district: Wandsbek, address: Quarree 8-10, url: "https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/jetzt-im-kino", quelle: cinemaxx, nr: 1208}
+- {id: elbe, name: Elbe Filmtheater, district: Osdorf, address: Osdorfer Landstraße 198, url: "https://www.elbe-kino.de/", quelle: ftbj}
+- {id: fux, name: fux Lichtspiele, district: Altona-Altstadt, address: Zeiseweg 9, url: "https://www.fux-lichtspiele.de/programm-fux-lichtspiele.html", quelle: fux, selten: true}
+- {id: hansa, name: Hansa Filmstudio Bergedorf, short: Hansa Bergedorf, district: Bergedorf, address: Alte Holstenstraße 17-19, url: "https://bergedorf-kino.de/programm", quelle: cineweb}
+- {id: holi, name: Holi, district: Harvestehude, address: Schlankreye 69, url: "https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino", quelle: cinemaxx, nr: 1203}
+- {id: kinopolis, name: Kinopolis HafenCity, district: HafenCity, address: Überseeboulevard 11, url: "https://www.kinopolis.de/hh/programm", quelle: kinopolis}
+- {id: koralle, name: Koralle Kino, district: Volksdorf, address: Kattjahren 1, url: "https://www.korallekino.de/", quelle: ftbj}
+- {id: lichtmess, name: Lichtmeß, district: Ottensen, address: Gaußstraße 25, url: "https://lichtmess-kino.de/programm/", quelle: lichtmess, selten: true}
+- {id: magazin, name: Magazin Filmkunsttheater, short: Magazin, district: Winterhude, address: Fiefstücken 8a, url: "https://www.magazinfilmkunst.de/programmvorschau/", quelle: magazin}
+- {id: metropolis, name: Metropolis Kino, district: Neustadt, address: Kleine Theaterstraße 10, url: "https://www.metropoliskino.de/home", quelle: metropolis}
+- {id: metropolis-harburg, name: Metropolis im Planet Harburg, short: Metropolis Harburg, district: Harburg, address: Herbert-und-Greta-Wehner-Platz, url: "https://www.metropoliskino.de/planetharburg", quelle: planet_harburg, selten: true}
+- {id: passage, name: Passage Kino, district: Altstadt, address: Mönckebergstraße 17, url: "https://www.das-passage.de/", programm: "https://www.das-passage.de/index.php/PID/3577.html", quelle: passage}
+- {id: savoy, name: Savoy, district: St. Georg, address: Steindamm 54, url: "https://savoy.premiumkino.de/", quelle: premiumkino, mandant: savoy}
+- {id: studio, name: Studio Kino, district: Altona-Altstadt, address: Bernstorffstraße 93-95, url: "https://www.studio-kino.de/", quelle: ftbj}
+- {id: uci-mundsburg, name: UCI Mundsburg, district: Barmbek-Süd, address: Hamburger Straße 1-15, url: "https://www.uci-kinowelt.de/kinoprogramm/hh-mundsburg/52", quelle: filmstarts, nr: A1203}
+- {id: uci-wandsbek, name: UCI Wandsbek, district: Wandsbek, address: Friedrich-Ebert-Damm 134, url: "https://www.uci-kinowelt.de/kinoprogramm/hh-wandsbek-smart-city/54", quelle: filmstarts, nr: A1214}
+- {id: zeise, name: zeise kinos, district: Ottensen, address: Friedensallee 7-9, url: "https://www.zeise.de/", quelle: zeise}
