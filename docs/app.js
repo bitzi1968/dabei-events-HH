@@ -261,7 +261,7 @@ function filtered() {
 
 function fmtDate(ev) {
   const d = new Date(keyDate(ev));
-  if (openEnd(ev)) return { day: "läuft", date: "offen", time: "" };
+  if (openEnd(ev)) return { day: "Ende", date: "offen", time: "" };
   if (isExh(ev)) {
     const year = d.getFullYear();
     return { day: exhRunning(ev) ? "bis" : "ab", date: `${d.getDate()}.${d.getMonth() + 1}.`, time: year === new Date().getFullYear() ? "" : String(year) };
