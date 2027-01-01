@@ -126,7 +126,8 @@ def pruefen(roh: list[dict], heute: date) -> list[dict]:
         schluessel = (v["start"], titel.lower(), v.get("fassung"), v.get("url"))
         if schluessel not in gesehen:
             gesehen.add(schluessel)
-            out.append({**v, "titel": titel})
+            lang = v.get("minuten") or 0
+            out.append({**v, "titel": titel, "minuten": lang if 10 <= lang <= 400 else None})
     return out
 
 

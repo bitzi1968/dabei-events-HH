@@ -145,7 +145,7 @@ function hinweis(t) {
   box.replaceChildren();
   box.hidden = !f.length;
   if (!f.length) return;
-  const viele = f.length > daten.cinemas.length / 2;
+  const viele = f.length > daten.cinemas.length / 4;
   box.append(el("p", "", viele
     ? "Für diesen Zeitraum haben viele Kinos ihr Programm noch nicht veröffentlicht. Die neue Kinowoche beginnt donnerstags und steht meist ab Montag oder Dienstag fest. Direkt nachsehen:"
     : `${t.length > 1 ? "Noch nicht für alle diese Tage" : "Für diesen Tag noch nicht"} eingelesen, direkt beim Kino nachsehen:`));

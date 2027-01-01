@@ -67,13 +67,12 @@ def ftbj(k, f, heute):
 
 
 def k3001(k, f, heute):
-    out = []
-    for w in soup(f.get(k["url"])).select(".wrapper"):
-        m = re.search(r"(\d+)\.(\d+)\.", txt(w.select_one("h2.day")))
-        if not m:
-            continue
-        tag = jahr_ergaenzen(int(m[1]), int(m[2]), heute)
-        for e in w.select(".teaserMovie.spielplan"):
+    out, tag = [], None
+    for e in soup(f.get(k["url"])).select("h2.day, .teaserMovie.spielplan"):
+        if e.name == "h2":
+            m = re.search(r"(\d+)\.(\d+)\.", txt(e))
+            tag = jahr_ergaenzen(int(m[1]), int(m[2]), heute) if m else None
+        elif tag:
             info, a = txt(e.select_one(".info")), e.select_one(".reservieren a")
             out.append({"start": f"{tag}T{txt(e.select_one('.time'))}", "titel": txt(e.select_one("h2")), "fassung": fassung(info),
                         "url": a["href"] if a else None, "minuten": zahl(r"(\d+) Min", info), "reihe": txt(e.select_one(".reihe"))})
@@ -156,7 +155,8 @@ def magazin(k, f, heute):
             zeit, titel = txt(li.select_one("section h2")), txt(li.select_one("h1"))
             if not re.fullmatch(r"\d\d:\d\d", zeit):
                 continue
-            titel, _, zusatz = titel.partition(" – ")
+            zusatz, trenner, rest = titel.partition(" – ")  # „Matinée – Filmtitel“
+            titel, zusatz = (rest, zusatz) if trenner else (titel, "")
             out.append({"start": f"{tag['id'][4:]}T{zeit}", "titel": titel, "reihe": zusatz, "fassung": fassung(txt(li)[:600]),
                         "minuten": zahl(r"(\d+) Minuten", txt(li)), "url": f"{k['url']}#{tag['id']}"})
     return out
@@ -194,12 +194,11 @@ def planet_harburg(k, f, heute):
 def passage(k, f, heute):
     out = []
     for teil in soup(f.get(k["programm"])).select(".shows"):
-        kopf = teil
-        while kopf is not None and not kopf.select_one("a[href*='/FN/']"):
-            kopf = kopf.parent
+        titel = "h3 a[href*='/FN/'], h4 a[href*='/FN/']"
+        kopf = next((p for p in teil.parents if p.select_one(titel)), None)
         if kopf is None:
             continue
-        link = kopf.select_one("h3 a[href*='/FN/'], h4 a[href*='/FN/']") or next(a for a in kopf.select("a[href*='/FN/']") if txt(a))
+        link = kopf.select_one(titel)
         for v in teil.select(".fassung") or [teil]:
             name = txt(v.select_one(".version"))
             for t in v.select("time[datetime]"):

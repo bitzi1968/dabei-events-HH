@@ -35,21 +35,12 @@ jobs:
       - name: Programme lesen
         env:
           ONLY: ${{ github.event.inputs.only }}
-        run: |
-          python kino/scrape.py --only "$ONLY" --snap debug/kino 2>&1 | tee /tmp/log.txt
-          mkdir -p debug/kino; cp /tmp/log.txt debug/kino/log.txt
-          cd kino && python -c "
-          import scrape,pathlib
-          f=scrape.Abruf(pathlib.Path('../debug/kino'),None)
-          for u in ['https://nestkino.de/programm','https://www.filmraum.net/programm/aktuelle-filme/','https://www.das-passage.de/index.php/PID/3577.html']:
-              try: f.get(u)
-              except Exception as e: print(u,e)
-          "
+        run: python kino/scrape.py --only "$ONLY"
       - name: Ergebnis speichern
         run: |
           git config user.name "dabei-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/kino.json; git add -f debug/kino
+          git add docs/data/kino.json
           git diff --cached --quiet && exit 0
           git commit -m "Kinoprogramm aktualisiert ($(date -u +%Y-%m-%d))"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

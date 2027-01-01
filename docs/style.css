@@ -31,7 +31,7 @@ a { color: inherit; }
 .logo-sub { font-weight: 700; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; opacity: .85; }
 .city { margin-left: auto; opacity: .9; font-weight: 600; }
 .city { opacity: .8; }
-.tabs { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 2px; }
+.tabs { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 2px; }
 .tab {
   background: none; border: 0; color: inherit; opacity: .75; padding: 10px 4px; font-size: clamp(13px, 3.7vw, 16px);
   font: inherit; font-weight: 600; border-bottom: 3px solid transparent; white-space: nowrap; cursor: pointer;
@@ -309,5 +309,5 @@ a.kz:hover, a.kz:focus-visible { outline: 2px solid var(--accent); }
 .khinweis p { margin: 0 0 6px; }
 .klinks { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .klinks a { color: var(--hi); }
-@media (max-width: 430px) { .tab { font-size: 14px; padding: 10px 2px; } }
+@media (max-width: 430px) { .tab { font-size: 14px; padding: 10px 2px; } .tab .lang { display: none; } .kzeitwahl b { font-size: .88rem; } }
 @media (min-width: 720px) { .kino-go { grid-template-columns: repeat(4, minmax(0, 1fr)); } .kino-go button:last-child { grid-column: auto; } }
