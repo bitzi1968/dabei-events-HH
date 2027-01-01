@@ -1,0 +1,11 @@
+ok /kinoprogramm/lander-126006/
+ok /kinoprogramm/stadte-153493/
+ok /kritiken/1000018715.html
+ok /kritiken/269068.html
+ok /kritiken/322905.html
+ok /kritiken/1000018715/kritik.html
+ok /filme-imkino/kinostart/
+ok /filme-imkino/kinostart/?page=2
+ok /filme-imkino/vorpremiere/
+ok /filme-vorschau/de/
+ok /kinoprogramm/kino/A0614/
