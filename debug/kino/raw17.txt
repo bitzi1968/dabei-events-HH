@@ -1,0 +1,14 @@
+User-Agent: *
+
+#allow everything by default
+Allow: /
+
+Disallow: /typo3/
+Disallow: /t3lib/
+Disallow: /typo3conf/
+Disallow: /typo3temp/
+Disallow: /*?id=*
+
+Sitemap: /sitemap.xml
+<!-- Cached page generated 01.01.2027 18:30. Expires 29.01.2027 18:30 -->
+<!-- Parsetime: 0ms -->

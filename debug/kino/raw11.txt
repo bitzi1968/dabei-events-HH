@@ -1,0 +1,3749 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<title>ABATON-Kino, Hamburg</title>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport"/>
+<link href="css/cerapro.css" rel="stylesheet"/>
+<link href="css/flex-basic.css" rel="stylesheet"/>
+<link href="css/flex-index.css" rel="stylesheet"/>
+<!-- Carousel CSS style -->
+<link href="css/lightslider.css" rel="stylesheet"/>
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/wipers.js"></script>
+<script src="js/sizings.js"></script>
+</head>
+<body onload="outlines(1); scroller();afterWhat();">
+<div class="bodtainer">
+<div class="leftbord" id="leftbrd"></div>
+<div class="ritebord" id="ritebrd"></div>
+<!--
+			<div class="backslide" onClick="bck2Img()"></div>
+			<div class="nextslide" onClick="for2Img()"></div>
+-->
+<div class="searcher" id="searcher"></div>
+<div class="fsttainer">
+<div class="navunder">
+<div class="in_fsttitler">
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit1" style="display:block">
+<div class="fsttitle"><a href="page.pl?page=547970">Eurotrash</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Nächste Vorstellung 2.1. um 19:30 – 3.01. um 18.00</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit2" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=552916">Coward</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Nächste Vorstellung 2.1. um 19:00</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit3" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=554804">You Can See Everything</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Nächste Vorstellung 2.1. um 16:50</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit4" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=537636">Dune: Part Three</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Heute um 20:35</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit5" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=552912">The Only Living Pickpocket in NY</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Heute um 22:30</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit6" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=543948">Comédie Française</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Nächste Vorstellung 2.1. um 15:10</div>
+</div>
+<!-- 1: das hier gehört intrinsisch zum Slider, bitte xmal wiederholen -->
+<div class="fsttitler2" id="tit7" style="display:none">
+<div class="fsttitle"><a href="page.pl?page=549132">Nur geträumt</a></div>
+<!--							<div class="fsttimer"></div> -->
+<div class="fsttimer">Nächste Vorstellung 2.1. um 13:10</div>
+</div>
+<!-- 2: weiter im Header -->
+</div>
+<div class="fstlegs"> </div>
+<div class="ababottre">
+<div class="abatonbotdivL" onclick="bck2Img()" title="Slideshow zurück"></div>
+<div class="abatonbotdivC" onclick="goProg()" title="zum Programm"></div>
+<div class="abatonbotdivR" onclick="for2Img()" title="Slideshow vor"></div>
+</div>
+</div>
+<div class="fstcontent" id="fstcontent">
+<!-- 3: top slider -->
+<div class="fstimg" id="img1" style="display:none;">
+<a href="page.pl?page=547970"><img alt="Szenenbild Eurotrash" class="slidhimg" src="images/!pix/Eurotrash-3imTaxi.jpg" style="display:none; width: 1400px;" title="Zum Film: Eurotrash"/></a>
+<a href="page.pl?page=547970"><img alt="Szenenbild Eurotrash" class="slidvimg" src="images/!pix/Eurotrash-vSukowa.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: Eurotrash"/></a>
+</div>
+<div class="fstimg" id="img2" style="display:none;">
+<a href="page.pl?page=552916"><img alt="Szenenbild Coward" class="slidhimg" src="images/!pix/Coward-Looks.jpg" style="display:none; width: 1400px;" title="Zum Film: Coward"/></a>
+<a href="page.pl?page=552916"><img alt="Szenenbild Coward" class="slidvimg" src="images/!pix/Coward-vPoster.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: Coward"/></a>
+</div>
+<div class="fstimg" id="img3" style="display:none;">
+<a href="page.pl?page=554804"><img alt="Szenenbild You Can See Everything" class="slidhimg" src="images/!pix/YouCanSeeEverything-Convincing.jpg" style="display:none; width: 1400px;" title="Zum Film: You Can See Everything"/></a>
+<a href="page.pl?page=554804"><img alt="Szenenbild You Can See Everything" class="slidvimg" src="images/!pix/YouCanSeeEverything-vPoster.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: You Can See Everything"/></a>
+</div>
+<div class="fstimg" id="img4" style="display:none;">
+<a href="page.pl?page=537636"><img alt="Szenenbild Dune: Part Three" class="slidhimg" src="images/!pix/Dune3-Sanddworm.jpg" style="display:none; width: 1400px;" title="Zum Film: Dune: Part Three"/></a>
+<a href="page.pl?page=537636"><img alt="Szenenbild Dune: Part Three" class="slidvimg" src="images/!pix/Dune3-vSandworm-Motif.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: Dune: Part Three"/></a>
+</div>
+<div class="fstimg" id="img5" style="display:none;">
+<a href="page.pl?page=552912"><img alt="Szenenbild The Only Living Pickpocket in NY" class="slidhimg" src="images/!pix/OnlyPickpocket-withAgent.jpg" style="display:none; width: 1400px;" title="Zum Film: The Only Living Pickpocket in NY"/></a>
+<a href="page.pl?page=552912"><img alt="Szenenbild The Only Living Pickpocket in NY" class="slidvimg" src="images/!pix/OnlyPickpocket-vPoster.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: The Only Living Pickpocket in NY"/></a>
+</div>
+<div class="fstimg" id="img6" style="display:none;">
+<a href="page.pl?page=543948"><img alt="Szenenbild Comédie Française" class="slidhimg" src="images/!pix/ComedieFrancaise-SechserPack.jpg" style="display:none; width: 1400px;" title="Zum Film: Comédie Française"/></a>
+<a href="page.pl?page=543948"><img alt="Szenenbild Comédie Française" class="slidvimg" src="images/!pix/ComedieFrancaise-vPoster.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: Comédie Française"/></a>
+</div>
+<div class="fstimg" id="img7" style="display:none;">
+<a href="page.pl?page=549132"><img alt="Szenenbild Nur geträumt" class="slidhimg" src="images/!pix/Nurgetraeumt-Family1.jpg" style="display:none; width: 1400px;" title="Zum Film: Nur geträumt"/></a>
+<a href="page.pl?page=549132"><img alt="Szenenbild Nur geträumt" class="slidvimg" src="images/!pix/Nurgetraeumt-vPoster.jpg" style="display:none; width: 700px; margin-left:-5%;" title="Zum Film: Nur geträumt"/></a>
+</div>
+</div>
+<!-- 4a: the menu ( rest of the top-thing ) -->
+<div class="fstmenu" style="left:-8px important;">
+<h2><a href="page.pl?index" onclick="getMenu();">STARTSEITE</a></h2>
+<h2><a href="page.pl?prog" onclick="getMenu();">PROGRAMM</a></h2>
+<h2 class="noline">SEKTIONEN</h2>
+<!-- tags => spex - fict - docs - omus - kids - mats - earl - stream - galx - galy - galz  -->
+<h3><a href="page.pl?index=spex" onclick="getMenu();">SPECIALS UND GÄSTE</a></h3>
+<h3><a href="page.pl?index=fict" onclick="getMenu();">SPIELFILME</a></h3>
+<h3><a href="page.pl?index=docs" onclick="getMenu();">DOKUMENTARFILME</a></h3>
+<h3><a href="page.pl?index=kids" onclick="getMenu();">KINDERKINO</a></h3>
+<h3><a href="page.pl?index=earl" onclick="getMenu();">VORSCHAU</a></h3>
+<h2><a href="page.pl?abcd" onclick="getMenu();">FILM ABC</a></h2>
+<h2><a href="page.pl?essv" onclick="getMenu();">SCHULVORSTELLUNGEN</a></h2>
+<h2><a href="page.pl?kigb" onclick="getMenu();">KINDERGEBURTSTAG</a></h2>
+<h2><a href="page.pl?page=KINOBAR" onclick="getMenu();">KINOBAR</a></h2>
+<h2><a href="page.pl?page=Gutscheine &amp; Cinecard" onclick="getMenu();">GUTSCHEINE/CINECARD</a></h2>
+<h2><a href="https://abaton-boutique.de" onclick="getMenu();" target="_new">ABATON-BOUTIQUE</a></h2>
+<h2><a href="page.pl?page=SERVICE" onclick="getMenu();">SERVICE</a></h2>
+<h2><a href="page.pl?page=JOBS_IM_ABATON" onclick="getMenu();">JOBS IM ABATON</a></h2>
+<h2><a href="page.pl?page=KONTAKT" onclick="getMenu();">KONTAKT</a></h2>
+</div>
+<!-- 4b: display the program first -->
+<!-- <div class="prgmenu">
+				            <iframe  src="page.pl?prog" title="ABATON-Programm"></iframe>
+      				</div> -->
+</div>
+<!-- end fsttaimer -->
+<div class="abatontop" style="">
+<img alt="" id="topimg" onclick="goHome();" src="images/ABATON-top-mitWanne4.png"/>
+</div>
+<nav class="navtainer">
+<div class="menubutn" onclick="getMenu();">
+<img alt="" src="images/Menu-Sandwich-32.png"/>
+</div>
+<p class="srchmenu" id="getMenu" onclick="getMenu();">MENÜ</p>
+<div class="spacel"></div><div class="spacer" onclick="goHome();" title="Startseite erneut aufrufen"></div><div class="spacel"></div>
+<p class="srchmenu" style="text-align: right; margin-right:10px;">
+<span id="getPager" onclick="getPager();">SUCHE </span>
+<input class="srchfield" id="doPager" name="doPager" placeholder="Filmtitel" style="display:none;" type="text"/>
+</p>
+<div class="searchbtn" id="lookPager" onclick="doPager(0);">
+<img alt="" height="18" src="images/Lupe-Suche-black.png" width="18"/>
+</div>
+</nav>
+<!-- end navtainer -->
+<div class="prglinien">
+<div class="prgtext">
+<img alt="" src="images/PROGRAMM-Header-mit-Programm.png" width="120"/>
+</div>
+</div>
+<!-- end prglinien -->
+<!-- 5: Einschub News -->
+<div class="film" style="display:block">
+<div class="buffer"></div>
+<div class="filmtitel"></div>
+<div class="filmtext"><p><strong>Wir wünschen einen guten Start ins neue Jahr!</strong></p>
+<p><strong>Geschenk gesucht?</strong><br/>In unserer<strong> <a href="https://www.abaton-boutique.de/">Abaton Boutique</a></strong> oder an der <strong>Kinokasse</strong> findet Ihr unsere Gutscheine, Abaton-Hoodies und -T-Shirts.<br/>Das ideale <strong><a href="https://www.abaton-boutique.de/">Geschenk</a></strong>, wie auch das Kino-Abo <a href="http://www.cineville.de" target="_blank"><strong>Cineville</strong></a><strong> </strong>- so oft ins Kino gehen, wie man will.</p>
+<p><em>Das neue Kinoprogramm ab Donnerstag erscheint jeweils am Dienstagmorgen.</em></p></div>
+</div>
+<!-- fertig Newstext -->
+<!-- Jetzt kann das Programm kommen -->
+<!-- 6: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv1">
+					HEUTE <span style="font-size:110%">1.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv1">
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548139" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">14:30</div>
+<div class="prg_titl">No Good Men<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600442" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'No Good Men'"/>
+<input name="VZeit" type="hidden" value="14:30"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600442'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=546941" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">14:45</div>
+<div class="prg_titl">Wild Horse Nine<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600138" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wild Horse Nine'"/>
+<input name="VZeit" type="hidden" value="14:45"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600138'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">14:50</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600176" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="14:50"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600176'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548664" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:30</div>
+<div class="prg_titl">La Bola negra<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600113" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'La Bola negra'"/>
+<input name="VZeit" type="hidden" value="16:30"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600113'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:00</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600111" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="17:00"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600111'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:15</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=596160" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="17:15"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'596160'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549653" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:30</div>
+<div class="prg_titl">Ink<br/>
+<span class="clm_kino"> Preview <br/></span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=596152" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Ink'"/>
+<input name="VZeit" type="hidden" value="19:30"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'596152'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:45</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600115" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:45"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600115'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:35</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=596155" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="20:35"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'596155'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554448" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:00</div>
+<div class="prg_titl">Die Teufel (WA)<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600120" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Die Teufel (WA)'"/>
+<input name="VZeit" type="hidden" value="22:00"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600120'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+<!-- So sehen die einzelnen Einträge aus -->
+<!-- 7: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552912" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:30</div>
+<div class="prg_titl">The Only Living Pickpocket In New York<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600122" target="">
+<img alt="" src="images/Ticket-einfach-50.png" title="Tickets" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Only Living Pickpocket In New York'"/>
+<input name="VZeit" type="hidden" value="22:30"/>
+<input name="VTag" type="hidden" value="01.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600122'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 8: programm zumachen -->
+</div>
+<!-- 9: you wanna see more???-Teil -->
+<div class="tagnull datrest">
+<div onclick="getrest();" style="cursor: pointer;">
+<img alt="" class="arrrest" height="50" src="images/Ein-Pfeil-abw-66.png"/>
+<h4 style="font-size: 170%; font-weight:200;">GANZE WOCHE</h4>
+</div>
+</div>
+<!-- start rest of programm ( first hidden ) -->
+<div class="progrest">
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv2">
+						SAMSTAG <span style="font-size:110%">2.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv2">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549132" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:10</div>
+<div class="prg_titl">Nur Geträumt<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600590">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Nur Geträumt'"/>
+<input name="VZeit" type="hidden" value="13:10"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600590'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547907" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:10</div>
+<div class="prg_titl">Wir, das Orchester<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600264">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wir, das Orchester'"/>
+<input name="VZeit" type="hidden" value="13:10"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600264'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:15</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600256">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="13:15"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600256'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:00</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600257">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="15:00"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600257'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543948" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:10</div>
+<div class="prg_titl">Comédie Française<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600265">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Comédie Française'"/>
+<input name="VZeit" type="hidden" value="15:10"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600265'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=550645" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:40</div>
+<div class="prg_titl">Lebewohl, meine Konkubine (WA)<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600261">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Lebewohl, meine Konkubine (WA)'"/>
+<input name="VZeit" type="hidden" value="15:40"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600261'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:50</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600258">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="16:50"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600258'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=546941" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:00</div>
+<div class="prg_titl">Wild Horse Nine<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600266">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wild Horse Nine'"/>
+<input name="VZeit" type="hidden" value="17:00"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600266'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:00</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600592">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:00"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600592'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:30</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600267">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="19:30"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600267'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:30</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600259">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="20:30"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600259'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554448" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">21:40</div>
+<div class="prg_titl">Die Teufel (WA)<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600263">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Die Teufel (WA)'"/>
+<input name="VZeit" type="hidden" value="21:40"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600263'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552912" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">21:45</div>
+<div class="prg_titl">The Only Living Pickpocket In New York<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600268">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Only Living Pickpocket In New York'"/>
+<input name="VZeit" type="hidden" value="21:45"/>
+<input name="VTag" type="hidden" value="02.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600268'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 12: programm zumachen -->
+</div>
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv3">
+						SONNTAG <span style="font-size:110%">3.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv3">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552295" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">10:50</div>
+<div class="prg_titl">Die Heilung - Eine Geschichte vom Weitermachen<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600293">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Die Heilung - Eine Geschichte vom Weitermachen'"/>
+<input name="VZeit" type="hidden" value="10:50"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600293'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=532161" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">11:00</div>
+<div class="prg_titl">Biermann<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600315">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Biermann'"/>
+<input name="VZeit" type="hidden" value="11:00"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600315'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543948" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">11:00</div>
+<div class="prg_titl">Comédie Française<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600281">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Comédie Française'"/>
+<input name="VZeit" type="hidden" value="11:00"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600281'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=555230" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">12:45</div>
+<div class="prg_titl">I Am Martin Parr<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600297">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'I Am Martin Parr'"/>
+<input name="VZeit" type="hidden" value="12:45"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600297'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548664" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">12:45</div>
+<div class="prg_titl">La Bola negra<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600307">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'La Bola negra'"/>
+<input name="VZeit" type="hidden" value="12:45"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600307'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:30</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600282">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="13:30"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600282'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=103019" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">14:20</div>
+<div class="prg_titl">Chihiros Reise ins Zauberland<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600299">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Chihiros Reise ins Zauberland'"/>
+<input name="VZeit" type="hidden" value="14:20"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600299'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:15</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600283">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="15:15"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600283'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552912" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:00</div>
+<div class="prg_titl">The Only Living Pickpocket In New York<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600309">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Only Living Pickpocket In New York'"/>
+<input name="VZeit" type="hidden" value="16:00"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600309'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548668" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:45</div>
+<div class="prg_titl">We Are All Strangers<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600303">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'We Are All Strangers'"/>
+<input name="VZeit" type="hidden" value="16:45"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600303'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:00</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600284">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="17:00"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600284'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">18:00</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> mit Mutter-Sohn 2for1 <br/></span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600240">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="18:00"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600240'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:50</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600304">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:50"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600304'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547909" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:15</div>
+<div class="prg_titl">Fjord<br/>
+<span class="clm_kino"> Preview <br/></span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=596148">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Fjord'"/>
+<input name="VZeit" type="hidden" value="20:15"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'596148'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:30</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600285">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="20:30"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600285'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548660" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:30</div>
+<div class="prg_titl">George Michael: The Faith Tour<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600318">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'George Michael: The Faith Tour'"/>
+<input name="VZeit" type="hidden" value="22:30"/>
+<input name="VTag" type="hidden" value="03.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600318'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 12: programm zumachen -->
+</div>
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv4">
+						MONTAG <span style="font-size:110%">4.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv4">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547480" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:00</div>
+<div class="prg_titl">Vaterland<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600343">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Vaterland'"/>
+<input name="VZeit" type="hidden" value="13:00"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600343'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=555230" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:15</div>
+<div class="prg_titl">I Am Martin Parr<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600563">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'I Am Martin Parr'"/>
+<input name="VZeit" type="hidden" value="13:15"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600563'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548139" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">14:50</div>
+<div class="prg_titl">No Good Men<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600348">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'No Good Men'"/>
+<input name="VZeit" type="hidden" value="14:50"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600348'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549131" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:00</div>
+<div class="prg_titl">Der Festländer<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600344">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Der Festländer'"/>
+<input name="VZeit" type="hidden" value="15:00"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600344'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:15</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600340">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="15:15"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600340'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:00</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600341">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="17:00"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600341'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543948" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:10</div>
+<div class="prg_titl">Comédie Française<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600580">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Comédie Française'"/>
+<input name="VZeit" type="hidden" value="17:10"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600580'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549132" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:20</div>
+<div class="prg_titl">Nur Geträumt<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600587">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Nur Geträumt'"/>
+<input name="VZeit" type="hidden" value="17:20"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600587'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:00</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600350">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="19:00"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600350'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:50</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600595">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:50"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600595'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:30</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600342">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="20:30"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600342'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=546941" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">21:15</div>
+<div class="prg_titl">Wild Horse Nine<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600349">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wild Horse Nine'"/>
+<input name="VZeit" type="hidden" value="21:15"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600349'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552912" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:30</div>
+<div class="prg_titl">The Only Living Pickpocket In New York<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600351">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Only Living Pickpocket In New York'"/>
+<input name="VZeit" type="hidden" value="22:30"/>
+<input name="VTag" type="hidden" value="04.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600351'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 12: programm zumachen -->
+</div>
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv5">
+						DIENSTAG <span style="font-size:110%">5.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv5">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=120278" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">10:00</div>
+<div class="prg_titl">The Hate U Give<br/>
+<span class="clm_kino"> Schulvorstellung <br/></span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600373">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Hate U Give'"/>
+<input name="VZeit" type="hidden" value="10:00"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600373'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543948" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:45</div>
+<div class="prg_titl">Comédie Française<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600599">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Comédie Française'"/>
+<input name="VZeit" type="hidden" value="13:45"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600599'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552294" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:45</div>
+<div class="prg_titl">Holy Wood Dust<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600387">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Holy Wood Dust'"/>
+<input name="VZeit" type="hidden" value="13:45"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600387'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:30</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600369">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="15:30"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600369'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548668" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:00</div>
+<div class="prg_titl">We Are All Strangers<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600378">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'We Are All Strangers'"/>
+<input name="VZeit" type="hidden" value="16:00"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600378'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:45</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600370">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="16:45"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600370'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=546941" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:15</div>
+<div class="prg_titl">Wild Horse Nine<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600388">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wild Horse Nine'"/>
+<input name="VZeit" type="hidden" value="17:15"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600388'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:10</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600379">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:10"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600379'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:40</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600371">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="19:40"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600371'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:15</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600389">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="20:15"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600389'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=548660" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">21:45</div>
+<div class="prg_titl">George Michael: The Faith Tour<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600380">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'George Michael: The Faith Tour'"/>
+<input name="VZeit" type="hidden" value="21:45"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600380'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=999999" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:30</div>
+<div class="prg_titl">Sneak Preview<br/>
+<span class="clm_kino"> Überraschungsfilm <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600472">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Sneak Preview'"/>
+<input name="VZeit" type="hidden" value="22:30"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600472'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554448" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:40</div>
+<div class="prg_titl">Die Teufel (WA)<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600390">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Die Teufel (WA)'"/>
+<input name="VZeit" type="hidden" value="22:40"/>
+<input name="VTag" type="hidden" value="05.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600390'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 12: programm zumachen -->
+</div>
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv6">
+						MITTWOCH <span style="font-size:110%">6.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv6">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547907" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:00</div>
+<div class="prg_titl">Wir, das Orchester<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600412">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wir, das Orchester'"/>
+<input name="VZeit" type="hidden" value="13:00"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600412'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=544820" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">13:15</div>
+<div class="prg_titl">Watching People Watching Birds<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600612">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Watching People Watching Birds'"/>
+<input name="VZeit" type="hidden" value="13:15"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600612'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547968" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:00</div>
+<div class="prg_titl">From Inside Out - Die Architektur von Peter Zumthor<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600413">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'From Inside Out - Die Architektur von Peter Zumthor'"/>
+<input name="VZeit" type="hidden" value="15:00"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600413'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=546941" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">15:20</div>
+<div class="prg_titl">Wild Horse Nine<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600422">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Wild Horse Nine'"/>
+<input name="VZeit" type="hidden" value="15:20"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600422'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543681" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">16:40</div>
+<div class="prg_titl">Das NEINhorn - Der Film!<br/>
+<span class="clm_kino"> Kinderkino <br/></span>
+<span class="prg_kino">Großes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600404">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Das NEINhorn - Der Film!'"/>
+<input name="VZeit" type="hidden" value="16:40"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600404'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549132" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:30</div>
+<div class="prg_titl">Nur Geträumt<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600423">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Nur Geträumt'"/>
+<input name="VZeit" type="hidden" value="17:30"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600423'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=543948" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">17:45</div>
+<div class="prg_titl">Comédie Française<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600414">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Comédie Française'"/>
+<input name="VZeit" type="hidden" value="17:45"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600414'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=554804" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">18:15</div>
+<div class="prg_titl">You Can See Everything<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600405">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'You Can See Everything'"/>
+<input name="VZeit" type="hidden" value="18:15"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600405'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552916" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">19:30</div>
+<div class="prg_titl">Coward<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600415">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Coward'"/>
+<input name="VZeit" type="hidden" value="19:30"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'OmU'"/>
+<input name="ShowID" type="hidden" value="'600415'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=547970" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">20:00</div>
+<div class="prg_titl">Eurotrash<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600424">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Eurotrash'"/>
+<input name="VZeit" type="hidden" value="20:00"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'600424'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=537636" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">21:45</div>
+<div class="prg_titl">Dune: Part Three<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Großes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600406">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Dune: Part Three'"/>
+<input name="VZeit" type="hidden" value="21:45"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600406'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=549131" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:10</div>
+<div class="prg_titl">Der Festländer<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Kleines Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600416">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Der Festländer'"/>
+<input name="VZeit" type="hidden" value="22:10"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600416'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=552912" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">22:15</div>
+<div class="prg_titl">The Only Living Pickpocket In New York<br/>
+<span class="clm_kino"> </span>
+<span class="prg_kino">Oberes Kino – engl.OmU</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=600425">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'The Only Living Pickpocket In New York'"/>
+<input name="VZeit" type="hidden" value="22:15"/>
+<input name="VTag" type="hidden" value="06.01.2027"/>
+<input name="VVers" type="hidden" value="'engl.OmU'"/>
+<input name="ShowID" type="hidden" value="'600425'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 12: programm zumachen -->
+</div>
+<!-- 10: date and weekday -->
+<div class="tagnuller">
+<div class="datnull" id="tagdiv7">
+						MONTAG <span style="font-size:110%">11.1.</span>
+</div>
+</div>
+<!-- end tagnuller -->
+<div class="programm" id="Ptagdiv7">
+<!-- 11: event which is a movie (title)  -->
+<div class="tagnull">
+<div class="tageins">
+<a href="page.pl?page=555890" style="width:90%; display:flex;" target="">
+<div class="prg_zeit">18:00</div>
+<div class="prg_titl">Sterben für Anfänger<br/>
+<span class="clm_kino"> Premiere mit Gast <br/></span>
+<span class="prg_kino">Oberes Kino – dtF</span>
+</div>
+</a>
+<div class="prg_tick" style="padding-top: 8px;">
+<a href="https://www.kinoheld.de/Kino-Hamburg/Abaton%20Kino%20Hamburg?mode=widget&amp;rb=1&amp;showId=599226">
+<img alt="" src="images/Ticket-einfach-50.png" title="Für diese Vorstellung Karten kaufen oder reservieren" width="25"/>
+</a>
+</div>
+<input name="VTitel" type="hidden" value="'Sterben für Anfänger'"/>
+<input name="VZeit" type="hidden" value="18:00"/>
+<input name="VTag" type="hidden" value="11.01.2027"/>
+<input name="VVers" type="hidden" value="'dtF'"/>
+<input name="ShowID" type="hidden" value="'599226'"/>
+<input name="CenterID" type="hidden" value="'44'"/>
+</div>
+<!-- tag zumachen -->
+</div>
+<!-- 13: end progrest and start sektionen -->
+</div>
+<div onclick="hidrest();" style="text-align:center; padding: 20px; margin: 0 auto 50px; cursor:pointer;">
+<img alt="" height="24" src="images/Closer-Button-fein-48.png" width="24"/>
+<h4 style="font-size: 170%; font-weight:200;">NUR HEUTE ANZEIGEN</h4>
+</div>
+</div>
+<!-- buffer or not buffer, this is the question -->
+<div class="buffer" style="height:100px;"></div>
+<!-- Start Sektionen - erstmal so ein allg. Header -->
+<div class="sektnull" style="display:none;">
+<div class="sektnultxt">
+                SEKTIONEN<br/>
+</div>
+</div>
+<!-- 14 Eine Sektion startet -->
+<div class="sektainer" id="1" style="display:block; alt:%SEKTLEN%">
+<a class="anchor" id="spex" name="spex"></a>
+<div class="sektheader" style="background-color:#55a0b9">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+</div>
+<ul id="sekt-slider1">
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont0" style="background-color:#55a0b9">
+<a href="page.pl?page=549653">
+<img alt="0" id="1-page=549653" src="images/!piz/Ink-rolling.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Ink</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 1. Jan  um 19:30 Uhr </p>
+<p> Im neuen Film von Danny Boyle geht es zurück in die Zeit, als Rupert Murdoch die (professionelle) englische Tageszeitung  <a href="page.pl?page=page=549653" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=549653"><h4>Ink</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 1. Jan  um 19:30 Uhr <br/>Neujahrs-Preview</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont1" style="background-color:#55a0b9">
+<a href="page.pl?page=547909">
+<img alt="0" id="1-page=547909" src="images/!piz/Fjord-PIano.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Fjord</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 3. Jan  um 20:15 Uhr </p>
+<p>Was auch immer der Grund sein mag, um Rumänien zu verlassen, die Familie Gheorgius ist nach Norwegen gezogen …  <a href="page.pl?page=page=547909" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547909"><h4>Fjord</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 3. Jan  um 20:15 Uhr <br/>Preview</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont2" style="background-color:#55a0b9">
+<a href="page.pl?page=547970">
+<img alt="0" id="1-page=547970" src="images/!piz/Eurotrash-3imTaxi.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Eurotrash</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 3. Jan  um 18 Uhr </p>
+<p>Der Autor Christian Kracht hat sein romanhaftes Leben für diesen Film zur Verfügung gestellt: Der junge Schriftsteller  <a href="page.pl?page=page=547970" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547970"><h4>Eurotrash</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 3. Jan  um 18 Uhr <br/>mit Mutter-Sohn 2for1</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont3" style="background-color:#55a0b9">
+<a href="page.pl?page=555890">
+<img alt="0" id="1-page=555890" src="images/!piz/SterbenAnfaenger-ProbenZeigen.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Sterben für Anfänger</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 11. Jan  um 18 Uhr </p>
+<p>Konfrontiert mit der Diagnose „Krebs im Endstadium“ begibt sich der Wissenschaftsjournalist Kurt Langbein auf  <a href="page.pl?page=page=555890" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555890"><h4>Sterben für Anfänger</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 11. Jan  um 18 Uhr <br/>Premiere mit Regisseur</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont4" style="background-color:#55a0b9">
+<a href="page.pl?page=553721">
+<img alt="0" id="1-page=553721" src="images/!piz/SiebenKreise-Soldat4.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Sieben Kreise der Hölle</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 14. Jan  um 19:30 Uhr </p>
+<p>Dieser Dokumentarfilm zeigt die Innenperspektive eines Krieges: Fünf ukrainische Soldaten und eine Soldatin erzählen,  <a href="page.pl?page=page=553721" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=553721"><h4>Sieben Kreise der Hölle</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 14. Jan  um 19:30 Uhr <br/>Premiere mit Regisseur</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont5" style="background-color:#55a0b9">
+<a href="page.pl?page=549653">
+<img alt="0" id="1-page=549653" src="images/!piz/Ink-rolling.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Ink</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 15. Jan  um 19:30 Uhr </p>
+<p> Im neuen Film von Danny Boyle geht es zurück in die Zeit, als Rupert Murdoch die (professionelle) englische Tageszeitung  <a href="page.pl?page=page=549653" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=549653"><h4>Ink</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 15. Jan  um 19:30 Uhr <br/>Kinostart</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont6" style="background-color:#55a0b9">
+<a href="page.pl?page=555852">
+<img alt="0" id="1-page=555852" src="images/!piz/LangeWegzuUtani-Denkmal.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Der lange Weg zu Utani</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 17. Jan  um 11 Uhr </p>
+<p>Die deutsche Kolonialzeit ist für viele Menschen in Tansania nicht vergessen. Sie lebt in Familien- geschichten, Gedenkfeierlichkeiten  <a href="page.pl?page=page=555852" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555852"><h4>Der lange Weg zu Utani</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 17. Jan  um 11 Uhr <br/>Premiere mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont7" style="background-color:#55a0b9">
+<a href="page.pl?page=542722">
+<img alt="0" id="1-page=542722" src="images/!piz/ImSpiegelMutter-TheLook.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Im Spiegel meiner Mutter</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 17. Jan  um 11 Uhr </p>
+<p>Die erfolgreiche Archäologin Ursula Scheuner macht bei Ausgrabungen im Moor einen sensationellen Leichenfund, der ihr  <a href="page.pl?page=page=542722" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=542722"><h4>Im Spiegel meiner Mutter</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 17. Jan  um 11 Uhr <br/>Film &amp; Psychoanalyse mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont8" style="background-color:#55a0b9">
+<a href="page.pl?page=550650">
+<img alt="0" id="1-page=550650" src="images/!piz/PlanF-headOver.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Plan F</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 18. Jan  um 19:30 Uhr </p>
+<p>Franka ist Punk, wild, laut und extrovertiert, während sich Maya zwischen Gummistiefeln und Kaffee mit den Eltern ein  <a href="page.pl?page=page=550650" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=550650"><h4>Plan F</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 18. Jan  um 19:30 Uhr <br/>Premiere mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont9" style="background-color:#55a0b9">
+<a href="page.pl?page=555798">
+<img alt="0" id="1-page=555798" src="images/!piz/Zweiflers-AirportFamily.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Die Zweiflers</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 19. Jan  um 19:30 Uhr </p>
+<p>Auch die zweite Staffel der hochgelobten, sechsteiligen ARD-Serie ,Die Zweiflers‘ zeichnet sich durch eine geschickte  <a href="page.pl?page=page=555798" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555798"><h4>Die Zweiflers</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 19. Jan  um 19:30 Uhr <br/>Kinopremiere 2. Staffel</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont10" style="background-color:#55a0b9">
+<a href="page.pl?page=555909">
+<img alt="0" id="1-page=555909" src="images/!piz/JasonBox-WalkonIce.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Jasons Box</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 21. Jan  um 18 Uhr </p>
+<p>„Wir können das Abschmelzen des grönländischen Inlandeises nur noch beobachten.“
+In Grönland  <a href="page.pl?page=page=555909" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555909"><h4>Jasons Box</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 21. Jan  um 18 Uhr <br/>Premiere mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont11" style="background-color:#55a0b9">
+<a href="page.pl?page=555856">
+<img alt="0" id="1-page=555856" src="images/!piz/IamAmos-TelAviv.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>I Am Amos</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 24. Jan  um 11 Uhr </p>
+<p>Amos Ritter blickt auf ein erfülltes Leben in Israel zurück. Er wurde 1957 in Haifa geboren, lebte dort mit seiner  <a href="page.pl?page=page=555856" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555856"><h4>I Am Amos</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 24. Jan  um 11 Uhr <br/>Vorstellung mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont12" style="background-color:#55a0b9">
+<a href="page.pl?page=548672">
+<img alt="0" id="1-page=548672" src="images/!piz/ClubKid-ClubAgain.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Club Kid</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 24. Jan  um 20 Uhr </p>
+<p>Das Leben eines abgehalfterten New Yorker Underground-Party-Promoters gerät aus dem Gleichgewicht, als er unerwartet  <a href="page.pl?page=page=548672" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=548672"><h4>Club Kid</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 24. Jan  um 20 Uhr <br/>Preview</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont13" style="background-color:#55a0b9">
+<a href="page.pl?page=552298">
+<img alt="0" id="1-page=552298" src="images/!piz/IdeenDie-Hug.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Die Ideen</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 25. Jan  um 20 Uhr </p>
+<p>In sechs Episoden nimmt Fabian Stumm das moderne Leben unserer Gegenwart unter die Lupe. Eine Frau erstellt schräge  <a href="page.pl?page=page=552298" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552298"><h4>Die Ideen</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 25. Jan  um 20 Uhr <br/>Premiere mit Gästen</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont14" style="background-color:#55a0b9">
+<a href="page.pl?page=Butenland">
+<img alt="0" id="1-page=Butenland" src="images/!piz/Butenland-MannKuh.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Butenland</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 27. Jan  um 17 Uhr </p>
+<p>Ein Bauernhof, der zu einem Lebenshof wurde – Der ehemalige Milchbauer Jan Gerdes und die Tierschutzaktivistin Karin  <a href="page.pl?page=page=Butenland" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Butenland"><h4>Butenland</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 27. Jan  um 17 Uhr <br/>Sondervorstellung - Eintritt frei</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont15" style="background-color:#55a0b9">
+<a href="page.pl?page=120224">
+<img alt="0" id="1-page=120224" src="images/!piz/Nachlass-ZweiFotos.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 1 );"></div>
+<h5>Specials und Gäste</h5>
+<div class="nextarr" onclick="nextslider( 1 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Nachlass</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"> 31. Jan  um 11 Uhr </p>
+<p>Sieben Kinder und Enkel von NS-Tätern, Wehrmachtsangehörigen und Holocaust- Überlebenden erzählen in  <a href="page.pl?page=page=120224" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=120224"><h4>Nachlass</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"> 31. Jan  um 11 Uhr <br/>Vorstellung mit Gästen</p></div>
+</li>
+<!-- 16 einen Slider schließen -->
+</ul>
+</div>
+<!-- 14 Eine Sektion startet -->
+<div class="sektainer" id="2" style="display:block; alt:%SEKTLEN%">
+<a class="anchor" id="fict" name="fict"></a>
+<div class="sektheader" style="background-color:#a0c3d2">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+</div>
+<ul id="sekt-slider2">
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont0" style="background-color:#a0c3d2">
+<a href="page.pl?page=552916">
+<img alt="0" id="2-page=552916" src="images/!piz/Coward-Looks.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Coward</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 31.12.2026</p>
+<p>So ist der „Dienst“ an der Front im Jahr 1916 für die belgischen Soldaten: langweilig und tödlich.  <a href="page.pl?page=page=552916" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552916"><h4>Coward</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 31.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont1" style="background-color:#a0c3d2">
+<a href="page.pl?page=547970">
+<img alt="0" id="2-page=547970" src="images/!piz/Eurotrash-3imTaxi.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Eurotrash</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 31.12.2026</p>
+<p>Der Autor Christian Kracht hat sein romanhaftes Leben für diesen Film zur Verfügung gestellt: Der junge Schriftsteller  <a href="page.pl?page=page=547970" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547970"><h4>Eurotrash</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 31.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont2" style="background-color:#a0c3d2">
+<a href="page.pl?page=548668">
+<img alt="0" id="2-page=548668" src="images/!piz/WeAreAllStrangers-Hochzeit.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>We Are All Strangers</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 24.12.2026</p>
+<p>Der 21-jährige Junyang lebt noch bei seinen Eltern und weiß nach seiner Entlassung aus der letzten Schule nicht  <a href="page.pl?page=page=548668" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=548668"><h4>We Are All Strangers</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 24.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont3" style="background-color:#a0c3d2">
+<a href="page.pl?page=543948">
+<img alt="0" id="2-page=543948" src="images/!piz/ComedieFrancaise-SechserPack.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Comédie Française</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 24.12.2026</p>
+<p>Bei der Comédie Française steht eine Premiere an. In gut drei Stunden ist es soweit. Ab dem Moment, an dem  <a href="page.pl?page=page=543948" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=543948"><h4>Comédie Française</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 24.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont4" style="background-color:#a0c3d2">
+<a href="page.pl?page=537636">
+<img alt="0" id="2-page=537636" src="images/!piz/Dune3-Sanddworm.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Dune: Part Three</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 17.12.2026</p>
+<p>Zwölf Jahre nach seinem Sieg wird Paul mit einer Verschwörung konfrontiert, die darauf abzielt, ihn zu stürzen  <a href="page.pl?page=page=537636" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=537636"><h4>Dune: Part Three</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 17.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont5" style="background-color:#a0c3d2">
+<a href="page.pl?page=550645">
+<img alt="0" id="2-page=550645" src="images/!piz/LebewohlKonkubine-Liegen.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Lebewohl, meine Konkubine</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 17.12.2026</p>
+<p>1977, kurz nach dem Ende der „Kulturrevolution“. Auf der Bühne eines Schauspielhauses, das Peking-Opern  <a href="page.pl?page=page=550645" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=550645"><h4>Lebewohl, meine Konkubine</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 17.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont6" style="background-color:#a0c3d2">
+<a href="page.pl?page=549132">
+<img alt="0" id="2-page=549132" src="images/!piz/Nurgetraeumt-Family1.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Nur geträumt</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 17.12.2026</p>
+<p>Bei Familie Dayan herrscht der ganz normale Wahnsinn. Die Mutter träumt von einer Karriere, wird im Büro aber  <a href="page.pl?page=page=549132" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=549132"><h4>Nur geträumt</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 17.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont7" style="background-color:#a0c3d2">
+<a href="page.pl?page=549131">
+<img alt="0" id="2-page=549131" src="images/!piz/Festlaender-Ankunft.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Der Festländer</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 10.12.2026</p>
+<p>Isla und Sandy leben auf einer kleinen schottischen Insel – seit dreißig Jahren waren sie nicht an Land. Alles  <a href="page.pl?page=page=549131" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=549131"><h4>Der Festländer</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 10.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont8" style="background-color:#a0c3d2">
+<a href="page.pl?page=548664">
+<img alt="0" id="2-page=548664" src="images/!piz/BolaNegra-PlayingMotif.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>La Bola Negra</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 19.11.2026</p>
+<p>Mit Episoden, die 1932, 1937 und 2017 spielen, erzählt ,La Bola Negra‘ eine Geschichte von Begehren, Schmerz  <a href="page.pl?page=page=548664" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=548664"><h4>La Bola Negra</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 19.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont9" style="background-color:#a0c3d2">
+<a href="page.pl?page=552912">
+<img alt="0" id="2-page=552912" src="images/!piz/OnlyPickpocket-withAgent.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>The Only Living Pickpocket in NY</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 19.11.2026</p>
+<p>Harry Lehmann hatte nie Probleme, von seinen Taschendiebstählen zu leben. Aber die Welt hat sich verändert und  <a href="page.pl?page=page=552912" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552912"><h4>The Only Living Pickpocket in NY</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 19.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont10" style="background-color:#a0c3d2">
+<a href="page.pl?page=546941">
+<img alt="0" id="2-page=546941" src="images/!piz/WildHorseNine-bigHeads.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Wild Horse Nine</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 12.11.2026</p>
+<p>Wenige Tage vor dem Militär-Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter  <a href="page.pl?page=page=546941" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=546941"><h4>Wild Horse Nine</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 12.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont11" style="background-color:#a0c3d2">
+<a href="page.pl?page=543759">
+<img alt="0" id="2-page=543759" src="images/!piz/Blutgraefin-BlauerMantel.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Die Blutgräfin</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 29.10.2026</p>
+<p>Nach langer Zeit kehrt die jahrhundertealte, ungarische Vampirin Erzsébet Báthory mit einem Boot über  <a href="page.pl?page=page=543759" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=543759"><h4>Die Blutgräfin</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 29.10.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont12" style="background-color:#a0c3d2">
+<a href="page.pl?page=554448">
+<img alt="0" id="2-page=554448" src="images/!piz/Devils-BloodyReed.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Die Teufel</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 29.10.2026</p>
+<p>Wir sind im Jahr 1634. Kardinal Richelieu – auf dem Höhepunkt seiner Macht, aber in Kriege verwickelt, die Frankreich  <a href="page.pl?page=page=554448" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=554448"><h4>Die Teufel</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 29.10.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont13" style="background-color:#a0c3d2">
+<a href="page.pl?page=505345">
+<img alt="0" id="2-page=505345" src="images/!piz/Shaun3-LabDetail.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Shaun das Schaf  Spuk im Kürbisfeld</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 22.10.2026</p>
+<p>Willkommen bei den Aardmans. In ihrem dritten Shaun-Film züchten die Schafe Kürbisse – die der Bauer in  <a href="page.pl?page=page=505345" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=505345"><h4>Shaun das Schaf  Spuk im Kürbisfeld</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 22.10.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont14" style="background-color:#a0c3d2">
+<a href="page.pl?page=547480">
+<img alt="0" id="2-page=547480" src="images/!piz/Vaterland-likePoster.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Vaterland</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 3.9.2026</p>
+<p>1929 hatte Thomas Mann den Nobelpreis für Literatur erhalten. Im Oktober 1930 hat er nach den großen Stimmenzuwächsen  <a href="page.pl?page=page=547480" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547480"><h4>Vaterland</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 3.9.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont15" style="background-color:#a0c3d2">
+<a href="page.pl?page=542722">
+<img alt="0" id="2-page=542722" src="images/!piz/ImSpiegelMutter-TheLook.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 2 );"></div>
+<h5>Spielfilme</h5>
+<div class="nextarr" onclick="nextslider( 2 );"></div>
+<div class="sekttextsmall" style="background-color:#a0c3d2">
+<div class="sekttitsmall"><h4>Im Spiegel meiner Mutter</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;"></p>
+<p>Die erfolgreiche Archäologin Ursula Scheuner macht bei Ausgrabungen im Moor einen sensationellen Leichenfund, der ihr  <a href="page.pl?page=page=542722" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=542722"><h4>Im Spiegel meiner Mutter</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;"></p></div>
+</li>
+<!-- 16 einen Slider schließen -->
+</ul>
+</div>
+<!-- 14 Eine Sektion startet -->
+<div class="sektainer" id="3" style="display:block; alt:%SEKTLEN%">
+<a class="anchor" id="docs" name="docs"></a>
+<div class="sektheader" style="background-color:#a0d2c8">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+</div>
+<ul id="sekt-slider3">
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont0" style="background-color:#a0d2c8">
+<a href="page.pl?page=547907">
+<img alt="0" id="3-page=547907" src="images/!piz/WirOrchester-mitProjektion.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>Wir, das Orchester</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 17.12.2026</p>
+<p>Im Januar 2015 wurde die Philharmonie de Paris eröffnet als Ort zur Förderung des musikalischen Lebens. Inzwischen  <a href="page.pl?page=page=547907" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547907"><h4>Wir, das Orchester</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 17.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont1" style="background-color:#a0d2c8">
+<a href="page.pl?page=552295">
+<img alt="0" id="3-page=552295" src="images/!piz/Heilung-VersuchBlick.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>Die Heilung</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 10.12.2026</p>
+<p>Durch einen Zufall entdeckt der Doktorand Ingmar Hoerr 1999 in einem kleinen Labor der Uni Tübingen die bahnbrechende  <a href="page.pl?page=page=552295" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552295"><h4>Die Heilung</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 10.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont2" style="background-color:#a0d2c8">
+<a href="page.pl?page=554804">
+<img alt="0" id="3-page=554804" src="images/!piz/YouCanSeeEverything-Convincing.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>You Can See Everything</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 3.12.2026</p>
+<p>Was vorher passiert istElizabeth Holmes hat eine Firma gegründet, die Bluttests herstellen sollte, in denen ein einziger  <a href="page.pl?page=page=554804" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=554804"><h4>You Can See Everything</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 3.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont3" style="background-color:#a0d2c8">
+<a href="page.pl?page=552294">
+<img alt="0" id="3-page=552294" src="images/!piz/HolyWoodDust-Stamm.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>Holy Wood Dust</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 3.12.2026</p>
+<p>In „Aquarela“ filmte Victor Kossakovsky das Wasser als eine Kraft von erschreckendem Gewicht, in „Gunda“  <a href="page.pl?page=page=552294" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552294"><h4>Holy Wood Dust</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 3.12.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont4" style="background-color:#a0d2c8">
+<a href="page.pl?page=555230">
+<img alt="0" id="3-page=555230" src="images/!piz/IAmMartinParr-LitterFreeBeach.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>I Am Martin Parr</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 26.11.2026</p>
+<p>Martin Parr galt und gilt teilweise immer noch als einer der umstrittensten Fotografen seiner Zeit. Seine Bilder haben oft  <a href="page.pl?page=page=555230" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555230"><h4>I Am Martin Parr</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 26.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont5" style="background-color:#a0d2c8">
+<a href="page.pl?page=547968">
+<img alt="0" id="3-page=547968" src="images/!piz/FromInsideOut-DirnProt.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>From Inside Out</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 26.11.2026</p>
+<p>Mit einem gemeinsamen Kurzfilm schufen Regisseur Wim Wenders und Peter Zumthor ihr erstes gemeinsames Projekt. Die beiden  <a href="page.pl?page=page=547968" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547968"><h4>From Inside Out</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 26.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont6" style="background-color:#a0d2c8">
+<a href="page.pl?page=532161">
+<img alt="0" id="3-page=532161" src="images/!piz/Biermann-Chaussee.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>Biermann</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 29.10.2026</p>
+<p>Wolf Biermann war der kritische Meister aus der Chausseestraße in Ostberlin. Scharf und klarsichtig kommentierte er  <a href="page.pl?page=page=532161" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=532161"><h4>Biermann</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 29.10.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont7" style="background-color:#a0d2c8">
+<a href="page.pl?page=544820">
+<img alt="0" id="3-page=544820" src="images/!piz/WatchingBirds-kraehen.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 3 );"></div>
+<h5>Dokumentarfilme</h5>
+<div class="nextarr" onclick="nextslider( 3 );"></div>
+<div class="sekttextsmall" style="background-color:#a0d2c8">
+<div class="sekttitsmall"><h4>Watching People Watching Birds</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 1.10.2026</p>
+<p>Rund um die Erde geht die Zahl der Vogelarten und auch die Anzahl der Vögel dramatisch zurück. Aber – seltsamer  <a href="page.pl?page=page=544820" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=544820"><h4>Watching People Watching Birds</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 1.10.2026</p></div>
+</li>
+<!-- 16 einen Slider schließen -->
+</ul>
+</div>
+<!-- 14 Eine Sektion startet -->
+<div class="sektainer" id="4" style="display:block; alt:%SEKTLEN%">
+<a class="anchor" id="kids" name="kids"></a>
+<div class="sektheader" style="background-color:#7daaaf">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+</div>
+<ul id="sekt-slider4">
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont0" style="background-color:#7daaaf">
+<a href="page.pl?page=Iron Boy">
+<img alt="0" id="4-page=Iron Boy" src="images/!piz/IronBoy-GirlontheTrain.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Iron Boy</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>Da ist einerseits der strenge Vater, der auf dem Bauernhof der Familie im ländlichen Frankreich ein hartes Regime führt. Dann  <a href="page.pl?page=page=Iron Boy" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Iron Boy"><h4>Iron Boy</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont1" style="background-color:#7daaaf">
+<a href="page.pl?page=543681">
+<img alt="0" id="4-page=543681" src="images/!piz/Neinhorn-3Helden.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Das Neinhorn</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 1.1.</p>
+<p>Der Herzwald liegt im Land der Träume. Hier leben die Einhörner glück- lich und zufrieden im Schatten der  <a href="page.pl?page=page=543681" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=543681"><h4>Das Neinhorn</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 1.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont2" style="background-color:#7daaaf">
+<a href="page.pl?page=543665">
+<img alt="0" id="4-page=543665" src="images/!piz/Regenbogenfisch-BigActors.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Der Regenbogenfisch</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 19.11.2026</p>
+<p>Der Regenbogenfisch ist mit seinen schillernden Schuppen der schönste Fisch im ganzen Ozean. Doch er ist auch eitel  <a href="page.pl?page=page=543665" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=543665"><h4>Der Regenbogenfisch</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 19.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont3" style="background-color:#7daaaf">
+<a href="page.pl?page=543757">
+<img alt="0" id="4-page=543757" src="images/!piz/FrechsteTroll-Fliegen.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Der frechste Troll der Welt</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 5.11.2026</p>
+<p>Billy ist ein kleiner Troll. Er lebt mit seiner Familie auf einer Insel in einem Berg. Sprich: in einer Höhle. Denn  <a href="page.pl?page=page=543757" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=543757"><h4>Der frechste Troll der Welt</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 5.11.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont4" style="background-color:#7daaaf">
+<a href="page.pl?page=505345">
+<img alt="0" id="4-page=505345" src="images/!piz/Shaun3-LabDetail.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Shaun das Schaf  Spuk im Kürbisfeld</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 22.10.2026</p>
+<p>Willkommen bei den Aardmans. In ihrem dritten Shaun-Film züchten die Schafe Kürbisse – die der Bauer in  <a href="page.pl?page=page=505345" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=505345"><h4>Shaun das Schaf  Spuk im Kürbisfeld</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 22.10.2026</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont5" style="background-color:#7daaaf">
+<a href="page.pl?page=103019">
+<img alt="0" id="4-page=103019" src="images/!piz/ChihirosReise-Quartett.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 4 );"></div>
+<h5>Kinderkino</h5>
+<div class="nextarr" onclick="nextslider( 4 );"></div>
+<div class="sekttextsmall" style="background-color:#7daaaf">
+<div class="sekttitsmall"><h4>Chihiros Reise ins Zauberland</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">seit 20.8.2026</p>
+<p>Nach dem großen finanziellen Erfolg von ,Prinzessin Mononoke‘ legte Hayao Miyazaki erst einmal eine Ruhepause  <a href="page.pl?page=page=103019" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=103019"><h4>Chihiros Reise ins Zauberland</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">seit 20.8.2026</p></div>
+</li>
+<!-- 16 einen Slider schließen -->
+</ul>
+</div>
+<!-- 14 Eine Sektion startet -->
+<div class="sektainer" id="5" style="display:block; alt:%SEKTLEN%">
+<a class="anchor" id="earl" name="earl"></a>
+<div class="sektheader" style="background-color:#55a0b9">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+</div>
+<ul id="sekt-slider5">
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont0" style="background-color:#55a0b9">
+<a href="page.pl?page=547909">
+<img alt="0" id="5-page=547909" src="images/!piz/Fjord-PIano.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Fjord</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 7.1.</p>
+<p>Was auch immer der Grund sein mag, um Rumänien zu verlassen, die Familie Gheorgius ist nach Norwegen gezogen …  <a href="page.pl?page=page=547909" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=547909"><h4>Fjord</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 7.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont1" style="background-color:#55a0b9">
+<a href="page.pl?page=Werwulf">
+<img alt="0" id="5-page=Werwulf" src="images/!piz/Werwulf-Jaeger.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Werwulf</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 7.1.</p>
+<p>Mit den ersten Bildern wird gleich klar: Das hier wird nicht lustig. Was für eine Qual, im 14. Jahrhundert in England  <a href="page.pl?page=page=Werwulf" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Werwulf"><h4>Werwulf</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 7.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont2" style="background-color:#55a0b9">
+<a href="page.pl?page=549653">
+<img alt="0" id="5-page=549653" src="images/!piz/Ink-rolling.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Ink</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 14.1.</p>
+<p> Im neuen Film von Danny Boyle geht es zurück in die Zeit, als Rupert Murdoch die (professionelle) englische Tageszeitung  <a href="page.pl?page=page=549653" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=549653"><h4>Ink</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 14.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont3" style="background-color:#55a0b9">
+<a href="page.pl?page=553721">
+<img alt="0" id="5-page=553721" src="images/!piz/SiebenKreise-Soldat4.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Sieben Kreise der Hölle</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 14.1.</p>
+<p>Dieser Dokumentarfilm zeigt die Innenperspektive eines Krieges: Fünf ukrainische Soldaten und eine Soldatin erzählen,  <a href="page.pl?page=page=553721" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=553721"><h4>Sieben Kreise der Hölle</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 14.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont4" style="background-color:#55a0b9">
+<a href="page.pl?page=555890">
+<img alt="0" id="5-page=555890" src="images/!piz/SterbenAnfaenger-ProbenZeigen.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Sterben für Anfänger</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 14.1.</p>
+<p>Konfrontiert mit der Diagnose „Krebs im Endstadium“ begibt sich der Wissenschaftsjournalist Kurt Langbein auf  <a href="page.pl?page=page=555890" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555890"><h4>Sterben für Anfänger</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 14.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont5" style="background-color:#55a0b9">
+<a href="page.pl?page=555909">
+<img alt="0" id="5-page=555909" src="images/!piz/JasonBox-WalkonIce.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Jasons Box</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>„Wir können das Abschmelzen des grönländischen Inlandeises nur noch beobachten.“
+In Grönland  <a href="page.pl?page=page=555909" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555909"><h4>Jasons Box</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont6" style="background-color:#55a0b9">
+<a href="page.pl?page=550650">
+<img alt="0" id="5-page=550650" src="images/!piz/PlanF-headOver.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Plan F</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>Franka ist Punk, wild, laut und extrovertiert, während sich Maya zwischen Gummistiefeln und Kaffee mit den Eltern ein  <a href="page.pl?page=page=550650" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=550650"><h4>Plan F</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont7" style="background-color:#55a0b9">
+<a href="page.pl?page=555852">
+<img alt="0" id="5-page=555852" src="images/!piz/LangeWegzuUtani-Denkmal.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Der lange Weg zu Utani</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>Die deutsche Kolonialzeit ist für viele Menschen in Tansania nicht vergessen. Sie lebt in Familien- geschichten, Gedenkfeierlichkeiten  <a href="page.pl?page=page=555852" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=555852"><h4>Der lange Weg zu Utani</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont8" style="background-color:#55a0b9">
+<a href="page.pl?page=Rehearsals for a Revolution">
+<img alt="0" id="5-page=Rehearsals for a Revolution" src="images/!piz/RehearsalRevolut-KidFilming.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Rehearsals for a Revolution</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>In fünf Porträts von Familienmitgliedern und Wegbegleitern erzählt die iranische Schauspielerin und Dokumentarfilmerin  <a href="page.pl?page=page=Rehearsals for a Revolution" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Rehearsals for a Revolution"><h4>Rehearsals for a Revolution</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont9" style="background-color:#55a0b9">
+<a href="page.pl?page=Musk">
+<img alt="0" id="5-page=Musk" src="images/!piz/Musk-Connect.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Musk</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>Elon Musk hat so viel Macht angehäuft, dass er wie eine Figur aus einem Marvel-Comic wirkt.
+Mit seinen Firmen Tesla,  <a href="page.pl?page=page=Musk" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Musk"><h4>Musk</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont10" style="background-color:#55a0b9">
+<a href="page.pl?page=Roma Elastica">
+<img alt="0" id="5-page=Roma Elastica" src="images/!piz/RomaElastica-inCar.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Roma Elastica</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 21.1.</p>
+<p>Marion Cotillard hat die Hauptrolle übernommen und bekommt gleich zu Anfang eine starke (sehr blutige) Szene, die alle  <a href="page.pl?page=page=Roma Elastica" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Roma Elastica"><h4>Roma Elastica</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 21.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont11" style="background-color:#55a0b9">
+<a href="page.pl?page=548672">
+<img alt="0" id="5-page=548672" src="images/!piz/ClubKid-ClubAgain.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Club Kid</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 28.1.</p>
+<p>Das Leben eines abgehalfterten New Yorker Underground-Party-Promoters gerät aus dem Gleichgewicht, als er unerwartet  <a href="page.pl?page=page=548672" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=548672"><h4>Club Kid</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 28.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont12" style="background-color:#55a0b9">
+<a href="page.pl?page=552298">
+<img alt="0" id="5-page=552298" src="images/!piz/IdeenDie-Hug.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Die Ideen</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 28.1.</p>
+<p>In sechs Episoden nimmt Fabian Stumm das moderne Leben unserer Gegenwart unter die Lupe. Eine Frau erstellt schräge  <a href="page.pl?page=page=552298" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=552298"><h4>Die Ideen</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 28.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont13" style="background-color:#55a0b9">
+<a href="page.pl?page=Euphoria">
+<img alt="0" id="5-page=Euphoria" src="images/!piz/Euphoria-CircleofHands.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Euphoria</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 28.1.</p>
+<p>Fliegende Kamera, fulminante Musik, messerscharfe Dialoge und Cate Blanchett als diabolischer Tiger: Julian Rosefeldt zelebriert  <a href="page.pl?page=page=Euphoria" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Euphoria"><h4>Euphoria</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 28.1.</p></div>
+</li>
+<!-- 15 Eintrag in der Sektion -->
+<li class="sektcont" id="sektcont14" style="background-color:#55a0b9">
+<a href="page.pl?page=Cooking Up Democracy">
+<img alt="0" id="5-page=Cooking Up Democracy" src="images/!piz/CookingDemocracy-parlamenting.jpg"/>
+</a>
+<div class="sektbacksmall">
+<div class="backarr" onclick="backslider( 5 );"></div>
+<h5>Vorschau</h5>
+<div class="nextarr" onclick="nextslider( 5 );"></div>
+<div class="sekttextsmall" style="background-color:#55a0b9">
+<div class="sekttitsmall"><h4>Cooking Up Democracy</h4></div>
+<div class="sektlinsmall">
+<p style="margin-bottom:-6px;">ab 4.2.</p>
+<p>Während Demokratien weltweit unter den Polykrisen unserer Zeit straucheln, zeigt sich der kleine Inselstaat Taiwan  <a href="page.pl?page=page=Cooking Up Democracy" style="border:none;">…</a>
+</p>
+</div>
+</div>
+</div>
+<div class="sekttitl"><a href="page.pl?page=Cooking Up Democracy"><h4>Cooking Up Democracy</h4></a></div>
+<div class="sektline"><p style="color:#333; font-size:10pt;">ab 4.2.</p></div>
+</li>
+<!-- 16 einen Slider schließen -->
+</ul>
+</div>
+<!-- 17 Sektion sind durch -->
+<!-- starting the footer -->
+<div class="buffer" style="height: 150px;"></div>
+<div class="footer3">
+<a href="page.pl?page=Gutschein">
+<div>
+<img alt="" height="30" src="images/Ticket-doppelt-80.png" width="60"/>
+<h2><span>GUTSCHEINE<br/>CINECARD</span></h2>
+</div>
+</a>
+<a href="https://www.facebook.com/abatonkino/" target="new">
+<div>
+<img alt="" height="30" src="images/Facebook-f-80.png" width="30"/>
+<h2><span>AUF FACEBOOK FOLGEN</span></h2>
+</div>
+</a>
+<a href="https://www.instagram.com/abatonkino/" target="new">
+<div>
+<img alt="" height="30" src="images/Social-Inst-white.png" width="30"/>
+<h2><span>AUF INSTAGRAM FOLGEN</span></h2>
+</div>
+</a>
+<a href="page.pl?page=Newsletter">
+<div style="margin-top:10px;">
+<img alt="" height="30" src="images/Newsletter-page-80.png" width="30"/>
+<h2><span>NEWSLETTER ABONNIEREN</span></h2>
+</div>
+</a>
+</div>
+<div class="footlines">
+<div class="prgtext2" onclick="goTop();">
+                NACH OBEN<br/>
+<img alt="" height="60" src="images/Roter-Pfeil-allein-aufw-60.png"/>
+</div>
+</div>
+<div class="footer4">
+<div><a href="page.pl?page=Kontakt">KONTAKT</a></div>
+<div>|</div>
+<div><a href="page.pl?page=Impressum">IMPRESSUM</a></div>
+<div>|</div>
+<div><a href="page.pl?page=Datenschutz">DATENSCHUTZ</a></div>
+<!--
+			<div>|</div>
+			<div><a href="page.pl?page=Hygienekonzept">HYGIENEKONZEPT</a></div>
+-->
+</div>
+<script src="js/lightslider.js"></script>
+<script>
+			// 18: imgSizes für die beteiligten Bildern 700 + 200 ( 1400 + 700 )
+			// die ganze Struktur wird fertig aufgebaut und sieht so aus
+			// $siz7img1 = "1400|788"
+			// $siz2img1 =  "700|788"
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes1 = '1400|820||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes2 = '1400|825||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes3 = '1400|824||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes4 = '1400|824||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes5 = '1400|824||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes6 = '1400|820||';
+
+			
+		//	var tSlidImgSizes1, tSlidImgSizes2, tSlidImgSizes3, tSlidImgSizes4, tSlidImgSizes5, tSlidImgSizes6, tSlidImgSizes7;
+			tSlidImgSizes7 = '1400|823||';
+
+			
+
+			var slider1, slider2, slider3, slider4, slider5, slider6, slider7, slider8, slider9, slider10;
+
+			// 19: the rest of it
+			$(document).ready(function()
+			{
+				$_maxImg = 7;
+
+				slider1 = $("#sekt-slider1").lightSlider({ });
+				slider2 = $("#sekt-slider2").lightSlider({ });
+				slider3 = $("#sekt-slider3").lightSlider({ });
+				slider4 = $("#sekt-slider4").lightSlider({ });
+				slider5 = $("#sekt-slider5").lightSlider({ });
+				slider6 = $("#sekt-slider6").lightSlider({ });
+				slider7 = $("#sekt-slider7").lightSlider({ });
+				slider8 = $("#sekt-slider8").lightSlider({ });
+				slider9 = $("#sekt-slider9").lightSlider({ });
+				slider10 = $("#sekt-slider10").lightSlider({ });
+
+			//	$('.sektainer').show(0);
+			//	delay( 5000, outline(1) );
+
+			});
+
+			function backslider( num )
+			{
+				var weite = $(window).width();
+			//	var sngl = true, dabl = false, trpl = false, qadl = false;
+				var cnt = 1, zahl = 0, nxt = 0;
+				if ( weite > 600 ) { cnt = 2; } // sngl=false, dabl=true; trpl=false; quadl=false; }
+				if ( weite > 900 ) { cnt = 3; } //sngl=false, dabl=false; trpl=true; quadl=false; }
+				if ( weite > 1200 ) { cnt = 4; } //sngl=false, dabl=false; trpl=false; quadl=true; }
+				switch (num)
+				{
+					case 1: slider1.goToPrevSlide(cnt); break;
+					case 2: slider2.goToPrevSlide(cnt); break;
+					case 3: slider3.goToPrevSlide(cnt); break;
+					case 4: slider4.goToPrevSlide(cnt); break;
+					case 5: slider5.goToPrevSlide(cnt); break;
+					case 6: slider6.goToPrevSlide(cnt); break;
+					case 7: slider7.goToPrevSlide(cnt); break;
+					case 8: slider8.goToPrevSlide(cnt); break;
+					case 10: slider10.goToPrevSlide(cnt); break;
+				}
+			}
+
+			function nextslider( num )
+			{
+				var weite = $(window).width();
+				var cnt = 1, zahl = 0, nxt = 0;
+				if ( weite > 600 ) { cnt = 2; }
+				if ( weite > 900 ) { cnt = 3; }
+				if ( weite > 1200 ) { cnt = 4; }
+				switch (num)
+				{
+					case 1: slider1.goToNextSlide(cnt); break;
+					case 2: slider2.goToNextSlide(cnt); break;
+					case 3: slider3.goToNextSlide(cnt); break;
+					case 4: slider4.goToNextSlide(cnt); break;
+					case 5: slider5.goToNextSlide(cnt); break;
+					case 6: slider6.goToNextSlide(cnt); break;
+					case 7: slider7.goToNextSlide(cnt); break;
+					case 8: slider8.goToNextSlide(cnt); break;
+					case 9: slider9.goToNextSlide(cnt); break;
+					case 10: slider10.goToNextSlide(cnt); break;
+				}
+			}
+
+			function afterWhat()
+			{
+				window.setTimeout( afterWhatter(), 10000 );
+			}
+			function afterWhatter()
+			{
+			//	alert("afterWhat");
+				var e = jQuery.Event( "resize" );
+ 				// trigger an artificial click event
+				jQuery( "body" ).trigger( e );
+			}
+
+			lastloaders();
+			
+			function jump2gals( gally )
+			{
+				// gally ist der Name der Galerie
+				var sPos = $("#kids").scrollTop();
+				sPos = document.getElementById( "kids" ).scrollTop;
+			//	var sPos = kids.pageYOffset || document.kids.scrollTop;
+				if ( sPos == 0 ) { sPos = 500; }
+
+				$("html, body").animate({ scrollTop: sPos }, 500, "swing" );
+				alert( "sPos " + sPos );
+			}
+
+			// dieser Code immer einmal beim Laden der Seite
+			var rull = location.href;
+			var pull = rull.indexOf( "=" );
+			var rbas = "", rank="";
+			if ( pull > 0 )
+			{
+				rbas = rull.substring( 0, pull );
+				rank = rull.substring( pull+1 );
+								
+				// hier ist der Sprung
+				location.href = "#" + rank;
+				// hier wird der Kram aus der Adresszeile gelöscht ( sonst prbls next time )
+				history.replaceState(null,null,rbas);
+				
+				// jetzt noch oben mittig das Abaton wegnehmen -> only A
+				$("#topimg").animate( { "opacity": "0.00" }, 500, "swing" );
+				// und Status merken
+				$_downed = 1;
+			}
+			
+			
+		</script>
+<!-- end bodtainer -->
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /gifs/
+Disallow: /inc/
+Disallow: /npgifs/
+Disallow: /liste/
+Disallow: /intern/
+Disallow: /test/
+Disallow: /temp/
+Disallow: /usage/
+Disallow: /liste/
+Disallow: /presse/

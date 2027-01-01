@@ -1,0 +1,55 @@
+<script id="website-schema" type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.filmraum.net/#website","name":"filmRaum","alternateName":"filmRaum","description":"Programmkino in Eimsbüttel","url":"https://www.filmraum.net"}</script>
+=====
+<script id="seopress-user-consent-payload" type="application/json">{"matomo_js":"\n\u003Cscript async\u003E\nvar _paq = window._paq || [];\n_paq.push([\u0027enableLinkTracking\u0027]);\n_paq.push([\u0027requireCookieConsent\u0027]);\n(function(g){if(g\u0026\u0026g.indexOf(\u0027analytics\u0027)\u003E-1){_paq.push([\u0027setCookieConsentGiven\u0027]);}})((function(c){var m=c.match(\/(?:^|;\\s*)seopress-user-consent=([^;]*)\/);if(m){return [\u0027necessary\u0027].concat(m[1].split(\/\\||%7C\/i));}if(\/(?:^|;\\s*)seopress-user-consent-accept=1(?:;|$)\/.test(c)){return [\u0022necessary\u0022,\u0022analytics\u0022,\u0022advertising\u0022];}if(\/(?:^|;\\s*)seopress-user-consent-close=1(?:;|$)\/.test(c)){return [\u0027necessary\u0027];}return null;})(document.cookie));\n_paq.push([\u0027trackPageView\u0027]);\n(function() {\n\tvar u=\u0022https:\\\/\\\/analytics.enym.com\\\/\u0022;\n\t_paq.push([\u0027setTrackerUrl\u0027, u+\u0027matomo.php\u0027]);\n\t_paq.push([\u0027setSiteId\u0027, \u0022159\u0022]);\n\tvar d=document, g=d.createElement(\u0027script\u0027), s=d.getElementsByTagName(\u0027script\u0027)[0];\n\tg.type=\u0027text\/javascript\u0027; g.async=true; g.defer=true; g.src=\u0022https:\\\/\\\/analytics.enym.com\\\/matomo.js\u0022; s.parentNode.insertBefore(g,s);\n\t})();\n\u003C\/script\u003E"}</script>
+=====
+<script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const declineBtn = document.getElementById('seopress-user-consent-close');
+                if (declineBtn) {
+                    declineBtn.addEventListener('click', function () {
+                        // 1. Remove Matomo Cookies (e.g. _pk_id.*, _pk_ses.*)
+                        const cookies = document.cookie.split(';');
+                        for (let i = 0; i < cookies.length; i++) {
+                            const cookieStr = cookies[i].trim();
+                            if (cookieStr.indexOf('_pk_id.') === 0 || cookieStr.indexOf('_pk_ses.') === 0 || cookieStr.indexOf('_pk_ref.') === 0 || cookieStr.indexOf('_pk_cvar.') === 0 || cookieStr.indexOf('_g') === 0) {
+                                const cookieName = cookieStr.split('=')[0];
+                                // Attempt removal with varying scopes
+                                document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                                const domainInfo = window.location.hostname.split('.');
+                                if (domainInfo.length > 1) {
+                                    // Strip leading subdomains to clear parent domain cookies
+                                    document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + domainInfo.slice(-2).join('.');
+                                    document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=' + window.location.hostname;
+                                }
+                            }
+                        }
+
+                        // 2. Set Matomo Opt-Out Cookie
+                        if (window.MatomoConsent && typeof window.MatomoConsent.consentRevoked === 'function') {
+                            window.MatomoConsent.consentRevoked();
+                        } else {
+                            // Manual fallback if MatomoConsent script is not loaded
+                            const expiryDate = new Date();
+                            expiryDate.setTime(expiryDate.getTime() + 946080000000); // 30 years
+                            document.cookie = 'mtm_consent_removed=' + Date.now() + '; expires=' + expiryDate.toGMTString() + '; path=/; SameSite=Lax';
+                            document.cookie = 'mtm_consent=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                        }
+                    });
+                }
+
+                const acceptBtn = document.getElementById('seopress-user-consent-accept');
+                if (acceptBtn) {
+                    acceptBtn.addEventListener('click', function () {
+                        if (window.MatomoConsent && typeof window.MatomoConsent.consentGiven === 'function') {
+                            window.MatomoConsent.consentGiven();
+                        } else {
+                            // Manual fallback if MatomoConsent script is not loaded
+                            const expiryDate = new Date();
+                            expiryDate.setTime(expiryDate.getTime() + 946080000000); // 30 years
+                            document.cookie = 'mtm_consent=' + Date.now() + '; expires=' + expiryDate.toGMTString() + '; path=/; SameSite=Lax';
+                            document.cookie = 'mtm_consent_removed=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                        }
+                    });
+                }
+            });
+        </script>
