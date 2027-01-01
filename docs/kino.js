@@ -98,10 +98,28 @@ function stern(id) {
 
 const filmInfo = (f) => [f.min ? `${f.min} Min.` : "", f.fsk != null ? `FSK ${f.fsk}` : ""].filter(Boolean).join(" · ");
 
+const note = (n) => n.toFixed(1).replace(".", ",");
+const OHNE_TRAILER = /sneak|quiz|met opera|^rbo /i;
+
+/** Bewertungen (von 5) und Links zu Kritik und Trailer. */
+function filmExtras(f) {
+  const i = f.info || {}, box = el("div", "kextra");
+  const wert = (name, n, titel) => { const w = el("span", "kwert"); w.title = titel; w.append(el("b", "", `★ ${note(n)}`), ` ${name}`); box.append(w); };
+  if (i.fs) wert("Filmstarts", i.fs, `Redaktion von Filmstarts: ${note(i.fs)} von 5`);
+  if (i.zu) wert("Publikum", i.zu, `${i.zun} Zuschauerwertungen auf Filmstarts: ${note(i.zu)} von 5`);
+  const link = (text, url, was) => { const a = el("a", "", text); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.setAttribute("aria-label", `${was} zu ${f.title}`); box.append(a); };
+  if (i.kritik) link("Kritik", i.kritik, "Kritik");
+  else if (i.zu) link("Publikumskritiken", i.url.replace(".html", "/userkritiken/"), "Publikumskritiken");
+  if (i.trailer) link("Trailer", i.trailer, "Trailer");
+  else if (!OHNE_TRAILER.test(f.title)) link("Trailer suchen", `https://www.youtube.com/results?search_query=${encodeURIComponent(`${f.title} Trailer`)}`, "Trailer bei YouTube suchen");
+  return box;
+}
+
 function filmKarte(id, shows, mehrere) {
   const f = daten.film[id], karte = el("article", "card kkarte"), kinos = [...gruppe(shows, 1)].sort((a, b) => nachKinoname(a[0], b[0]));
   const kopf = el("header");
   kopf.append(el("h3", "", f.title), el("p", "kinfo", [filmInfo(f), kinos.length === 1 ? "1 Kino" : `${kinos.length} Kinos`].filter(Boolean).join(" · ")));
+  kopf.append(filmExtras(f));
   karte.append(kopf);
   const alle = offen.has(id) || kinos.length <= TEASER_KINOS + 1;
   for (const [k, liste] of alle ? kinos : kinos.slice(0, TEASER_KINOS)) {
@@ -127,7 +145,7 @@ function kinoKarte(id, shows, mehrere) {
   const filme = [...gruppe(shows, 0)].sort((x, y) => daten.film[x[0]].title.localeCompare(daten.film[y[0]].title, "de"));
   for (const [f, liste] of filme) {
     const reihe = el("div", "kreihe"), name = el("div", "kname");
-    name.append(el("b", "", daten.film[f].title), el("span", "", filmInfo(daten.film[f])));
+    name.append(el("b", "", daten.film[f].title), el("span", "", filmInfo(daten.film[f])), filmExtras(daten.film[f]));
     reihe.append(name, zeiten(liste, mehrere));
     karte.append(reihe);
   }
@@ -221,7 +239,7 @@ export async function zeigeKino(vorwahl) {
   render();
   const stand = new Date(daten.generated).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" });
   const nurHeute = daten.cinemas.filter((c) => c.today_only).map((c) => c.short || c.name);
-  $("kino-stand").textContent = `Stand ${stand}, ${daten.cinemas.length} Kinos. Tippe auf eine Uhrzeit für Karten und Infos. Ohne Kürzel läuft der Film auf Deutsch, OmU heißt Original mit deutschen Untertiteln, OV Originalfassung.` +
+  $("kino-stand").textContent = `Stand ${stand}, ${daten.cinemas.length} Kinos. Tippe auf eine Uhrzeit für Karten und Infos. Ohne Kürzel läuft der Film auf Deutsch, OmU heißt Original mit deutschen Untertiteln, OV Originalfassung. Bewertungen von 0,5 bis 5 Sternen, Kritiken und Trailer stammen von Filmstarts.` +
     (nurHeute.length ? ` Nur das Tagesprogramm gibt es von: ${nurHeute.join(", ")}.` : "");
 }
 
