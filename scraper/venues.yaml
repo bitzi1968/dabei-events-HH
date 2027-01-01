@@ -513,3 +513,12 @@ venues:
     default_tags: [gegenwartskunst]
     size: klein
     district: Altstadt
+
+  - id: altonaer-museum
+    name: Altonaer Museum
+    url: https://www.shmh.de/altonaer-museum/
+    program: []
+    adapter: museen
+    categories: [ausstellung]
+    size: gross
+    district: Altona
