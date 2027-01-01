@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js" data-jsdir="https://static.filmtheaterbetriebe.de/2016/dist" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<head>
+<meta charset="utf-8">
+<!--
+*************************************************************************************
+* Copyright: 2027 Lochmann Filmtheaterbetriebe
+* Modified:  2021-10-08T09:55:26+01:00
+* Published: 2027-01-01T18:41:56+01:00
+* Producer:  CMB [V.0.12.36 ID:3577 PWA:1.11.110 @ws3]
+*************************************************************************************
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes">
+<title>Aktuell im Kino - Passage Kino Hamburg</title>
+<meta name="description" content="Eintauchen in die Welt gro&szlig;er Gef&uuml;hle. Wir... sind Kino! Die Traumpalast-Kinos in Backnang, Esslingen, Leonberg, N&uuml;rtingen, Schorndorf, Schw&auml;bisch Gm&uuml;nd, Waiblingen. IMAX Leonberg. Das Metropol Stuttgart. Passage Kino Hamburg. L&ouml;wenlichtspiele Rudersberg.">
+<meta name="keywords" lang="de" content="Traumpalast, IMAX, Metropol, Passage, Kino, Passagekino, Turmtheater, Turm Theater, L&ouml;wenlichtspiele, Kinos, Hamburg, Stuttgart, Schorndorf, Waiblingen, Esslingen, N&uuml;rtingen, Backnang, Leonberg, Schw&auml;bisch Gm&uuml;nd, Rudersberg, Film, Filme, Unterhaltung, Filmtheater, Filmtheaterbetriebe, Lochmann">
+<meta name="robots" content="index, follow, noodp">
+<meta name="revisit-after" content="1 day">
+<meta property="fb:app_id" content="284125962064734">
+<meta property="og:locale" content="de_DE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.das-passage.de/index.php/PID/3577.html">
+<meta property="og:title" content="Aktuell im Kino">
+<meta property="og:image" content="https://www.das-passage.de/media/boxen/passage_hh_kino1.jpg">
+<link rel="canonical" href="https://www.das-passage.de/index.php/PID/3577.html">
+<meta name="theme-color" content="#309290">
+<meta name="msapplication-TileColor" content="#309290">
+<link rel="mask-icon" href="/app/res/favicons/pk/safari-pinned-tab.svg" color="#309290">
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 256x256" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="194x194" href="/favicon-194x194.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<meta name="msapplication-TileImage" content="/app/res/favicons/pk/mstile-144x144.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/app/res/favicons/pk/apple-touch-icon-180x180.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/app/res/favicons/pk/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/app/res/favicons/pk/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/app/res/favicons/pk/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/app/res/favicons/pk/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/app/res/favicons/pk/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/app/res/favicons/pk/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" href="/app/res/favicons/pk/apple-touch-icon.png">
+<link href="https://static.filmtheaterbetriebe.de/2016/dist/style-hh2016.css?_=1795204237" rel="stylesheet">
+<!--[if lte IE 8]>
+<script src="https://static.filmtheaterbetriebe.de/2016/dist/top_ie8.js?_=1795204237"></script>
+<![endif]-->
+<script src="https://static.filmtheaterbetriebe.de/2016/dist/top.js?_=1795204237"></script>
+<script type="text/javascript">var u='https://tracking.filmtheaterbetriebe.de/';var z='Other';try{if(top!==self){if(document.referrer.indexOf(u)!==0){top.location=self.location;}}}finally{}try{if((window.navigator.userAgent.indexOf('NativeApp')>=0)||window.navigator.userAgent.indexOf('; wv)')>=0){z='App';}else if(window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true){z='PWA';}else{z='Browser';}}finally{}var _paq = _paq || [];try{_paq.push(['setDocumentTitle', 'Aktuell im Kino']);_paq.push(['setCookieDomain', '.das-passage.de']);_paq.push(['setDomains', ["*.das-passage.de"]]);_paq.push(['setCustomDimension', 1, z]);_paq.push(['trackPageView']);_paq.push(['enableLinkTracking']);_paq.push(['trackVisibleContentImpressions']);_paq.push(['setTrackerUrl', u+'js/']);_paq.push(['setSiteId', '8']);}finally{}</script>
+</head>
+<body class="theme-hh2016 kino_hh site-8 view-live has-fixedrightblock no-banner" data-bg="/media/2016_static/background_kino_hh.jpg" data-app-series="pk" data-pwa-sw="0" data-pwa-build="261207.367" data-pwa-hash="?_=169245103" data-ts-published="1798825316">		
+<div class="page-wrapper">
+<div id="top" class="page no-padding container">
+<div class="skip-navigation container" role="navigation" aria-label="Sprunglinks">
+<span class="sr-only">Springe direkt</span> <a
+class="sr-only sr-only-focusable" href="#content">zum Inhalt</a><span
+class="sr-only">,</span> <a
+class="sr-only sr-only-focusable" href="#nav-main">zum Menü</a><span
+class="sr-only">.</span>
+</div>
+<div class="oldbrowser-note noscript-note hidden-ie hidden-print container">
+<div class="panel panel-danger">
+<div class="panel-heading"><strong>Achtung</strong></div>
+<div class="panel-body text-danger">
+<strong>Dies ist ein veralteter Browser!</strong><br />
+Wir empfehlen für die Verwendung einen aktuellen Browser, da sonst diese Webseite nicht korrekt dargestellt wird.<br>
+Desweiteren stellen veraltete Browser ein Gefährdung für sich und andere durch nicht behobene Sicherheitslücken dar!<br>
+Aktuelle Browser und weitere Informationen finden sich z.B. auf der Seite <a href="https://browser-update.org/update-browser.html">browser-update.org</a>.
+</div>
+</div>
+</div>
+<div class="noscript-note hidden-js hidden-print container">
+<noscript>
+<div class="panel panel-danger">
+<div class="panel-heading"><strong>Wichtiger Hinweis</strong></div>
+<div class="panel-body text-danger">
+<strong>JavaScript ist deaktivert!</strong><br />
+Wir empfehlen nachdrücklich JavaScript für diese Website zu aktivieren, da sonst nicht auf alle Inhalte zugegriffen werden kann und die Funktionalität stark eingschränkt ist.
+</div>
+</div>
+</noscript>
+</div>
+<hr class="sr-only" />
+<header id="header" role="banner" aria-labelledby="aria-header-label">
+<p id="aria-header-label" class="sr-only" aria-hidden="true"><b>Navigation und Service</b></p>
+<div id="header-box" class="box-slide-right-fallback">
+<nav id="nav-location" class="navbar navbar-fixed-top navbar-fixed-width navbar-location box-slide-right" role="navigation" aria-label="Basis-Navigation">
+<!-- Hamburger -->
+<div class="navbar-header">
+<button class="hamburger hamburger--spin visible-xs-inline-block hidden-nojs" type="button" aria-controls="main-menu-content">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+<span class="hamburger-label sr-only">Menü umschalten</span>
+</button>
+</div>
+<!-- Logo -->
+<div class="logo">
+<a href="https://www.das-passage.de" class="showtooltip" aria-label="Passage Kino Hamburg" title="Passage Kino Hamburg" data-placement="bottom">
+<span class="sr-only">Gehe zur Startseite:</span>
+<img src="/media/2016_static/passage.svg" class="svg-image" alt="Passage Kino Hamburg" aria-hidden="true">                                                            </a>
+</div>
+<p id="aria-location-label" class="sr-only" aria-hidden="true"><b>Standortauswahl</b></p>
+<div class="dropdown location-selector" role="region" aria-labelledby="aria-location-label">
+<span class="sr-only">Aktueller Standort:</span>		<button class="btn btn-light dropdown-toggle showtooltip" type="button" id="location" data-toggle="dropdown" aria-haspopup="true">
+<span class="truncate-ellipsis">Hamburg<span class="sr-only">.</span></span>
+<span class="glyphicon glyphicon-triangle-bottom hidden-nojs hidden-pwa" aria-hidden="true"></span>
+</button>
+<span class="sr-only"><br />Weitere Standorte:</span>		<ul class="dropdown-menu" aria-label="Andere Standorte">
+<li><a href="https://backnang.traumpalast.de/" class="truncate-ellipsis">Backnang</a></li>
+<li><a href="https://esslingen.traumpalast.de/" class="truncate-ellipsis">Esslingen</a></li>
+<li><a href="https://leonberg.traumpalast.de/" class="truncate-ellipsis">Leonberg</a></li>
+<li><a href="https://imax.traumpalast.de/" class="truncate-ellipsis">Leonberg (IMAX)</a></li>
+<li><a href="https://nuertingen.traumpalast.de/" class="truncate-ellipsis">Nürtingen</a></li>
+<li><a href="https://www.loewenlichtspiele.de/" class="truncate-ellipsis">Rudersberg</a></li>
+<li><a href="https://schorndorf.traumpalast.de/" class="truncate-ellipsis">Schorndorf</a></li>
+<li><a href="https://schwaebisch-gmuend.traumpalast.de/" class="truncate-ellipsis">Schwäbisch Gmünd</a></li>
+<li><a href="https://www.das-metropol.de/" class="truncate-ellipsis">Stuttgart</a></li>
+<li><a href="https://waiblingen.traumpalast.de/" class="truncate-ellipsis">Waiblingen</a></li>
+</ul>
+</div>
+<div id="help" role="region" aria-label="Allgmeine Informationen">
+<a href="/index.php/PID/2653.html" role="button" class="btn btn-darker showtooltip hidden-website-mobile" title="Hilfe und häufige Fragen" data-placement="auto left" aria-label="Hilfe und häufige Fragen">
+<span class="glyphicon glyphicon-question-sign" aria-hidden="true"></span>
+</a>
+<a href="/index.php/PID/3577.html" role="button" class="btn btn-darker showtooltip hidden-pwa hidden-sm hidden-md hidden-lg" title="Tickets und Programm" data-placement="auto left" aria-label="Tickets und Programm">
+<span class="svgicon svgicon-ticket" aria-hidden="true"></span>
+</a>
+</div>
+</nav>
+</div>
+<div id="nav-service-top" class="box-slide-left hidden-print" role="navigation" aria-labelledby="aria-service-label">
+<p id="aria-service-label" class="sr-only" aria-hidden="true"><b>Servicefunktionen</b></p>
+<!-- PWA-Einstellungen -->
+<div id="pwa-settings" class="hidden-print hidden-sticked hidden-website">
+<strong class="sr-only" lang="en">App:</strong>
+<a href="/app/?mode=config" class="btn btn-light linkstyle showtooltip" data-placement="bottom" role="button" title="App-Einstellungen vornehmen" aria-label="Einstellungen"><span class="glyphicon glyphicon-cog hidden-lg hidden-md hidden-sm" aria-hidden="true"></span><span class="secondtext hidden-xs">Einstellungen</span></a>
+</div>
+<!-- Aktuell -->
+<div id="now-playing" class="hidden-print hidden-sticked hidden-pwa">
+<strong class="sr-only">Aktuelles Programm:</strong>
+<span class="sr-only">Hier einfach online</span> <a href="/index.php/PID/3577.html" class="btn btn-light linkstyle" role="button"><span class="nowtext">Tickets</span><span class="secondtext hidden-md hidden-sm hidden-xx"> buchen</span></a><span class="sr-only">.</span>
+</div>
+<!-- Hotline -->
+<div id="tickethotline" class="visible-xs-inline-block">
+<span class="h4">Ticket-<span lang="en">Hotline</span><span class="sr-only">:</span></span>
+<strong class="tel">040 / 468 668 628</strong>
+</div>
+<!-- Mein Traumpalast -->
+<div id="login-box" class="hidden-nojs" data-internal-name="Mein Passage" data-loginstate="https://tickets.das-passage.de/kh-api/session/v1/status?cinemaId=1053" data-logout-url="/index.php/PID/2602/TICKET/logout.html">
+<strong class="h4">						<a href="/index.php/PID/2602.html" class="btn linkstyle hidden-sticked-sm">Mein Passage</a>
+<span class="sr-only">:</span></strong>
+<a class="btn btn-light showtooltip loginstate" data-placement="bottom" href="/index.php/PID/2602/TICKET/start.html" role="button" title="Bei 'Mein Passage' anmelden..." aria-label="Bei 'Mein Passage' an- oder abmelden"><span class="logintext hidden-sticked ">anmelden</span> <span class="glyphicon glyphicon-off" aria-hidden="true"></span></a>
+</div>
+</div>
+<!-- Hauptmenü -->
+<div id="main-menu" class="box-slide-left hidden-print">
+<div class="menu-main sticky-box container">
+<nav id="nav-main" class="navbar  navbar-menu" role="navigation" aria-labelledby="aria-mainmenu-label">
+<p id="aria-mainmenu-label" class="sr-only" aria-hidden="true"><b>Hauptmenü</b></p>
+<div id="main-menu-content" class="">
+<!-- menu:start -->
+<ul id="nav-menu-main" class="nav navbar-nav">
+<li class="dropdown dropdown-hover active"><a
+id="menuitem_4" class="dropdown-toggle"
+data-toggle="dropdown" role="button" aria-haspopup="true"		href="/index.php/PID/3577.html">Kinoprogramm</a>													<ul class="dropdown-menu" role="menu" aria-labelledby="menuitem_4"><li class="active" role="presentation"><a
+href="/index.php/PID/3577.html" role="menuitem">Aktuell im Kino</a></li><li role="presentation"><a
+href="/index.php/PID/2672.html" role="menuitem">Programm drucken</a></li><li role="presentation"><a
+href="/index.php/PID/3089.html" role="menuitem">Demnächst im Kino</a></li><li role="presentation"><a
+href="/index.php/PID/2614.html" role="menuitem">Filmarchiv</a></li></ul></li><li class="dropdown dropdown-hover"><a
+id="menuitem_5" class="dropdown-toggle"
+data-toggle="dropdown" role="button" aria-haspopup="true"		href="/index.php/PID/3571.html">Spezial</a><ul class="dropdown-menu" role="menu" aria-labelledby="menuitem_5">
+<li class="hidden-notouch" role="presentation"><a
+href="/index.php/PID/3571.html" role="menuitem">Übersicht</a></li><li role="presentation"><a
+href="/index.php/PID/3571/R/199.html" role="menuitem">Klassik im Kino</a></li><li role="presentation"><a
+href="/index.php/PID/3571/R/70.html" role="menuitem">Originalversion</a></li><li role="presentation"><a
+href="/index.php/PID/3571/R/71.html" role="menuitem">Preview</a></li><li role="presentation"><a
+href="/index.php/PID/3571/R/119.html" role="menuitem">Sneak Preview</a></li></ul></li><li class="dropdown dropdown-hover"><a
+id="menuitem_6" class="dropdown-toggle"
+data-toggle="dropdown" role="button" aria-haspopup="true"		href="/index.php/PID/3572.html">Emotional</a><ul class="dropdown-menu" role="menu" aria-labelledby="menuitem_6">
+<li class="hidden-notouch" role="presentation"><a
+href="/index.php/PID/3572.html" role="menuitem">Übersicht</a></li><li role="presentation"><a
+href="/index.php/E/1/PID/3572.html" role="menuitem">Action</a></li><li role="presentation"><a
+href="/index.php/E/2/PID/3572.html" role="menuitem">Drama</a></li><li role="presentation"><a
+href="/index.php/E/169/PID/3572.html" role="menuitem">Horror</a></li><li role="presentation"><a
+href="/index.php/E/4/PID/3572.html" role="menuitem">Humor</a></li><li role="presentation"><a
+href="/index.php/E/5/PID/3572.html" role="menuitem">Spannung</a></li><li role="presentation"><a
+href="/index.php/E/6/PID/3572.html" role="menuitem">Wissen</a></li></ul></li><li class="dropdown dropdown-hover"><a
+id="menuitem_7" class="dropdown-toggle"
+data-toggle="dropdown" role="button" aria-haspopup="true"		href="/index.php/PID/2657.html">Medial</a>				<ul class="dropdown-menu" role="menu" aria-labelledby="menuitem_7"><li role="presentation"><a
+href="/index.php/PID/2657.html" role="menuitem">Newsletter</a></li><li role="presentation"><a
+href="/index.php/PID/3774.html" role="menuitem">Smartphone-App</a></li></ul></li><li class="dropdown dropdown-hover"><a
+id="menuitem_8" class="dropdown-toggle"
+data-toggle="dropdown" role="button" aria-haspopup="true"		href="/index.php/PID/2639.html">Unser Kino</a>				<ul class="dropdown-menu" role="menu" aria-labelledby="menuitem_8"><li role="presentation"><a
+href="/index.php/PID/2639.html" role="menuitem">Öffnungszeiten</a></li><li role="presentation"><a
+href="/index.php/PID/2640.html" role="menuitem">Preise</a></li><li role="presentation"><a
+href="/index.php/PID/3684.html" role="menuitem">Gutscheine</a></li><li role="presentation"><a
+href="/index.php/PID/6795.html" role="menuitem">Online buchen mit kinoheld</a></li><li role="presentation"><a
+href="/index.php/PID/6561.html" role="menuitem">Vorteilsprogramme</a></li><li role="presentation"><a
+href="/index.php/PID/3912.html" role="menuitem">Philosophie</a></li><li role="presentation"><a
+href="/index.php/PID/2645.html" role="menuitem">Kinosäle</a></li><li role="presentation"><a
+href="/index.php/PID/2649.html" role="menuitem">Technik</a></li><li role="presentation"><a
+href="/index.php/PID/6374.html" role="menuitem">Anfahrt</a></li></ul></li>
+</ul>
+<!-- menu:end -->
+</div>
+</nav>
+<!-- start: "Top-Navigation" navigation -->
+<nav id="nav-aside" class="navbar navbar-menu visible-xs-block" role="navigation" aria-labelledby="aria-submenu-label">
+<p id="aria-submenu-label" class="sr-only" aria-hidden="true"><b>Servicemenü</b></p>
+<ul id="nav-service-bottom" class="nav navbar-nav">
+<li><a href="/index.php/PID/2659.html">Impressum</a></li>
+<li><a href="/index.php/PID/2657.html">Newsletter</a></li>
+<li><a href="/index.php/PID/2658.html">Kontakt</a></li>
+</ul>
+</nav>
+<!-- end: "Top-Navigation" navigation -->
+<!-- Adresse -->
+<div id="address-block" class="visible-xs-block" itemscope itemtype="http://schema.org/MovieTheater" role="region" aria-labelledby="aria-address-label">
+<p id="aria-address-label" class="sr-only" aria-hidden="true"><b>Unsere Adresse</b></p>
+<noscript>
+<img class="hidden" itemprop="logo" src="/media/2016_static/passage.svg" alt="" width="50">									<img class="hidden" itemprop="image" src="/media/boxen/passage_hh_kino1.jpg" alt="" width="100">								</noscript>
+<address class="vcard" data-geo="53.550545,9.998367" data-address="Passage Kino Hamburg, Mönckebergstraße 17, 20095 Hamburg">
+<strong class="fn" itemprop="name">Passage Kino Hamburg</strong>
+<div class="adr" id="postal-address" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+<span class="street-address" itemprop="streetAddress">Mönckebergstraße 17</span><br />
+<span class="postal-code" itemprop="postalCode">20095</span> <span class="locality" itemprop="addressLocality">Hamburg</span> (<span class="country-code" itemprop="addressCountry">DE</span>)
+</div>
+<div class="sr-only">
+<div itemprop="contactPoint" itemscope itemtype="http://schema.org/ContactPoint"><span itemprop="contactType" content="sales">Ticket-Hotline</span>: <span class="tel" itemprop="telephone" content="+4940468668628">040 / 468 668 628</span></div>										<div>Telefon: <span class="tel" itemprop="telephone" content="+494046866860">040 / 468 668 60</span></div>										<div>Anzahl der Kinosäle: <span itemprop="screenCount">3</span></div>										<div><span lang="en">Website</span>: <a class="url" itemprop="url" href="//www.das-passage.de">www.das-passage.de</a></div>
+<div class="geo" itemprop="geo" itemscope itemtype="http://schema.org/GeoCoordinates">Koordinaten:
+<span class="latitude" itemprop="latitude">53.550545</span>,
+<span class="longitude" itemprop="longitude">9.998367</span>
+</div>
+</div>
+</address>
+</div>
+</div>
+</div>
+<hr class="hidden" />
+</header>
+<main aria-label="Seiteninhalt">
+<div id="pagetitle" class="sr-only">
+<h1>Aktuell im Kino</h1>
+</div>
+<div id="main-content" class="box-slide-right-fallback ">
+<div id="content" class="container box-slide-right">
+<article id="main-article">
+<!-- content:start -->
+<h2 class="sr-only">Aktuell im Kino</h2>
+<div id="box_3578" class="movies">
+<div class="row options">
+<div class="col-xs-12 col-sm-5 col-md-5 col-lg-6">
+<h2 class="article-headline">Unser Programm</h2>
+</div>
+<div class="col-xs-12 col-sm-7 col-md-7 col-lg-6">
+<div class="week-selector">
+<strong class="sr-only">Zeitraum:</strong>
+<a class="btn btn-light active arrow-down week-0 showtooltip hidden-print" data-placement="bottom" href="/index.php/PID/3577.html" title="Vorstellungen vom 01.01. bis 07.01.2027">Aktuell</a><span class="sr-only">. <br />
+<strong>Aktuelle Auswahl:</strong> Vorstellungen vom </span><button class="visible-print-inline-block btn btn-default">01.01. bis 07.01.2027</button><span class="sr-only">.<br />
+</span><a class="btn btn-normal filter-switch hidden hidden-print" href="#">
+Filter<span class="hidden-xs">optionen</span> <span class="badge moviecount"></span> <span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span>
+</a>					</div>
+</div>
+</div>
+<div class="filter hidden hidden-print">
+<div class="filter-groups">
+<div class="btn-group" data-toggle="buttons" data-filtergroup="zeitpunkt">
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="mit Vorstellungen von heute" data-filter="heute">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> heute
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="mit Vorstellungen von morgen" data-filter="morgen">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> morgen
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="mit Vorstellungen von Freitag bis Sonntag" data-filter="wochenende">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> Wochenende
+</button>
+</div>
+<div class="btn-group" data-toggle="buttons" data-filtergroup="alter">
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme ohne Altersbeschränkung" data-filter="fsk0">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> frei
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme mit Altersfreigabe von 6 Jahren" data-filter="fsk6">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> FSK 6
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme mit Altersfreigabe von 12 Jahren" data-filter="fsk12">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> FSK 12
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme mit Altersfreigabe von 16 Jahren" data-filter="fsk16">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> FSK 16
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme mit Altersfreigabe von 18 Jahren" data-filter="fsk18">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> FSK 18
+</button>
+</div>
+<div class="btn-group" data-toggle="buttons" data-filtergroup="fassung">
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen ohne 3D" data-filter="zweid">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> 2D
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen mit 3D" data-filter="dreid">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> 3D
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Vorstellungen in 4K-Auflösung" data-filter="vierk">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> 4K
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen mit Dolby-Vision-Projektion" data-filter="vision">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> Vision
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen mit Dolby-Atmos-Ton" data-filter="atmos">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> Atmos
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen mit beweglichen D-Box-Sitzen" data-filter="dbox">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> D-Box
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Fassungen mit 'Higher Frame Rate'-Projektion" data-filter="hfr">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> <abbr>HFR</abbr>
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur fremdsprachliche Originalversionen" data-filter="ov">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> <abbr>OV</abbr>
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="nur Filme mit GRETA-Unterstützung für Blinde und Gehörlose" data-filter="greta">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> GRETA
+</button>
+</div>
+<div class="btn-group" data-toggle="buttons" data-filtergroup="saal">
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="ausschließlich Vorstellungen im IMAX-Format" data-filter="imax">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> IMAX
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="ausschließlich Vorstellungen mit Kinobetten" data-filter="beds">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> Kinobett
+</button>
+<button type="button" class="btn btn-normal btn-xs showtooltip" title="ausschließlich Vorstellungen auf Samsung Onyx Cinema LED Screen" data-filter="ocled">
+<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span> Onyx
+</button>
+</div>
+<div class="btn-group has-buttons reset" data-toggle="buttons">
+<button type="button" class="btn btn-normal btn-xs showtooltip disabled" disabled="disabled" aria-label="Filter zurücksetzen" title="Filter zurücksetzen">
+<span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> <span class="visible-xs-inline">Filter zurücksetzen</span>
+</button>
+</div>
+</div>
+</div>
+<div class="movie-list">
+<div id="box_movie_1" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8910/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Das_Debuet_0584c6d16e9a11cc8626daef09c8f6ae_thumb_0_110x155x80_20261203092951.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Das_Debuet_0584c6d16e9a11cc8626daef09c8f6ae_thumb_0_220x311x80_20261203092951.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Das_Debuet_0584c6d16e9a11cc8626daef09c8f6ae_thumb_0_110x155x80_20261203092951.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Das_Debuet_0584c6d16e9a11cc8626daef09c8f6ae_thumb_0_220x311x80_20261203092951.jpg 549w 2x" alt="Das Debüt Filmplakat" title="">
+<noscript><img id="box_movie_1_image" src="/system/previews/f/fi/fil/Filmplakat_Das_Debuet_0584c6d16e9a11cc8626daef09c8f6ae_thumb_0_110x155x80_20261203092951.jpg" alt="Das Debüt Filmplakat" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_1_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8910/PID/2616.html" class="no-decoration">Das Debüt - Ihr großer Auftritt</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine kleine Theaterrolle wird für Mona zum großen Schritt in ein neues Leben.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk18 zeitpunkt heute wochenende fassung normal zweid">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_1 box_movie_1_name box_movie_1_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380628.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-01T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div class="alter fsk18 fassung zweid ov subttl">
+<p class="h5 version">Originalversion mit Untertiteln<br><small>Sprache: Originalsprache, Untertitel: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_1 box_movie_1_name box_movie_1_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7366809.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T20:00:00">20:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Komödie</span><br />										<strong>Produktionsland:</strong> Großbritannien, USA<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT105M">105 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">nicht bekannt</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2027-01-21">21.01.2027</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8910/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_2" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8903/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/d/dg/dgw/DGW_Filmplakat_cc8b54b134dcf802490be64b8dcb084e_thumb_0_105x156x80_20261125093055.jpg 549w 1x, /system/previews/d/dg/dgw/DGW_Filmplakat_cc8b54b134dcf802490be64b8dcb084e_thumb_0_210x312x80_20261125093055.jpg 550w 1x, /system/previews/d/dg/dgw/DGW_Filmplakat_cc8b54b134dcf802490be64b8dcb084e_thumb_0_105x156x80_20261125093055.jpg 320w 2x, /system/previews/d/dg/dgw/DGW_Filmplakat_cc8b54b134dcf802490be64b8dcb084e_thumb_0_210x312x80_20261125093055.jpg 549w 2x" alt="Der große Wurf" title="">
+<noscript><img id="box_movie_2_image" src="/system/previews/d/dg/dgw/DGW_Filmplakat_cc8b54b134dcf802490be64b8dcb084e_thumb_0_105x156x80_20261125093055.jpg" alt="Der große Wurf" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_2_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8903/PID/2616.html" class="no-decoration">Der große Wurf</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine Sportdokumentation über den Weg der deutschen Handballnationalmannschaft zur Heim WM 2027.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk0 fassung normal zweid">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_2 box_movie_2_name box_movie_2_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7333778.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-07T20:00:00">20:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Dokumentation</span><br />										<strong>Produktionsland:</strong> Deutschland<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT124M">124 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ohne Altersbeschränkung</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2027-01-07">07.01.2027</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8903/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_3" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8968/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/e/et/et_/ET_A1POSTER_MASTER_GRAIN_3xlaurelsHI_1___Kopie___Kopie_4a59ce8eaab2fdb2fe34871a002b00a4_thumb_0_110x155x80_20261228135729.jpg 549w 1x, /system/previews/e/et/et_/ET_A1POSTER_MASTER_GRAIN_3xlaurelsHI_1___Kopie___Kopie_4a59ce8eaab2fdb2fe34871a002b00a4_thumb_0_220x311x80_20261228135729.jpg 550w 1x, /system/previews/e/et/et_/ET_A1POSTER_MASTER_GRAIN_3xlaurelsHI_1___Kopie___Kopie_4a59ce8eaab2fdb2fe34871a002b00a4_thumb_0_110x155x80_20261228135729.jpg 320w 2x, /system/previews/e/et/et_/ET_A1POSTER_MASTER_GRAIN_3xlaurelsHI_1___Kopie___Kopie_4a59ce8eaab2fdb2fe34871a002b00a4_thumb_0_220x311x80_20261228135729.jpg 549w 2x" alt="Filmplakat unbekannt" title="">
+<noscript><img id="box_movie_3_image" src="/system/previews/e/et/et_/ET_A1POSTER_MASTER_GRAIN_3xlaurelsHI_1___Kopie___Kopie_4a59ce8eaab2fdb2fe34871a002b00a4_thumb_0_110x155x80_20261228135729.jpg" alt="Filmplakat unbekannt" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_3_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8968/PID/2616.html" class="no-decoration">Eurotrash</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Ein ungewöhnliches Roadmovie von Frauke Finsterwalder nach dem Bestseller von Christian Kracht, mit Barbara Sukowa und Alexander Fehling in den Hauptrollen.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk18 zeitpunkt heute morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380775.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-01T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380776.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a><span class="sr-only">, </span>																		</span>
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380777.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380778.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a><span class="sr-only">, </span>																		</span>
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380779.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380780.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380781.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380782.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a><span class="sr-only">, </span>																		</span>
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_3 box_movie_3_name box_movie_3_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380783.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Drama</span><br />										<strong>Produktionsland:</strong> Deutschland, Österreich, Schweiz<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT99M">99 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">nicht bekannt</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-12-31">31.12.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8968/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_4" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8896/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Kochschule_Schwarz_b2377fe261a8875dbd5eb9ed69182b95_thumb_0_110x155x80_20261113104150.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Kochschule_Schwarz_b2377fe261a8875dbd5eb9ed69182b95_thumb_0_220x311x80_20261113104150.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Kochschule_Schwarz_b2377fe261a8875dbd5eb9ed69182b95_thumb_0_110x155x80_20261113104150.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Kochschule_Schwarz_b2377fe261a8875dbd5eb9ed69182b95_thumb_0_220x311x80_20261113104150.jpg 549w 2x" alt="Filmplakat Kochschule Schwarz" title="">
+<noscript><img id="box_movie_4_image" src="/system/previews/f/fi/fil/Filmplakat_Kochschule_Schwarz_b2377fe261a8875dbd5eb9ed69182b95_thumb_0_110x155x80_20261113104150.jpg" alt="Filmplakat Kochschule Schwarz" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_4_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8896/PID/2616.html" class="no-decoration">Kochschule Schwarz</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Tragikomödie nach wahren Begebenheiten mit Florian David Fitz und Hannah Herzsprung.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_4 box_movie_4_name box_movie_4_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380686.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T18:15:00">18:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_4 box_movie_4_name box_movie_4_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380687.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T18:15:00">18:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_4 box_movie_4_name box_movie_4_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380688.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T18:15:00">18:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_4 box_movie_4_name box_movie_4_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380689.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T18:15:00">18:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_4 box_movie_4_name box_movie_4_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380690.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T18:15:00">18:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Tragikomödie</span><br />										<strong>Produktionsland:</strong> Deutschland, Österreich<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT105M">105 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-12-24">24.12.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8896/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_5" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8885/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Nur_getraeumt_4d38c3a9da71bc3be7f491fb3eb01212_thumb_0_110x155x80_20261104102735.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Nur_getraeumt_4d38c3a9da71bc3be7f491fb3eb01212_thumb_0_220x311x80_20261104102735.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Nur_getraeumt_4d38c3a9da71bc3be7f491fb3eb01212_thumb_0_110x155x80_20261104102735.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Nur_getraeumt_4d38c3a9da71bc3be7f491fb3eb01212_thumb_0_220x311x80_20261104102735.jpg 549w 2x" alt="Filmplakat Nur geträumt" title="">
+<noscript><img id="box_movie_5_image" src="/system/previews/f/fi/fil/Filmplakat_Nur_getraeumt_4d38c3a9da71bc3be7f491fb3eb01212_thumb_0_110x155x80_20261104102735.jpg" alt="Filmplakat Nur geträumt" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_5_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8885/PID/2616.html" class="no-decoration">Nur geträumt</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine humorvolle und nostalgische Tragikomödie von den Machern von „Ziemlich beste Freunde“.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk6 zeitpunkt morgen wochenende fassung normal zweid">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_5 box_movie_5_name box_movie_5_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380576.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_5 box_movie_5_name box_movie_5_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380577.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_5 box_movie_5_name box_movie_5_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380578.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_5 box_movie_5_name box_movie_5_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380579.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_5 box_movie_5_name box_movie_5_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380580.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Tragikomödie</span><br />										<strong>Produktionsland:</strong> Frankreich<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT119M">119 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab  6</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-12-17">17.12.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8885/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_6" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8882/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_The_Miracle_Club_2ae297dde6b5baaae5bad8bade7b6a5a_thumb_0_110x155x80_20261104095853.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_The_Miracle_Club_2ae297dde6b5baaae5bad8bade7b6a5a_thumb_0_220x311x80_20261104095853.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_The_Miracle_Club_2ae297dde6b5baaae5bad8bade7b6a5a_thumb_0_110x155x80_20261104095853.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_The_Miracle_Club_2ae297dde6b5baaae5bad8bade7b6a5a_thumb_0_220x311x80_20261104095853.jpg 549w 2x" alt="Filmplakat The Miracle Club" title="">
+<noscript><img id="box_movie_6_image" src="/system/previews/f/fi/fil/Filmplakat_The_Miracle_Club_2ae297dde6b5baaae5bad8bade7b6a5a_thumb_0_110x155x80_20261104095853.jpg" alt="Filmplakat The Miracle Club" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_6_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8882/PID/2616.html" class="no-decoration">The Miracle Club</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine warmherzige Tragikomödie mit Maggie Smith, Kathy Bates und Laura Linney über Freundschaft.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt morgen wochenende fassung normal zweid">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_6 box_movie_6_name box_movie_6_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380744.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T18:00:00">18:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_6 box_movie_6_name box_movie_6_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380745.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T18:00:00">18:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_6 box_movie_6_name box_movie_6_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380746.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T18:00:00">18:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_6 box_movie_6_name box_movie_6_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380747.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T18:00:00">18:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_6 box_movie_6_name box_movie_6_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380748.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T18:00:00">18:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Komödie/Drama</span><br />										<strong>Produktionsland:</strong> Irland, Großbritannien<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2023</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT91M">91 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-12-17">17.12.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8882/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_7" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8874/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_You_can_see_everything_f89f99c3561e135ed7fea22f0177d0e8_thumb_0_110x155x80_20261030095655.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_You_can_see_everything_f89f99c3561e135ed7fea22f0177d0e8_thumb_0_220x311x80_20261030095655.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_You_can_see_everything_f89f99c3561e135ed7fea22f0177d0e8_thumb_0_110x155x80_20261030095655.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_You_can_see_everything_f89f99c3561e135ed7fea22f0177d0e8_thumb_0_220x311x80_20261030095655.jpg 549w 2x" alt="Filmplakat You can see everything" title="">
+<noscript><img id="box_movie_7_image" src="/system/previews/f/fi/fil/Filmplakat_You_can_see_everything_f89f99c3561e135ed7fea22f0177d0e8_thumb_0_110x155x80_20261030095655.jpg" alt="Filmplakat You can see everything" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_7_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8874/PID/2616.html" class="no-decoration">You can see everything</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Außergewöhnliche Dokumentation über Theranos-Gründerin Elizabeth Holmes und ihren Betrugsskandal.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt heute morgen wochenende fassung zweid ov subttl">
+<p class="h5 version">Originalversion mit Untertiteln<br><small>Sprache: Englisch, Untertitel: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380563.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-01T19:45:00">19:45</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380719.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a><span class="sr-only">, </span>																		</span>
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380564.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T19:45:00">19:45</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380565.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T19:45:00">19:45</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380720.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_7 box_movie_7_name box_movie_7_image">
+<span class="hidden" itemprop="description" content="Originalversion mit Untertiteln"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380567.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T19:45:00">19:45</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Dokumentation</span><br />										<strong>Produktionsland:</strong> USA<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT174M">174 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-12-03">03.12.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8874/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_8" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8879/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_From_Inside_Out_Die_Architektur_von_Peter_Zumthor_58d908e14973516620631b83aed861c8_thumb_0_110x155x80_20261102164207.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_From_Inside_Out_Die_Architektur_von_Peter_Zumthor_58d908e14973516620631b83aed861c8_thumb_0_220x311x80_20261102164207.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_From_Inside_Out_Die_Architektur_von_Peter_Zumthor_58d908e14973516620631b83aed861c8_thumb_0_110x155x80_20261102164207.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_From_Inside_Out_Die_Architektur_von_Peter_Zumthor_58d908e14973516620631b83aed861c8_thumb_0_220x311x80_20261102164207.jpg 549w 2x" alt="Filmplakat From Inside Out – Die Architektur von Peter Zumthor" title="">
+<noscript><img id="box_movie_8_image" src="/system/previews/f/fi/fil/Filmplakat_From_Inside_Out_Die_Architektur_von_Peter_Zumthor_58d908e14973516620631b83aed861c8_thumb_0_110x155x80_20261102164207.jpg" alt="Filmplakat From Inside Out – Die Architektur von Peter Zumthor" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_8_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8879/PID/2616.html" class="no-decoration">From Inside Out – Die Architektur von Peter Zumthor</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Regisseur Wim Wenders begleitet den renommierten Schweizer Architekten Peter Zumthor und gewährt Einblicke in sein kreatives Schaffen. Eine faszinierende Dokumentation, die Architektur nicht nur sichtbar, sondern auch spürbar macht.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk6 zeitpunkt morgen wochenende fassung dreid">
+<p class="h5 version">3D<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_8 box_movie_8_name box_movie_8_image">
+<span class="hidden" itemprop="description" content="3D"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380739.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T12:30:00">12:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_8 box_movie_8_name box_movie_8_image">
+<span class="hidden" itemprop="description" content="3D"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380740.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T12:30:00">12:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_8 box_movie_8_name box_movie_8_image">
+<span class="hidden" itemprop="description" content="3D"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380741.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T12:30:00">12:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Dokumentation</span><br />										<strong>Produktionsland:</strong> Deutschland, Schweiz<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT116M">116 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab  6</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-11-26">26.11.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8879/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_9" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8857/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_La_Bola_Negra_d077130389f9b2f3a9a2d750ccf3273f_thumb_0_110x155x80_20261019161636.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_La_Bola_Negra_d077130389f9b2f3a9a2d750ccf3273f_thumb_0_220x311x80_20261019161636.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_La_Bola_Negra_d077130389f9b2f3a9a2d750ccf3273f_thumb_0_110x155x80_20261019161636.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_La_Bola_Negra_d077130389f9b2f3a9a2d750ccf3273f_thumb_0_220x311x80_20261019161636.jpg 549w 2x" alt="Filmplakat La Bola Negra" title="">
+<noscript><img id="box_movie_9_image" src="/system/previews/f/fi/fil/Filmplakat_La_Bola_Negra_d077130389f9b2f3a9a2d750ccf3273f_thumb_0_110x155x80_20261019161636.jpg" alt="Filmplakat La Bola Negra" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_9_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8857/PID/2616.html" class="no-decoration">La Bola Negra</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Ein bewegendes Drama über Liebe, Identität und drei Schicksale im Wandel der spanischen Geschichte.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt wochenende fassung normal zweid">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_9 box_movie_9_name box_movie_9_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380713.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_9 box_movie_9_name box_movie_9_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380715.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T15:00:00">15:00</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Drama</span><br />										<strong>Produktionsland:</strong> Frankreich, Spanien<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT160M">160 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-11-19">19.11.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8857/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_10" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8844/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Lieblingsmenschen_Die_auszergewoehnliche_Freundschaft_von_Agnes_und_Amir_5ef4db7fc119750f15725d16cfd795fb_thumb_0_110x155x80_20261012170738.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Lieblingsmenschen_Die_auszergewoehnliche_Freundschaft_von_Agnes_und_Amir_5ef4db7fc119750f15725d16cfd795fb_thumb_0_220x311x80_20261012170738.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Lieblingsmenschen_Die_auszergewoehnliche_Freundschaft_von_Agnes_und_Amir_5ef4db7fc119750f15725d16cfd795fb_thumb_0_110x155x80_20261012170738.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Lieblingsmenschen_Die_auszergewoehnliche_Freundschaft_von_Agnes_und_Amir_5ef4db7fc119750f15725d16cfd795fb_thumb_0_220x311x80_20261012170738.jpg 549w 2x" alt="Filmplakat Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir" title="">
+<noscript><img id="box_movie_10_image" src="/system/previews/f/fi/fil/Filmplakat_Lieblingsmenschen_Die_auszergewoehnliche_Freundschaft_von_Agnes_und_Amir_5ef4db7fc119750f15725d16cfd795fb_thumb_0_110x155x80_20261012170738.jpg" alt="Filmplakat Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_10_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8844/PID/2616.html" class="no-decoration">Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine warmherzige Komödie über eine ungewöhnliche Freundschaft, inspiriert von wahren Begebenheiten.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk6 zeitpunkt morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_10 box_movie_10_name box_movie_10_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380569.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T17:30:00">17:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_10 box_movie_10_name box_movie_10_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380570.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T17:30:00">17:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_10 box_movie_10_name box_movie_10_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380571.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T17:30:00">17:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_10 box_movie_10_name box_movie_10_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380572.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T17:30:00">17:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_10 box_movie_10_name box_movie_10_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380573.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T17:30:00">17:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Komödie</span><br />										<strong>Produktionsland:</strong> Deutschland<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT108M">108 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab  6</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-11-19">19.11.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8844/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_11" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8842/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Wild_Horse_Nine_840030c264883153929b429a32b1ebde_thumb_0_110x155x80_20261012164413.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Wild_Horse_Nine_840030c264883153929b429a32b1ebde_thumb_0_220x311x80_20261012164413.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Wild_Horse_Nine_840030c264883153929b429a32b1ebde_thumb_0_110x155x80_20261012164413.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Wild_Horse_Nine_840030c264883153929b429a32b1ebde_thumb_0_220x311x80_20261012164413.jpg 549w 2x" alt="Filmplakat Wild Horse Nine" title="">
+<noscript><img id="box_movie_11_image" src="/system/previews/f/fi/fil/Filmplakat_Wild_Horse_Nine_840030c264883153929b429a32b1ebde_thumb_0_110x155x80_20261012164413.jpg" alt="Filmplakat Wild Horse Nine" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_11_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8842/PID/2616.html" class="no-decoration">Wild Horse Nine</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Eine schwarzhumorige Thrillerkomödie über zwei <span class="caps">CIA</span> Agenten zwischen Verschwörungen und Vergangenheit.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_11 box_movie_11_name box_movie_11_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380623.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_11 box_movie_11_name box_movie_11_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380624.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_11 box_movie_11_name box_movie_11_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380625.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_11 box_movie_11_name box_movie_11_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380626.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_11 box_movie_11_name box_movie_11_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Hanse"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Hanse&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380627.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Thriller</span><br />										<strong>Produktionsland:</strong> Großbritannien, USA<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT120M">120 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-11-12">12.11.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8842/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_12" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8797/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Heimsuchung_Eine_Jahrhundertgeschichte_8b7d64d2bff0075a20de80a8399af8bd_thumb_0_110x155x80_20260917195435.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Heimsuchung_Eine_Jahrhundertgeschichte_8b7d64d2bff0075a20de80a8399af8bd_thumb_0_220x311x80_20260917195435.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Heimsuchung_Eine_Jahrhundertgeschichte_8b7d64d2bff0075a20de80a8399af8bd_thumb_0_110x155x80_20260917195435.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Heimsuchung_Eine_Jahrhundertgeschichte_8b7d64d2bff0075a20de80a8399af8bd_thumb_0_220x311x80_20260917195435.jpg 549w 2x" alt="Filmplakat Heimsuchung - Eine Jahrhundertgeschichte" title="">
+<noscript><img id="box_movie_12_image" src="/system/previews/f/fi/fil/Filmplakat_Heimsuchung_Eine_Jahrhundertgeschichte_8b7d64d2bff0075a20de80a8399af8bd_thumb_0_110x155x80_20260917195435.jpg" alt="Filmplakat Heimsuchung - Eine Jahrhundertgeschichte" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_12_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8797/PID/2616.html" class="no-decoration">Heimsuchung - Eine Jahrhundertgeschichte</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Jenny Erpenbecks Bestseller wird zum Historiendrama über ein Jahrhundert deutscher Geschichte.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk12 zeitpunkt morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_12 box_movie_12_name box_movie_12_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380755.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T15:30:00">15:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_12 box_movie_12_name box_movie_12_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380756.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T15:30:00">15:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_12 box_movie_12_name box_movie_12_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380757.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T15:30:00">15:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_12 box_movie_12_name box_movie_12_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380758.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-05T15:30:00">15:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_12 box_movie_12_name box_movie_12_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Studio"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Studio&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380759.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T15:30:00">15:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Drama, Historie</span><br />										<strong>Produktionsland:</strong> Deutschland, Frankreich<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT121M">121 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ab 12</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-10-15">15.10.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8797/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_13" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/8695/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Vaterland_34485b4fdf87b501670df228bcc70ef7_thumb_0_110x155x80_20260713162740.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Vaterland_34485b4fdf87b501670df228bcc70ef7_thumb_0_220x311x80_20260713162740.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Vaterland_34485b4fdf87b501670df228bcc70ef7_thumb_0_110x155x80_20260713162740.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Vaterland_34485b4fdf87b501670df228bcc70ef7_thumb_0_220x311x80_20260713162740.jpg 549w 2x" alt="Filmplakat Vaterland" title="">
+<noscript><img id="box_movie_13_image" src="/system/previews/f/fi/fil/Filmplakat_Vaterland_34485b4fdf87b501670df228bcc70ef7_thumb_0_110x155x80_20260713162740.jpg" alt="Filmplakat Vaterland" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_13_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/8695/PID/2616.html" class="no-decoration">Vaterland</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Ein Historiendrama über Heimat, Familie und die Wunden der deutschen Nachkriegszeit.</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk0 zeitpunkt morgen wochenende fassung normal zweid greta">
+<p class="h5 version">Standardfassung<br><small>Sprache: Deutsch</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_13 box_movie_13_name box_movie_13_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380583.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-02T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_13 box_movie_13_name box_movie_13_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380584.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-03T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_13 box_movie_13_name box_movie_13_image">
+<span class="hidden" itemprop="description" content="Standardfassung"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7380585.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-06T13:15:00">13:15</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong>Genre:</strong> <span itemprop="genre">Drama</span><br />										<strong>Produktionsland:</strong> Deutschland, Polen<br />										<strong>Produktionsjahr:</strong> <span itemprop="dateCreated">2026</span><br />										<strong>Filmlänge:</strong> <span itemprop="duration" content="PT82M">82 Minuten</span><br />										<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">ohne Altersbeschränkung</span><br />										<strong>Bundesstart:</strong> <time itemprop="datePublished" datetime="2026-09-03">03.09.2026</time><br />									</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/8695/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="box_movie_14" class="contentbox light movie infoflip" itemprop="workPresented" itemscope itemtype="http://schema.org/Movie">
+<div class="row contentbox-body">
+<div class="col-xs-3 col-md-2 cb cb-left cb-padding info-poster">
+<figure>
+<a href="/index.php/FN/2999/PID/2616.html" class="no-decoration" title="zur ausführlichen Filminformation">									<img class="bordered spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/poster.png" data-srcset="/system/previews/f/fi/fil/Filmplakat_Sneak_Preview_e6816cedcb9f64b19bc0bf301a6d9696_thumb_0_110x156x80_20230110144819.jpg 549w 1x, /system/previews/f/fi/fil/Filmplakat_Sneak_Preview_e6816cedcb9f64b19bc0bf301a6d9696_thumb_0_220x312x80_20230110144819.jpg 550w 1x, /system/previews/f/fi/fil/Filmplakat_Sneak_Preview_e6816cedcb9f64b19bc0bf301a6d9696_thumb_0_110x156x80_20230110144819.jpg 320w 2x, /system/previews/f/fi/fil/Filmplakat_Sneak_Preview_e6816cedcb9f64b19bc0bf301a6d9696_thumb_0_220x312x80_20230110144819.jpg 549w 2x" alt="Filmplakat unbekannt" title="">
+<noscript><img id="box_movie_14_image" src="/system/previews/f/fi/fil/Filmplakat_Sneak_Preview_e6816cedcb9f64b19bc0bf301a6d9696_thumb_0_110x156x80_20230110144819.jpg" alt="Filmplakat unbekannt" itemprop="image"></noscript>
+</a>							</figure>
+</div>
+<div class="col-xs-9 col-md-10 cb cb-right cb-padding cb-pad-notop">
+<h3 id="box_movie_14_name" class="headline-blue" itemprop="name"><a href="/index.php/FN/2999/PID/2616.html" class="no-decoration">Sneak Preview (Originalversion)</a></h3>
+<div class="row">
+<div class="col-sm-12 col-md-9 info-main">
+<p itemprop="description">Lassen Sie sich überraschen!</p>								<p class="flip flip-out-sm buttons margin-t hidden-nojs"><a class="btn btn-normal icon icon-plus more" href="#" aria-label="Spielzeiten und mehr"><span class="text">Spielzeiten und mehr</span></a></p>
+<div class="flip flip-in-sm">
+<div class="shows use-slider">
+<p class="h4 headline"><strong>Spielzeiten und Tickets</strong></p>
+<div class="alter fsk18 fassung zweid ov">
+<p class="h5 version">Originalversion<br><small>Sprache: Originalsprache</small></p>
+<div class="shows-scrolling no-hyphens check-shows" data-enableshows-text="Vorstellungstermine werden am %DATETIME% Uhr freigeschaltet." data-enableshows-init="5650693484781">
+<div class="showtimes slider">
+<div class="day-block">
+<strong class="day-header day-fr today">
+<span class="day-name showtooltip" title="Freitag">Heute<span class="sr-only">, </span></span><span class="day-date">01.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-sa tomorrow">
+<abbr class="day-name showtooltip" title="Samstag">Sa<span class="sr-only">., </span></abbr><span class="day-date">02.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-so">
+<abbr class="day-name showtooltip" title="Sonntag">So<span class="sr-only">., </span></abbr><span class="day-date">03.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mo">
+<abbr class="day-name showtooltip" title="Montag">Mo<span class="sr-only">., </span></abbr><span class="day-date">04.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span itemscope itemtype="http://schema.org/ScreeningEvent" itemref="box_movie_14 box_movie_14_name box_movie_14_image">
+<span class="hidden" itemprop="description" content="Originalversion"></span>										<span class="hidden" itemprop="location" itemscope itemtype="http://schema.org/Place" itemref="postal-address">
+<span itemprop="name" content="Kino 1"></span>
+<span itemprop="description" content="Kinosaal im Passage Kino Hamburg"></span>
+</span>
+<a title="Tickets für diese Vorstellung im Saal &quot;Kino 1&quot; buchen..." class="day-time showtooltip soldrate-low" href="/index.php/PID/2602/TICKET/7383560.html" itemprop="url">
+<time itemprop="startDate" datetime="2027-01-04T20:30:00">20:30</time><span class="sr-only">&nbsp;Uhr</span></a>																		</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-di">
+<abbr class="day-name showtooltip" title="Dienstag">Di<span class="sr-only">., </span></abbr><span class="day-date">05.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-mi">
+<abbr class="day-name showtooltip" title="Mittwoch">Mi<span class="sr-only">., </span></abbr><span class="day-date">06.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+<div class="day-block">
+<strong class="day-header day-do">
+<abbr class="day-name showtooltip" title="Donnerstag">Do<span class="sr-only">., </span></abbr><span class="day-date">07.01.<span class="sr-only">2027:</span></span>
+</strong>
+<span class="day-body">
+<span class="sr-only">keine Vorstellungen</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-md-3 info-additional flip flip-in-sm">
+<p>
+<strong><abbr title="Freiwillige Selbstkontrolle">FSK</abbr>:</strong> <span itemprop="typicalAgeRange">filmabhängig</span><br />																			</p>
+<p class="margin-t">
+<a class="btn btn-darker" href="/index.php/FN/2999/PID/2616.html" itemprop="url">alle Filminfos</a>										<a class="flip-out-sm btn btn-normal icon icon-minus hidden-nojs" href="#" aria-label="ausblenden"><span class="text">ausblenden</span></a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- content:end -->
+</article>
+</div>
+</div>
+</main>
+<hr class="hidden" />
+<footer id="footer" class="box-slide-right-fallback " aria-labelledby="aria-footer-label">
+<p id="aria-footer-label" class="sr-only" aria-hidden="true"><b>Weitere Navigationsmöglichkeiten</b></p>
+<div class="container box-slide-right">
+<nav id="nav-footer" class="hidden-print" role="navigation" aria-label="Zusatz-Navigation">
+<div class="row">
+<div class="col-sm-2">
+<strong class="h3">Service</strong>
+</div>
+<div class="col-sm-10">
+<ul id="footer-srvlnk-block-1" class="nav nav-pills">
+<li class="hotlinelink"><span class="anchor innertext"><span class="title">Ticket-<span lang="en">Hotline</span></span> <strong class="tel">040 / 468 668 628</strong></span></li><li><a href="/index.php/PID/3684.html">Kinogutscheine</a></li>
+<li><a href="/index.php/PID/2667.html">Kinowerbung</a></li>
+<li><a href="/index.php/PID/4822.html">Kino mieten</a></li>
+<li><a href="/index.php/PID/4775.html">Schule im Kino</a></li>
+<li><a href="/index.php/PID/5828.html">Barrierefreiheit</a></li>
+<li><a href="/index.php/PID/2653.html">Hilfe / FAQ</a></li>
+<li><a href="/index.php/PID/2658.html">Kontaktformular</a></li>
+<li><a href="https://presse.filmtheaterbetriebe.de/">Presse</a></li>
+<li><a href="/jobs">Jobs</a></li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="col-sm-2">
+<strong class="h3">Rechtliches</strong>
+</div>
+<div class="col-sm-10">
+<ul id="footer-srvlnk-block-2" class="nav nav-pills">
+<li><a href="/index.php/PID/2659.html">Impressum</a></li>
+<li><a href="/index.php/PID/4634.html">FSK / Jugendschutz</a></li>
+<li><a href="/index.php/PID/5281.html">Besuchsbedingungen</a></li>
+<li class="hidden-nojs"><a href="/index.php/PID/4910.html" class="open-dialog cookie-consent">Cookie-Einstellungen</a></li>
+<li><a href="/index.php/PID/4910.html">Datenschutzerklärung</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+<div id="fixed-rightblock" class="hidden-print box-slide-right" data-type="anzeigen" role="region" aria-labelledby="aria-visbox-label">
+<div class="navbar-fixed-width">
+<div class="visbox">
+<div class="visbox-header" aria-hidden="true">
+<strong id="aria-visbox-label" class="h3">Anzeigen</strong>
+</div>
+<div class="visbox-content">
+<a href="http://www.europa-cinemas.org/en#pk_campaign=Werbung%20bei%20Passage%20Kino%20Hamburg&pk_kwd=Europa%20Cinemas" class="showtooltip" data-placement="auto left" title="Europa Cinemas" data-track-content data-content-name="Werbung" data-content-piece="Europa Cinemas" data-content-target="http://www.europa-cinemas.org/en">
+<img class="spinner hidden-nojs" src="https://static.filmtheaterbetriebe.de/2016/img/static/placeholder/fixedrightbox.png" data-src="/media/spezial/Europa_Cinemas_neu_200x156px.jpg" alt="Europa Cinemas" title="">
+<noscript><img src="/media/spezial/Europa_Cinemas_neu_200x156px.jpg" alt="Europa Cinemas"></noscript>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div id="pagetoplink" role="navigation" aria-label="Mini-Navigation" class="hidden-print">
+<div class="navbar-fixed-width box-slide-right">
+<a href="#" class="btn btn-darker showtooltip go-back" title="Seite zurück">
+<span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+<span class="description">Zurück</span>
+</a>
+<a href="/index.php/PID/3577.html" class="btn btn-darker showtooltip go-program " title="zum Kinoprogramm">
+<span class="glyphicon glyphicon-th-list" aria-hidden="true"></span>
+<span class="description">Programm</span>
+</a>
+<a href="https://www.das-passage.de" class="btn btn-darker showtooltip go-home" title="zur Startseite">
+<span class="glyphicon glyphicon-record" aria-hidden="true"></span>
+<span class="description">Start</span>
+</a>
+<a href="/index.php/PID/2602/TICKET/start.html" class="btn btn-darker showtooltip go-login " title="zum Benutzerkonto">
+<span class="glyphicon glyphicon-user" aria-hidden="true"></span>
+<span class="description">Mein Konto</span>
+</a>
+<a href="#top" class="btn btn-darker showtooltip go-top disabled" disabled="disabled" title="zum Seitenanfang" aria-label="springe zum Seitenanfang">
+<span class="glyphicon glyphicon-chevron-up" aria-hidden="true"></span>
+<span class="description">Anfang</span>
+</a>
+</div>
+</div>
+<hr class="hidden" />
+<div class="container box-slide-right">
+<div class="row pageend">
+<div class="col-sm-6 socialmedia-links hidden-print">
+<div id="social-links" role="navigation" aria-labelledby="label-some-links">
+<p id="label-some-links" class="sr-only" lang="en"><b>Social Media Links</b></p>
+<ul id="footer-social-links" class="nav nav-pills">
+<li><a class="svgicon facebook showtooltip" title="Unsere Seite bei Facebook" href="https://de-de.facebook.com/passage.hamburg"><span class="sr-only">Unsere Seite bei <span lang="en">Facebook</span></span></a></li>										<li><a class="svgicon instagram showtooltip" title="Unsere Seite bei Instagram" href="https://www.instagram.com/passage.kino.hamburg/"><span class="sr-only">Unsere Seite bei <span lang="en">Instagram</span></span></a></li>																																																		                                                                            </ul>
+</div>
+</div>
+<div class="col-sm-6">
+<p class="copyright" role="region" aria-label="Seitenabschluss und Copyright">
+<a class="no-decoration" href="https://www.filmtheaterbetriebe.de"><span class="showtooltip" data-placement="auto" title="@ws3 01.01.2027 18:41:56 #3577">&copy;</span>&nbsp;2027 Lochmann Filmtheaterbetriebe</a><span class="visible-print-inline"> für Passage Kino Hamburg. Alle Rechte vorbehalten.</span>									</p>
+</div>
+</div>
+</div>
+</footer>
+<div class="box-slide-dimmer box-slide-right visible-xs-block"></div>
+</div>
+</div>
+<script async src="https://static.filmtheaterbetriebe.de/2016/dist/bottom.js?_=1795634360"></script>
+<noscript><img src="https://tracking.filmtheaterbetriebe.de/piwik.php?idsite=8&amp;rec=1" style="border:0;" alt="" /></noscript>
+
+</body>
+</html>
