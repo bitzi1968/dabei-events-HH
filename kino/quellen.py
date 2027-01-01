@@ -38,9 +38,9 @@ def jahr_ergaenzen(tag: int, monat: int, heute: date) -> date:
 def fassung(text: str) -> str:
     """Sprachangabe der Kinos auf wenige einheitliche Kürzel bringen."""
     t = (text or "").lower()
-    if re.search(r"omeu|untertitel: englisch|mit engl\w* ut", t):
+    if re.search(r"omeu|englische untertitel|untertitel: englisch|mit engl\w* ut", t):
         return "OmeU"
-    if re.search(r"om[dh]?u\b|original\w*[ -]*(?:version |fassung )?mit (?:deutschen )?untertitel|untertitel: deutsch|mit (?:deutschen )?untertiteln", t):
+    if re.search(r"om[dh]?u\b|deutsche untertitel|original\w*[ -]*(?:version |fassung )?mit (?:deutschen )?untertitel|untertitel: deutsch|mit (?:deutschen )?untertiteln", t):
         return "OmU"
     if re.search(r"\bov\b|originalversion|originalfassung|\bof\b", t):
         return "OV"
@@ -89,7 +89,7 @@ def abaton(k, f, heute):
         t, m, j = v["VTag"].split(".")
         a, info = e.select_one(".prg_tick a"), e.select_one("a[href*='page.pl?page=']")
         out.append({"start": f"{j}-{m}-{t}T{v['VZeit']}", "titel": v.get("VTitel", ""), "fassung": fassung(v.get("VVers", "")),
-                    "url": a["href"] if a else urljoin(k["url"], info["href"]) if info else None, "reihe": txt(e.select_one(".clm_kino"))})
+                    "url": a["href"] if a else urljoin(k["url"], info["href"]) if info else None, "reihe": txt(e.select_one(".clm_kino")).strip("\x96– ")})
     return out
 
 
@@ -186,7 +186,7 @@ def planet_harburg(k, f, heute):
     for i, z in enumerate(zeilen[:-1]):
         m = re.fullmatch(r"\w+tag, (\d+)\.(\d+)\. (\d+)(?:[.:](\d\d))? Uhr", z)
         if m and i:
-            out.append({"start": f"{jahr_ergaenzen(int(m[1]), int(m[2]), heute)}T{int(m[3]):02d}:{m[4] or '00'}", "titel": zeilen[i - 1],
+            out.append({"start": f"{jahr_ergaenzen(int(m[1]), int(m[2]), heute)}T{int(m[3]):02d}:{m[4] or '00'}", "titel": re.sub(r"\s+(DF|OmU|OV|OmeU)$", "", zeilen[i + 1]),
                         "fassung": fassung(zeilen[i + 1]), "minuten": zahl(r"(\d+) min", " ".join(zeilen[i + 1:i + 5]))})
     return out
 
@@ -199,7 +199,7 @@ def passage(k, f, heute):
             kopf = kopf.parent
         if kopf is None:
             continue
-        link = next(a for a in kopf.select("a[href*='/FN/']") if txt(a))
+        link = kopf.select_one("h3 a[href*='/FN/'], h4 a[href*='/FN/']") or next(a for a in kopf.select("a[href*='/FN/']") if txt(a))
         for v in teil.select(".fassung") or [teil]:
             name = txt(v.select_one(".version"))
             for t in v.select("time[datetime]"):
@@ -251,14 +251,14 @@ def kinopolis(k, f, heute):
                     tage[i.strip()] = tag
             titel, specs = txt(m.select_one("h2 a")), txt(m.select_one(".movie__specs"))
             for p in m.select(".prog2__cont[data-performance-id]"):
-                tag, a = tage.get(p["data-performance-id"]), p.select_one("a.prog2__time")
+                tag, a = tage.get(p["data-performance-id"]), p.select_one(".prog2__time")
                 knopf = p.select_one("[data-version]")
                 arten = knopf["data-version"].lower() if knopf else ""
                 sprache = re.search(r"\b(Englisch|Türkisch|Hindi|Polnisch|Ukrainisch|Russisch|Tamil|Telugu|Japanisch|Koreanisch|Arabisch|Französisch|Spanisch|Italienisch)\b", txt(p.select_one(".prog2__tech")))
                 if tag and a:
                     v = "OmU" if "omu" in arten else "OV" if '"ov"' in arten else ""
                     out.append({"start": f"{tag}T{txt(a)}", "titel": titel, "fassung": f"{v} {sprache[1]}" if v and sprache and sprache[1] != "Englisch" else v,
-                                "drei_d": '"3d"' in arten, "url": urljoin(k["url"], a["href"]), "minuten": zahl(r"Dauer: (\d+)", specs),
+                                "drei_d": '"3d"' in arten, "url": urljoin(k["url"], a.get("href") or ""), "minuten": zahl(r"Dauer: (\d+)", specs),
                                 "fsk": zahl(r"FSK: ab (\d+)", specs)})
     return out
 
@@ -273,7 +273,7 @@ def cinemaxx(k, f, heute):
                     arten = [a["name"] for a in s["attributes"]]
                     sprachen = [a["name"] for a in s["attributes"] if a["attributeType"] == "Language"]
                     v = fassung(" ".join(sprachen))
-                    fremd = [re.sub(r"^Sprache | mit .*", "", x) for x in sprachen if not x.startswith("Deutsch")]
+                    fremd = [re.sub(r"^Sprache | mit .*", "", x) for x in sprachen if not x.startswith("Deutsch") and "Untertitel" not in x.split(" mit ")[0]]
                     if fremd:
                         v = (v or "OV") + ("" if fremd[0] == "Englisch" else " " + fremd[0])
                     out.append({"start": s["startTime"][:16], "titel": m["filmTitle"], "fassung": v, "drei_d": any("3D" in a for a in arten),

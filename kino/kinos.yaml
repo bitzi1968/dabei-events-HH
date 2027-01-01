@@ -8,7 +8,6 @@
 - {id: cinemaxx-harburg, name: CinemaxX Harburg, district: Harburg, address: Moorstraße 1, url: "https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/jetzt-im-kino", quelle: cinemaxx, nr: 1207}
 - {id: cinemaxx-wandsbek, name: CinemaxX Wandsbek, district: Wandsbek, address: Quarree 8-10, url: "https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/jetzt-im-kino", quelle: cinemaxx, nr: 1208}
 - {id: elbe, name: Elbe Filmtheater, district: Osdorf, address: Osdorfer Landstraße 198, url: "https://www.elbe-kino.de/", quelle: ftbj}
-- {id: filmraum, name: filmRaum, district: Eimsbüttel, address: Müggenkampstraße 45, url: "https://www.filmraum.net/", quelle: filmstarts, nr: A2730}
 - {id: fux, name: fux Lichtspiele, district: Altona-Altstadt, address: Zeiseweg 9, url: "https://www.fux-lichtspiele.de/programm-fux-lichtspiele.html", quelle: fux, selten: true}
 - {id: hansa, name: Hansa Filmstudio Bergedorf, short: Hansa Bergedorf, district: Bergedorf, address: Alte Holstenstraße 17-19, url: "https://bergedorf-kino.de/programm", quelle: cineweb}
 - {id: holi, name: Holi, district: Harvestehude, address: Schlankreye 69, url: "https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino", quelle: cinemaxx, nr: 1203}
@@ -18,7 +17,6 @@
 - {id: magazin, name: Magazin Filmkunsttheater, short: Magazin, district: Winterhude, address: Fiefstücken 8a, url: "https://www.magazinfilmkunst.de/programmvorschau/", quelle: magazin}
 - {id: metropolis, name: Metropolis Kino, district: Neustadt, address: Kleine Theaterstraße 10, url: "https://www.metropoliskino.de/home", quelle: metropolis}
 - {id: metropolis-harburg, name: Metropolis im Planet Harburg, short: Metropolis Harburg, district: Harburg, address: Herbert-und-Greta-Wehner-Platz, url: "https://www.metropoliskino.de/planetharburg", quelle: planet_harburg, selten: true}
-- {id: nestkino, name: nestkino, district: Sternschanze, address: Schulterblatt 73, url: "https://nestkino.de/", quelle: filmstarts, nr: A2747}
 - {id: passage, name: Passage Kino, district: Altstadt, address: Mönckebergstraße 17, url: "https://www.das-passage.de/", programm: "https://www.das-passage.de/index.php/PID/3577.html", quelle: passage}
 - {id: savoy, name: Savoy, district: St. Georg, address: Steindamm 54, url: "https://savoy.premiumkino.de/", quelle: premiumkino, mandant: savoy}
 - {id: studio, name: Studio Kino, district: Altona-Altstadt, address: Bernstorffstraße 93-95, url: "https://www.studio-kino.de/", quelle: ftbj}

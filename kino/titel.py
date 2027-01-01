@@ -19,7 +19,7 @@ ZUSATZ = re.compile(
 
 def anzeige(titel: str) -> str:
     t = ZUSATZ.sub("", titel).strip(" -–:")
-    t = re.sub(r"^(?:preview|vorpremiere|ov-preview|premiere)\s*:\s*", "", t, flags=re.I)
+    t = re.sub(r"^(?:preview|vorpremiere|ov-preview|premiere|ov|omu|omeu|3d)\s*:\s*", "", t, flags=re.I)
     return t or titel
 
 

@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <div id="splash" aria-hidden="true">
@@ -29,6 +29,7 @@
     <nav class="tabs" role="tablist">
       <button class="tab active" data-view="home">Überblick</button>
       <button class="tab" data-view="discover">Suche</button>
+      <button class="tab" data-view="kino">Kino</button>
       <button class="tab" data-view="saved">Merkliste <span id="saved-count" class="badge" hidden></span></button>
       <button class="tab" data-view="profile">Mein Geschmack</button>
     </nav>
@@ -59,6 +60,15 @@
             <button data-cat-go="party"><b>Party</b><span>Clubnächte, DJs</span></button>
             <button data-cat-go="ausstellung"><b>Ausstellungen</b><span>Museen, Kunst, Foto</span></button>
             <button data-go="all"><b>Alles</b><span>Die nächsten 4 Wochen</span></button>
+          </div>
+        </article>
+        <article class="tile tile-wide" id="tile-kino">
+          <header><h2>Was läuft im Kino?</h2><button class="link" data-kino="0">Alle zeigen</button></header>
+          <div class="kino-go">
+            <button data-kino="0" data-zeit="17"><b>17 Uhr</b><span>heute</span></button>
+            <button data-kino="0" data-zeit="20"><b>20 Uhr</b><span>heute</span></button>
+            <button data-kino="0" data-zeit="22"><b>22 Uhr</b><span>heute</span></button>
+            <button data-kino="we"><b>Wochenende</b><span>Fr bis So</span></button>
           </div>
         </article>
         <article class="tile tile-wide tile-dark" id="tile-tonight">
@@ -147,6 +157,33 @@
       <div id="list" class="list"></div>
     </section>
 
+    <!-- Kino -->
+    <section id="view-kino" class="view">
+      <div class="kfilter">
+        <div class="chips" id="kino-tage" aria-label="Tag">
+          <label class="chip-date"><span>Datum</span><input type="date" id="kino-datum"></label>
+        </div>
+        <div class="kzeitwahl" id="kino-zeiten" aria-label="Uhrzeit"></div>
+        <div class="kansicht" id="kino-ansicht" aria-label="Sortierung">
+          <button data-ansicht="film">Nach Film</button>
+          <button data-ansicht="kino">Nach Kino</button>
+        </div>
+        <div class="row">
+          <input type="search" id="kino-q" placeholder="Film, Kino oder Stadtteil …" autocomplete="off">
+          <select id="kino-fassung" aria-label="Sprachfassung">
+            <option value="">Alle Fassungen</option>
+            <option value="de">Deutsch</option>
+            <option value="ov">Original (OV, OmU)</option>
+          </select>
+          <label class="kfav"><input type="checkbox" id="kino-fav"> ★ Meine Kinos</label>
+        </div>
+      </div>
+      <p class="summary" id="kino-summary" aria-live="polite"></p>
+      <div id="kino-liste" class="list"></div>
+      <div id="kino-hinweis" class="khinweis" hidden></div>
+      <p class="hint" id="kino-stand"></p>
+    </section>
+
     <!-- Merkliste -->
     <section id="view-saved" class="view">
       <p class="hint">Gemerkte Veranstaltungen. Gespeichert nur in diesem Browser.</p>
@@ -230,6 +267,6 @@
   </div>
   <div id="toast" class="toast" hidden><span id="toast-text"></span><button id="toast-undo">Rückgängig</button></div>
 
-  <script src="app.js?v=9" type="module"></script>
+  <script src="app.js?v=10" type="module"></script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 // dabei · Kultur in Hamburg
 // Reines Frontend ohne Build-Schritt. Profil, Bewertungen und Merkliste liegen im localStorage.
 
+import { initKino, zeigeKino } from "./kino.js?v=1";
+
 const CAT_LABEL = { musik: "Musik", buehne: "Bühne", vortrag: "Vortrag & Lesung", comedy: "Comedy", party: "Party", sport: "Sport", ausstellung: "Ausstellung" };
 const SIZE_LABEL = { gross: "großes Haus", mittel: "Club", klein: "kleine Bühne" };
 const DAYS = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
@@ -25,7 +27,7 @@ const state = {
 };
 
 function loadProfile() {
-  const base = { name: "Andreas", cats: {}, tags: {}, venues: {}, artists: "", block: "", learned: {}, ratings: {}, saved: {} };
+  const base = { name: "Andreas", cats: {}, tags: {}, venues: {}, artists: "", block: "", learned: {}, ratings: {}, saved: {}, kinos: {} };
   try { return Object.assign(base, JSON.parse(localStorage.getItem(STORE_KEY) || "{}")); } catch { return base; }
 }
 function saveProfile() { localStorage.setItem(STORE_KEY, JSON.stringify(state.profile)); }
@@ -586,6 +588,7 @@ function show(view) {
   if (view === "profile") renderProfile();
   if (view === "sources") renderSources();
   if (view === "saved") renderSaved();
+  if (view === "kino") zeigeKino();
   window.scrollTo(0, 0);
 }
 
@@ -610,6 +613,10 @@ function bind() {
     setCat(b.dataset.catGo); state.range = "4weeks"; state.shown = PAGE; state.onlyNew = false; state.lastminute = false;
     document.getElementById("lastminute").checked = false;
     syncRangeChips(); show("discover"); renderDiscover();
+  });
+  initKino(() => state.profile, saveProfile);
+  document.querySelectorAll("[data-kino]").forEach((b) => b.onclick = () => {
+    show("kino"); zeigeKino({ tag: b.dataset.kino, zeit: b.dataset.zeit || "all" });
   });
   document.getElementById("shuffle").onclick = renderSurprise;
   const menu = document.getElementById("menu"), menuBtn = document.getElementById("menu-btn");
