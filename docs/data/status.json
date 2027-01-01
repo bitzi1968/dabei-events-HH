@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:05+01:00",
+ "generated": "2027-01-01T18:23+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
@@ -464,6 +464,14 @@
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
    "seconds": 12.0
+  },
+  {
+   "venue": "altonaer-museum",
+   "method": "adapter:museen",
+   "count": 0,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 13.8
   }
  ]
 }

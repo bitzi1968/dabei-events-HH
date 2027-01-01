@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T06:05+01:00",
+"generated": "2027-01-01T18:23+01:00",
 "city": "Hamburg",
 "baseline": "2026-12-17",
 "venues": [
@@ -661,6 +661,17 @@
 ],
 "size": "klein",
 "district": "Altstadt",
+"resale": null
+},
+{
+"id": "altonaer-museum",
+"name": "Altonaer Museum",
+"url": "https://www.shmh.de/altonaer-museum/",
+"categories": [
+"ausstellung"
+],
+"size": "gross",
+"district": "Altona",
 "resale": null
 }
 ],
