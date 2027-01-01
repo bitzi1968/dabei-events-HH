@@ -52,7 +52,7 @@ CATEGORY_FROM_TAGS = {
 
 # Nur für Ausstellungen, weil Wörter wie "Geschichte" sonst auf fast jedes Theaterstück passen
 ART_TAGS = {
-    "malerei": [r"malerei", r"gemälde", r"\bpaint", r"monet\b", r"picasso", r"impressionis", r"expressionis", r"aquarell"],
+    "malerei": [r"maler", r"malerei", r"gemälde", r"\bpaint", r"monet\b", r"picasso", r"impressionis", r"expressionis", r"aquarell"],
     "fotografie": [r"\bfoto", r"photo", r"fotograf"],
     "design": [r"design", r"\bcraft\b", r"kunsthandwerk", r"\bmode\b", r"plakat", r"keramik"],
     "skulptur": [r"skulptur", r"plastik", r"bildhauer", r"sculpt"],

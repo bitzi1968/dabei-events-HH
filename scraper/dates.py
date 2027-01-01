@@ -122,3 +122,29 @@ def parse_german(text: str, ref: date | None = None) -> datetime | None:
 
 def to_iso(dt: datetime | None) -> str | None:
     return dt.isoformat(timespec="minutes") if dt else None
+
+
+def parse_range(text: str) -> tuple[datetime | None, datetime | None]:
+    """Laufzeit wie '02.09.2026 – 14.03.2027', '21. Februar – 6. Juni 2027', 'ab 4.2.2026' oder 'bis 27. Juni 2027'.
+
+    Das Ende zählt bis 23:59 mit. Was die Quelle nicht nennt, ist None.
+    """
+    def last_minute(d: datetime | None) -> datetime | None:
+        return d.replace(hour=23, minute=59) if d else None
+
+    text = " ".join((text or "").split())
+    if re.match(r"(?:ab|seit)\b", text, re.I):
+        return parse_german(text), None
+    if re.match(r"bis\b", text, re.I):
+        return None, last_minute(parse_german(text))
+    parts = re.split(r"\s*(?:[–—-]|\bbis\b)\s*", text)
+    if len(parts) != 2:
+        return None, None
+    start, end = parse_german(parts[0]), parse_german(parts[1])
+    if not start or not end:
+        return None, None
+    if not re.search(r"\d{4}|\.\d{2}$", parts[0]):  # Jahr steht nur beim Ende
+        start = start.replace(year=end.year)
+        if start > end:
+            start = start.replace(year=end.year - 1)
+    return start, last_minute(end)
