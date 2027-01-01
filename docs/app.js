@@ -1,7 +1,7 @@
 // dabei · Kultur in Hamburg
 // Reines Frontend ohne Build-Schritt. Profil, Bewertungen und Merkliste liegen im localStorage.
 
-import { initKino, zeigeKino } from "./kino.js?v=1";
+import { initKino, zeigeKino } from "./kino.js?v=2";
 
 const CAT_LABEL = { musik: "Musik", buehne: "Bühne", vortrag: "Vortrag & Lesung", comedy: "Comedy", party: "Party", sport: "Sport", ausstellung: "Ausstellung" };
 const SIZE_LABEL = { gross: "großes Haus", mittel: "Club", klein: "kleine Bühne" };
