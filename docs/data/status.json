@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-31T06:01+01:00",
+ "generated": "2027-01-01T06:05+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
    "method": "heuristic",
-   "count": 16,
+   "count": 17,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.0
+   "seconds": 2.1
   },
   {
    "venue": "staatsoper",
    "method": "heuristic",
-   "count": 51,
+   "count": 50,
    "error": null,
    "kept_previous": false,
-   "seconds": 6.7
+   "seconds": 7.1
   },
   {
    "venue": "thalia",
@@ -23,15 +23,15 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.7
   },
   {
    "venue": "schauspielhaus",
-   "method": "none",
-   "count": 2,
+   "method": "heuristic",
+   "count": 45,
    "error": null,
-   "kept_previous": true,
-   "seconds": 2.5
+   "kept_previous": false,
+   "seconds": 2.7
   },
   {
    "venue": "kampnagel",
@@ -39,7 +39,7 @@
    "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.1
+   "seconds": 3.0
   },
   {
    "venue": "barclays-arena",
@@ -47,15 +47,15 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.1
+   "seconds": 2.2
   },
   {
    "venue": "sporthalle",
    "method": "error",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sporthalle.hamburg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sporthalle.hamburg', port=443) at 0x7fd90ecf8fb0>, 'Connection to www.sporthalle.hamburg timed out. (connect timeout=30)'))",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sporthalle.hamburg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sporthalle.hamburg', port=443) at 0x7fa6da250f80>, 'Connection to www.sporthalle.hamburg timed out. (connect timeout=30)'))",
    "kept_previous": false,
-   "seconds": 109.9
+   "seconds": 108.0
   },
   {
    "venue": "st-pauli-theater",
@@ -63,7 +63,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.3
+   "seconds": 2.4
   },
   {
    "venue": "schmidts",
@@ -71,31 +71,31 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.0
+   "seconds": 2.2
   },
   {
    "venue": "ernst-deutsch",
    "method": "heuristic",
-   "count": 4,
+   "count": 31,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.9
+   "seconds": 2.2
   },
   {
    "venue": "grosse-freiheit",
    "method": "heuristic",
-   "count": 1,
+   "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.8
+   "seconds": 4.0
   },
   {
    "venue": "docks",
    "method": "heuristic",
-   "count": 2,
+   "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.1
+   "seconds": 2.0
   },
   {
    "venue": "markthalle",
@@ -103,23 +103,23 @@
    "count": 12,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.0
+   "seconds": 3.6
   },
   {
    "venue": "fabrik",
    "method": "jsonld",
-   "count": 114,
+   "count": 113,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.0
+   "seconds": 2.9
   },
   {
    "venue": "uebel-gefaehrlich",
-   "method": "error",
-   "count": 78,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.uebelundgefaehrlich.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.uebelundgefaehrlich.com', port=443): Failed to resolve 'www.uebelundgefaehrlich.com' ([Errno -3] Temporary failure in name resolution)\"))",
-   "kept_previous": true,
-   "seconds": 47.1
+   "method": "microdata",
+   "count": 77,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 26.2
   },
   {
    "venue": "mojo",
@@ -135,15 +135,15 @@
    "count": 12,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.7
+   "seconds": 1.8
   },
   {
    "venue": "knust",
    "method": "heuristic",
-   "count": 156,
+   "count": 155,
    "error": null,
    "kept_previous": false,
-   "seconds": 5.6
+   "seconds": 5.7
   },
   {
    "venue": "kulturkirche",
@@ -151,7 +151,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.2
+   "seconds": 3.1
   },
   {
    "venue": "kammerspiele",
@@ -159,15 +159,15 @@
    "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.9
+   "seconds": 5.3
   },
   {
    "venue": "literaturhaus",
-   "method": "error",
+   "method": "heuristic",
    "count": 11,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.literaturhaus-hamburg.de', port=443): Max retries exceeded with url: /programm/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.literaturhaus-hamburg.de', port=443) at 0x7fd90f8ee900>, 'Connection to www.literaturhaus-hamburg.de timed out. (connect timeout=30)'))",
-   "kept_previous": true,
-   "seconds": 103.7
+   "error": null,
+   "kept_previous": false,
+   "seconds": 2.7
   },
   {
    "venue": "koerber-forum",
@@ -175,7 +175,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.9
+   "seconds": 1.8
   },
   {
    "venue": "planetarium",
@@ -183,12 +183,12 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 2.4
   },
   {
    "venue": "komoedie-winterhude",
    "method": "stream",
-   "count": 258,
+   "count": 255,
    "error": null,
    "kept_previous": false,
    "seconds": 2.9
@@ -196,10 +196,10 @@
   {
    "venue": "ohnsorg",
    "method": "jsonld",
-   "count": 233,
+   "count": 231,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.1
+   "seconds": 2.6
   },
   {
    "venue": "altonaer-theater",
@@ -212,10 +212,10 @@
   {
    "venue": "alma-hoppe",
    "method": "stream",
-   "count": 3,
+   "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.1
   },
   {
    "venue": "quatsch-comedy",
@@ -223,7 +223,7 @@
    "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.5
+   "seconds": 3.6
   },
   {
    "venue": "molotow",
@@ -231,7 +231,7 @@
    "count": 6,
    "error": null,
    "kept_previous": false,
-   "seconds": 8.8
+   "seconds": 8.2
   },
   {
    "venue": "logo",
@@ -239,7 +239,7 @@
    "count": 14,
    "error": null,
    "kept_previous": false,
-   "seconds": 3.3
+   "seconds": 2.5
   },
   {
    "venue": "nochtspeicher",
@@ -247,7 +247,7 @@
    "count": 20,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 2.8
   },
   {
    "venue": "hafenklang",
@@ -255,7 +255,7 @@
    "count": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='hafenklang.club', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hafenklang.club', port=443): Failed to resolve 'hafenklang.club' ([Errno -2] Name or service not known)\"))",
    "kept_previous": false,
-   "seconds": 16.4
+   "seconds": 12.2
   },
   {
    "venue": "golem",
@@ -263,7 +263,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 1.8
+   "seconds": 1.6
   },
   {
    "venue": "birdland",
@@ -271,7 +271,7 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.jazzclub-birdland.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "venue": "stage-club",
@@ -284,10 +284,10 @@
   {
    "venue": "freundlich-kompetent",
    "method": "heuristic",
-   "count": 2,
+   "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.3
+   "seconds": 2.0
   },
   {
    "venue": "haekken",
@@ -295,7 +295,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 3.0
   },
   {
    "venue": "resonanzraum",
@@ -303,7 +303,7 @@
    "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.5
+   "seconds": 1.6
   },
   {
    "venue": "lichthof",
@@ -311,7 +311,7 @@
    "count": 22,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.8
+   "seconds": 4.9
   },
   {
    "venue": "polittbuero",
@@ -319,7 +319,7 @@
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='www.polittbuero.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
    "kept_previous": false,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "venue": "monsun",
@@ -327,7 +327,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 2.1
   },
   {
    "venue": "sprechwerk",
@@ -343,7 +343,7 @@
    "count": 9,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.7
+   "seconds": 8.6
   },
   {
    "venue": "theater-im-hafen",
@@ -351,7 +351,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.8
+   "seconds": 28.6
   },
   {
    "venue": "theater-an-der-elbe",
@@ -359,7 +359,7 @@
    "count": 0,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.4
+   "seconds": 16.5
   },
   {
    "venue": "neue-flora",
@@ -367,7 +367,7 @@
    "count": 4,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.0
+   "seconds": 27.2
   },
   {
    "venue": "operettenhaus",
@@ -375,7 +375,7 @@
    "count": 7,
    "error": null,
    "kept_previous": false,
-   "seconds": 16.0
+   "seconds": 16.2
   },
   {
    "venue": "mehr-theater",
@@ -383,7 +383,7 @@
    "count": 1,
    "error": null,
    "kept_previous": false,
-   "seconds": 2.6
+   "seconds": 2.7
   },
   {
    "venue": "volksparkstadion",
@@ -391,7 +391,7 @@
    "count": 11,
    "error": null,
    "kept_previous": false,
-   "seconds": 4.4
+   "seconds": 4.6
   },
   {
    "venue": "millerntor",
@@ -407,7 +407,7 @@
    "count": 10,
    "error": null,
    "kept_previous": false,
-   "seconds": 31.9
+   "seconds": 43.9
   },
   {
    "venue": "etv-volleyball",
@@ -415,7 +415,7 @@
    "count": 5,
    "error": null,
    "kept_previous": false,
-   "seconds": 19.3
+   "seconds": 16.2
   },
   {
    "venue": "kunsthalle",
@@ -423,7 +423,7 @@
    "count": 3,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.5
+   "seconds": 12.4
   },
   {
    "venue": "deichtorhallen",
@@ -431,7 +431,7 @@
    "count": 2,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.1
+   "seconds": 12.0
   },
   {
    "venue": "mkg",
@@ -439,7 +439,7 @@
    "count": 4,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.1
+   "seconds": 12.0
   },
   {
    "venue": "bucerius",
@@ -447,7 +447,7 @@
    "count": 1,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.1
+   "seconds": 12.0
   },
   {
    "venue": "kunstverein",
@@ -455,7 +455,7 @@
    "count": 2,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.1
+   "seconds": 12.0
   },
   {
    "venue": "kunsthaus",
@@ -463,7 +463,7 @@
    "count": 1,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kunstmeile-hamburg.de/ausstellungen",
    "kept_previous": true,
-   "seconds": 12.1
+   "seconds": 12.0
   }
  ]
 }
