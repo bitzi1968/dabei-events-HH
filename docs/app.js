@@ -69,7 +69,8 @@ const daysLeft = (ev) => Math.round((startOfDay(ev.end) - startOfDay(new Date())
 const exhEnding = (ev) => !!ev.end && exhRunning(ev) && daysLeft(ev) <= ENDING_DAYS;
 // Der Tag, auf den es ankommt: bei laufenden Ausstellungen das Ende, sonst der Beginn
 const keyDate = (ev) => (isExh(ev) && ev.end && exhRunning(ev) ? ev.end : ev.start);
-const byKeyDate = (a, b) => new Date(keyDate(a)) - new Date(keyDate(b));
+const openEnd = (ev) => isExh(ev) && !ev.end && exhRunning(ev); // läuft, Ende nicht bekannt
+const byKeyDate = (a, b) => openEnd(a) - openEnd(b) || new Date(keyDate(a)) - new Date(keyDate(b));
 const longDate = (d) => new Date(d).toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" });
 function exhMatches(ev) {
   if (ev.end && new Date(ev.end) < new Date()) return false;
@@ -176,7 +177,7 @@ function onsaleInfo(ev) {
   if (pub) return { soon: pub, text: `Vorverkauf ab ${fmt(pub)}` };
   return null;
 }
-const upcoming = () => state.data.events.filter((e) => new Date(e.end || e.start) >= new Date(Date.now() - 3 * 3600e3) && !e.cancelled);
+const upcoming = () => state.data.events.filter((e) => openEnd(e) && !e.cancelled || new Date(e.end || e.start) >= new Date(Date.now() - 3 * 3600e3) && !e.cancelled);
 
 // ---------- Restkarten ----------
 const ABENDKASSE = { buehne: "Theater geben oft ab etwa einer Stunde vor Beginn zurückgegebene Karten an der Abendkasse ab.",
@@ -250,7 +251,8 @@ function filtered() {
     // Zeitnahe Termine leicht bevorzugen, damit "Passt zu mir" nicht nur Langfristiges zeigt
     const now = Date.now();
     out.sort((a, b) => {
-      const da = (new Date(keyDate(a.ev)) - now) / 864e5, db = (new Date(keyDate(b.ev)) - now) / 864e5;
+      const days = (ev) => openEnd(ev) ? 365 : (new Date(keyDate(ev)) - now) / 864e5;
+      const da = days(a.ev), db = days(b.ev);
       return (b.sc.s - 0.02 * db) - (a.sc.s - 0.02 * da) || a.ev.start.localeCompare(b.ev.start);
     });
   }
@@ -259,6 +261,7 @@ function filtered() {
 
 function fmtDate(ev) {
   const d = new Date(keyDate(ev));
+  if (openEnd(ev)) return { day: "läuft", date: "offen", time: "" };
   if (isExh(ev)) {
     const year = d.getFullYear();
     return { day: exhRunning(ev) ? "bis" : "ab", date: `${d.getDate()}.${d.getMonth() + 1}.`, time: year === new Date().getFullYear() ? "" : String(year) };
@@ -298,8 +301,8 @@ function eventCard(ev, sc) {
   const a = node.querySelector(".title a");
   a.textContent = ev.title;
   a.href = ev.url;
-  node.querySelector(".desc").textContent = ev.subtitle || ev.description
-    || (isExh(ev) && ev.end ? `${longDate(ev.start)} bis ${longDate(ev.end)}` : "");
+  node.querySelector(".desc").textContent = ev.subtitle || (!isExh(ev) ? ev.description || ""
+    : ev.start_known === false ? `Läuft bis ${longDate(ev.end)}` : ev.end ? `${longDate(ev.start)} bis ${longDate(ev.end)}` : `Ab ${longDate(ev.start)}, Ende offen`);
   const tags = node.querySelector(".tags");
   ev.tags.slice(0, 5).forEach((t) => { const s = document.createElement("span"); s.textContent = t; tags.append(s); });
   if (ev.price) { const s = document.createElement("span"); s.textContent = ev.price; tags.append(s); }

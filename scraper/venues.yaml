@@ -10,7 +10,8 @@
 #   district    Stadtteil
 #   adapter     optional: spezieller Parser in scraper/adapters/<adapter>.py
 #               ohne Angabe: generische Erkennung (schema.org JSON-LD, Microdata, iCal)
-#   house       nur adapter kunstmeile: Kurzname des Hauses in der Adresse
+#   site        nur adapter museen: shmh, markk oder barlach
+#   house       adapter kunstmeile: Kurzname des Hauses in der Adresse; site shmh: Name des Hauses auf der Seite
 #   default_tags nur Ausstellungen: Stichworte, wenn der Titel keine hergibt
 #   resale      optional: offizielle Restkarten/Warteliste/Ticketbörse der Spielstätte
 #   enabled     false = vorübergehend aus
@@ -519,6 +520,42 @@ venues:
     url: https://www.shmh.de/altonaer-museum/
     program: []
     adapter: museen
+    site: shmh
+    house: Altonaer Museum
     categories: [ausstellung]
+    default_tags: [geschichte]
     size: gross
-    district: Altona
+    district: Ottensen
+
+  - id: museum-der-arbeit
+    name: Museum der Arbeit
+    url: https://www.shmh.de/museum-der-arbeit/
+    program: []
+    adapter: museen
+    site: shmh
+    house: Museum der Arbeit
+    categories: [ausstellung]
+    default_tags: [geschichte]
+    size: gross
+    district: Barmbek
+
+  - id: markk
+    name: MARKK – Museum am Rothenbaum
+    url: https://markk-hamburg.de/
+    program: []
+    adapter: museen
+    site: markk
+    categories: [ausstellung]
+    default_tags: [geschichte]
+    size: gross
+    district: Rotherbaum
+
+  - id: barlach-haus
+    name: Ernst Barlach Haus
+    url: https://www.barlach-haus.de/
+    program: []
+    adapter: museen
+    site: barlach
+    categories: [ausstellung]
+    size: mittel
+    district: Othmarschen

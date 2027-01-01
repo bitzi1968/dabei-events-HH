@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:23+01:00",
+ "generated": "2027-01-01T18:25+01:00",
  "venues": [
   {
    "venue": "elbphilharmonie",
@@ -468,10 +468,34 @@
   {
    "venue": "altonaer-museum",
    "method": "adapter:museen",
-   "count": 0,
+   "count": 3,
    "error": null,
    "kept_previous": false,
-   "seconds": 13.8
+   "seconds": 0.1
+  },
+  {
+   "venue": "museum-der-arbeit",
+   "method": "adapter:museen",
+   "count": 5,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "markk",
+   "method": "adapter:museen",
+   "count": 4,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
+  },
+  {
+   "venue": "barlach-haus",
+   "method": "adapter:museen",
+   "count": 2,
+   "error": null,
+   "kept_previous": false,
+   "seconds": 0.0
   }
  ]
 }
