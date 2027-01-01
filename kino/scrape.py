@@ -25,6 +25,7 @@ from protego import Protego
 
 sys.path.insert(0, str(Path(__file__).parent))
 import quellen  # noqa: E402
+from bewertung import ergaenzen  # noqa: E402
 from titel import gruppieren  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -175,6 +176,7 @@ def main() -> int:
     f.ende()
 
     filme, shows = gruppieren(alle)
+    ergaenzen(filme, f, heute)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     daten = {"generated": jetzt.isoformat(timespec="minutes"), "cinemas": sorted(liste, key=lambda c: c["name"].lower()), "films": filme,
              # [Film, Kino, Start, Fassung, Zusatz, Link, ausverkauft]
