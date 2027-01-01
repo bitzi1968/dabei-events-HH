@@ -210,11 +210,17 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
     for ev in raw:
         title = RE_CAT_SUFFIX.sub("", (ev.get("title") or "").strip()).strip()
         start = parse_iso(ev.get("start") or "")
+        # "bis 27. Juni": Beginn unbekannt, läuft aber schon. Fester Platzhalter, damit die ID gleich bleibt
+        start_known = bool(start)
+        if not start and ev.get("_category") == "ausstellung" and ev.get("end"):
+            start = datetime(2026, 1, 1, tzinfo=TZ)
         if not title or not start:
             continue
         end = parse_iso(ev.get("end") or "") if ev.get("end") else None
+        # Ausstellungen ohne Enddatum ("ab 4.2.") laufen, solange die Quelle sie als aktuell führt
+        open_end = ev.get("_category") == "ausstellung" and not end
         # Laufende Mehrtages-Events behalten, vergangene verwerfen
-        if (end or start + timedelta(hours=4)) < now or start > horizon:
+        if (not open_end and (end or start + timedelta(hours=4)) < now) or start > horizon:
             continue
         key = (title.lower(), start.isoformat())
         if key in seen:
@@ -231,6 +237,7 @@ def normalize(raw: list[dict], venue: dict, now: datetime) -> list[dict]:
             "venue": venue["id"],
             "start": start.isoformat(timespec="minutes"),
             "end": end.isoformat(timespec="minutes") if end else None,
+            **({} if start_known else {"start_known": False}),
             "has_time": not (start.hour == 0 and start.minute == 0),
             "category": category,
             "tags": tags,
@@ -319,7 +326,9 @@ def main() -> int:
         kept_old = False
         if not events and previous.get(venue["id"]):
             # Bei Fehlern alte (noch nicht vergangene) Daten behalten
-            events = [e for e in previous[venue["id"]] if parse_iso(e.get("end") or e["start"]) >= now - timedelta(hours=4)]
+            events = [e for e in previous[venue["id"]]
+                      if (e["category"] == "ausstellung" and not e.get("end"))
+                      or parse_iso(e.get("end") or e["start"]) >= now - timedelta(hours=4)]
             kept_old = bool(events)
         all_events += events
         status.append({
