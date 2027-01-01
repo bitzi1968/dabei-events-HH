@@ -1,0 +1,790 @@
+<!DOCTYPE HTML>
+<html dir="ltr" lang="de-de">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/template/css/uikit.css" rel="stylesheet" type="text/css"/>
+<link href="/template/css/style.css?20200519" rel="stylesheet" type="text/css"/>
+<link href="/template/css/fonts.css" rel="stylesheet" type="text/css"/>
+<script src="/template/js/jquery-3.1.1.min.js" type="text/javascript"></script>
+<script src="/template/js/uikit.min.js" type="text/javascript"></script>
+<script src="/template/js/components/lightbox.min.js" type="text/javascript"></script>
+<script src="/template/js/theme.js" type="text/javascript"></script>
+<link href="/gifs/favicon.ico" rel="shortcut icon"/>
+<link href="/gifs/favicon.png" rel="icon" sizes="16x16" type="image/png"/>
+<!--     <link href="/gifs/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" /> -->
+<title>B-Movie - Programm</title><meta content="das aktuelle Kino-Programm fÃ¼r Hamburg-St. Pauli" name="description"/></head>
+<body class="tm-page-home tm-color-blue tm-no-js">
+<div class="uk-container uk-container-center" id="tm-main-container">
+<div class="tm-header">
+<a class="uk-navbar-toggle uk-visible-small" data-uk-offcanvas="" href="#offcanvas"></a>
+<div class="tm-logo uk-text-center">
+<a class="uk-display-block" href="/"><img alt="B-Movie - das Kino auf Hamburg-St. Pauli" height="100" src="/template/images/logo.svg" width="234"/></a>
+</div>
+<div class="tm-header-info">
+                B-Movie - das Kino auf St. Pauli<br/>
+                im Hinterhof, ohne Werbung und in 2D!
+            </div>
+</div>
+<nav class="tm-nav-main uk-hidden-small">
+<ul class="uk-text-center">
+<li><a href="/">home</a></li><li class="tm-nav-main-active"><a href="/programm/">programm</a></li><li><a href="/kino/">das kino</a></li><li><a href="/kontakt/">kontakt</a></li> </ul>
+</nav>
+<div class="tm-top-content">
+<h1 class="uk-h3">Unser Programm im Januar 2027</h1>
+<div class="uk-panel uk-panel-box tm-panel-box-dark tm-panel-box-opt-small">
+<div class="uk-grid uk-grid-medium" data-uk-grid-margin="">
+<div class="uk-width-medium-2-5">
+<img alt="Programmbild January 2027: KATERSTIMMUNG" src="/npgifs/27_01/Titelbild 2_g.jpg"/>
+<p class="uk-margin-large-top">
+</p>
+</div>
+<div class="uk-width-medium-3-5">
+<h2 class="uk-h1">KATERSTIMMUNG</h2>
+<p>Hängt ihr noch in den Seilen von der Silvesterbowle? Kein Problem. Wir verscheuchen sämtliche Kater und bringen sie ins flauschige B-Movie. Wem der triste Januar schwerfällt, darf bei uns zum Trost mit den unterschiedlichsten filmischen Kätzchen herumtollen. Ob garstig mit Peitsche in "Batman Returns", hoch oben im Weltraum mit einem "Alien" in den Krallen oder magisch mit Brille in dem tschechoslowakischen Fantasyfilm "Wenn der Kater kommt" - ein passender Stubenkater ist bestimmt für euch dabei.<br/>
+<br/>
+Aber Vorsicht: Nicht immer landen alle auf allen Vieren. In "Die Katze" geht ein Banküberfall mächtig in die Binsen, und in "Sid and Nancy" kittet eine adoptierte Kitty keine ungesunde Liebesbeziehung. Wenn ihr jedoch die Sommersonne vermisst, schleicht einfach mit Kedi durch die Gassen und über die Märkte Istanbuls.<br/>
+<br/>
+Also leckt eure Tatzen und kommt in unseren cineastischen KitKatClub.<br/>
+</p>
+</div>
+</div>
+</div>
+</div><div class="tm-programm uk-margin-xlarge-top">
+<table class="uk-table tm-programm-tabelle" id="tabelle">
+<tbody><tr id="tag0701">
+<th>
+<span class="tm-programm-tag">Donnerstag,</span><br/>
+<span class="tm-programm-datum">07.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923734">Der Aktuelle: FLYING TIGERS</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10989"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag0901">
+<th>
+<span class="tm-programm-tag">Samstag,</span><br/>
+<span class="tm-programm-datum">09.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923734">Der Aktuelle: FLYING TIGERS</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10990"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr><tr>
+<td class="tm-programm-uhrzeit">22:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923735">Q-Movie-Bar: MÄDCHEN IN UNIFORM</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10992"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag1001">
+<th>
+<span class="tm-programm-tag">Sonntag,</span><br/>
+<span class="tm-programm-datum">10.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">18:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923729">BATMAN RETURNS</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10980"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag1201">
+<th>
+<span class="tm-programm-tag">Dienstag,</span><br/>
+<span class="tm-programm-datum">12.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923736">Dokumentarfilmsalon: EIN NOBODY GEGEN PUTIN</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10993"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag1401">
+<th>
+<span class="tm-programm-tag">Donnerstag,</span><br/>
+<span class="tm-programm-datum">14.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923730">WENN DER KATER KOMMT</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10982"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag1601">
+<th>
+<span class="tm-programm-tag">Samstag,</span><br/>
+<span class="tm-programm-datum">16.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">19:30</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923731">ALIEN</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10984"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr><tr>
+<td class="tm-programm-uhrzeit">22:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923732">SID AND NANCY</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10986"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag1701">
+<th>
+<span class="tm-programm-tag">Sonntag,</span><br/>
+<span class="tm-programm-datum">17.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">18:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923741">DIE KATZE</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=11001"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2001">
+<th>
+<span class="tm-programm-tag">Mittwoch,</span><br/>
+<span class="tm-programm-datum">20.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923739">HÖRBAR : the field recording duo / tba </a>
+</div>
+<div class="tm-programm-typ">Hörbar</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10996"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2101">
+<th>
+<span class="tm-programm-tag">Donnerstag,</span><br/>
+<span class="tm-programm-datum">21.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923732">SID AND NANCY</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10987"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2301">
+<th>
+<span class="tm-programm-tag">Samstag,</span><br/>
+<span class="tm-programm-datum">23.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">19:30</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923729">BATMAN RETURNS</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10981"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr><tr>
+<td class="tm-programm-uhrzeit">22:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923730">WENN DER KATER KOMMT</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10983"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr><tr>
+<td class="tm-programm-uhrzeit">23:59</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923738">Midnight Movie: KATZENMENSCHEN</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10995"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2401">
+<th>
+<span class="tm-programm-tag">Sonntag,</span><br/>
+<span class="tm-programm-datum">24.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">18:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923733">KEDI</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10988"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2601">
+<th>
+<span class="tm-programm-tag">Dienstag,</span><br/>
+<span class="tm-programm-datum">26.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923737">Dokumentarfilmsalon:  DEAR BEAUTIFUL BELOVED</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10994"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2701">
+<th>
+<span class="tm-programm-tag">Mittwoch,</span><br/>
+<span class="tm-programm-datum">27.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">18:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923739">HÖRBAR : Hamburg Free-Improv Community </a>
+</div>
+<div class="tm-programm-typ">Hörbar</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10997"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2801">
+<th>
+<span class="tm-programm-tag">Donnerstag,</span><br/>
+<span class="tm-programm-datum">28.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923731">ALIEN</a>
+</div>
+<div class="tm-programm-typ">Film</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10985"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag2901">
+<th>
+<span class="tm-programm-tag">Freitag,</span><br/>
+<span class="tm-programm-datum">29.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">20:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923739">HÖRBAR : tba</a>
+</div>
+<div class="tm-programm-typ">Hörbar</div>
+<div class="tm-programm-link"><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10998"><i class="uk-icon-check-circle-o"></i> reservieren</a></div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag3001">
+<th>
+<span class="tm-programm-tag">Samstag,</span><br/>
+<span class="tm-programm-datum">30.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">11:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923740">DANGER ZONE Independent Film Festival 2027</a>
+</div>
+<div class="tm-programm-typ">Festival</div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr><tr id="tag3101">
+<th>
+<span class="tm-programm-tag">Sonntag,</span><br/>
+<span class="tm-programm-datum">31.01.</span>
+</th>
+<td>
+<table class="uk-table tm-programm-tabelle-content"><tr>
+<td class="tm-programm-uhrzeit">12:00</td>
+<td class="tm-programm-infos">
+<div class="uk-grid uk-grid-small">
+<div class="tm-programm-titel">
+<a class="tm-color" data-uk-smooth-scroll="" href="#info-9923740">DANGER ZONE Independent Film Festival 2027</a>
+</div>
+<div class="tm-programm-typ">Festival</div>
+</div>
+</td>
+</tr></table>
+</td>
+</tr></tbody>
+</table>
+</div><div class="tm-programm-details uk-margin-xlarge-top"><h2 class="uk-h3">Die Veranstaltungen im Einzelnen</h2><div class="tm-programm-detail" id="info-9923734">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">Der Aktuelle: FLYING TIGERS</h3>
+<p><strong>DE/IN, 2026, 105 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Digitale Projektion (DCP Standard)">DCP</a></strong></p>
+<p>Regie: Madhusree Dutta</p>
+<p>Flying Tigers ist ein Film über Erinnerung, Krieg und Infrastruktur. Madhusree Dutta spürt einem historischen Fragment nach, aufgetaucht durch die Alzheimer-Erkrankung ihrer Mutter. Zusammen mit der Medientheoretikerin Mi You und dem Autor Purav Goswami begibt sie sich auf eine Reise voller Wendungen, auf der sie das Ende der Distanz erforschen.</p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Donnerstag, 07. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10989"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Samstag, 09. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10990"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/21_FlyingTiger1_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/21_FlyingTiger1.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/21_FlyingTiger2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/21_FlyingTiger2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/21_FlyingTiger3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/21_FlyingTiger3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/__pong_film_2026_FLYING_TIGERS_Still_04_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/__pong_film_2026_FLYING_TIGERS_Still_04.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923735">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">Q-Movie-Bar: MÄDCHEN IN UNIFORM</h3>
+<p><strong>DE, 1931, 96 Min., <a href="/kino/formate" style="cursor: help;" title="Originalfassung ohne Untertitel">OV</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Leontine Sagan<br/>Darsteller*innen: Hertha Thiele, Dorothea Wieck, Emilia Unda</p>
+<p><br/>
+In einem Stift für höhere Töchter in Potsdam weht noch Anfang der 1930er der alte preußische Ungeist, geprägt von Drill und wenig menschlicher Nähe. Töchter aus Offiziersfamilien sollen hier zu Soldatenmüttern erzogen werden. Die 14-jährige Manuela leidet unter dieser Erziehung und fühlt sich stark zu einer jungen Lehrerin hingezogen. Nachdem sie ungewollt betrunken öffentlich ihre Liebe äußert, werden sie und die von ihr geliebte Frau, Fräulein von Bernburg, massiven Repressionen der Oberin ausgesetzt.<br/>
+<br/>
+Leontine Sagans "Mädchen in Uniform" aus dem Jahr 1931 ist einer der ersten Spielfilme, die Liebe zwischen Frauen zeigen. Sagan verfilmte ein Theaterstück Christa Winsloes, die auch das Drehbuch schrieb. Die Reaktionen der Filmkritik der Weimarer Republik waren in der Mitte und links positiv, von rechts deutlich negativ. Für alle standen dabei eher die Erziehung als das Begehren im Mittelpunkt, während die lesbischen Bezüge offenkundig sind. Die beiden lesbischen Künstlerinnen haben damit ein fortschrittlicheres Werk geschaffen, als es die bekanntere, deutlich repressive Verfilmung mit Romy Schneider von 1956 ist.</p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Samstag, 09. Januar, 22:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10992"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><img alt="" class="tm-programm-cover" src="/npgifs/27_01/-"/>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923729">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">BATMAN RETURNS</h3>
+<p><strong>US, 1992, 126 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Tim Burton<br/>Darsteller*innen: Michael Keaton, Michelle Pfeiffer, Danny DeVito</p>
+<p>Im Schnee von Gotham City kriecht der groteske Pinguin aus der Kanalisation. Zeit für Tim Burtons Bruce Wayne, das zweite Mal sein Fledermaus-Kostüm aus der Batcave zu kramen. Diesmal wird es kompliziert: Catwoman fährt ihre Krallen aus und hat eigene Pläne. Während die Kinowelt auf "The Batman 2" wartet, zeigen wir euch diese brillant dekorierte DC-Fortsetzung.<br/>
+</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=repBHGIny0c">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Sonntag, 10. Januar, 18:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10980"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Samstag, 23. Januar, 19:30 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10981"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/Batman_Returns_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Batman_Returns.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/BatmanReturns2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/BatmanReturns2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/BatmanReturns3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/BatmanReturns3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/BatmanReturns4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/BatmanReturns4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923736">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">Dokumentarfilmsalon: EIN NOBODY GEGEN PUTIN</h3>
+<p><strong>DK, 2025, 90 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: David Borenstein, Pavel Talankin</p>
+<p>Pavel "Pasha" Talankin ist Lehrer und Videograf an einer Schule in Karabasch, einer Industriestadt im Ural. Mit dem russischen Angriff auf die Ukraine verändert sich der Schulalltag dort grundlegend. Patriotische Unterrichtseinheiten, Fahnenappelle und militärische Rituale halten Einzug. Über zwei Jahre dokumentiert Pasha, wie Kinder und Jugendliche auf Krieg und Gehorsam vorbereitet werden und sich die Schule zu einem Instrument staatlicher Propaganda entwickelt.<br/>
+<br/>
+Mit Gast.</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=aPSa_B1kMYE">Trailer</a><br/><br/><a class="tm-programm-info-link" href="https://www.wfilm.de/ein-nobody-gegen-putin/  ">Webseite</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Dienstag, 12. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10993"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/wfilm_nobody_01_web_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/wfilm_nobody_01_web.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/wfilm_nobody_02_web_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/wfilm_nobody_02_web.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/wfilm_nobody_03_web_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/wfilm_nobody_03_web.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/wfilm_nobody_04_web_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/wfilm_nobody_04_web.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923730">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">WENN DER KATER KOMMT</h3>
+<p><strong>1963, CS, 109 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Vojtech Jasny<br/>Darsteller*innen: Vlastimil Brodsky, Jirí Sovák, Emília Vásáryová</p>
+<p>Wenn der Kater eines Wanderzirkus' seine Sonnenbrille abnimmt, wird es bunt in der Kleinstadt: Sein Blick enthüllt die wahre Natur der Menschen und taucht Heuchler, Diebe und Verliebte in grelle Farben. Was als harmloses Märchen beginnt, kippt schnell in eine subversiv-witzige Satire über Bigotterie und Machtmissbrauch. Ein visuell berauschendes Juwel des tschechoslowakischen Kinos. <br/>
+</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=6NSoSFWf_U4">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Donnerstag, 14. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10982"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Samstag, 23. Januar, 22:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10983"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/WennderKaterkommt_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/WennderKaterkommt.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/WennderKaterkommt2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/WennderKaterkommt2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/WennderKaterkommt4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/WennderKaterkommt4.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/WennderKaterkommt3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/WennderKaterkommt3.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923731">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">ALIEN</h3>
+<p><strong>US, 1979, 117 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Ridley Scott<br/>Darsteller*innen: Sigourney Weaver, John Hurt, Harry Dean Stanton</p>
+<p>Ein Notruf lockt den Raumfrachter Nostromo zu dem unerforschten Mond LV-426. Dort saugt sich ein Organismus an einem Crewmitglied fest. Auf der Krankenstation bricht aus dem Brustkorb des Mannes eine schleimige und fiese Kreatur - der Bodyhorror beginnt. Mit einer Harpune und dem Schiffskater Jonesy fährt Offizierin Ripley die Krallen aus und versucht, wieder Ordnung in den Weltraum zu bringen. </p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=4lRNBd8Vook">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Samstag, 16. Januar, 19:30 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10984"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Donnerstag, 28. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10985"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/Alien_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Alien.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Alien2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Alien2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Alien3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Alien3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Alien4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Alien4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923732">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">SID AND NANCY</h3>
+<p><strong>US, 1986, 97 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit englischen Untertiteln">OmeU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Alex Kox<br/>Darsteller*innen: Gary Oldman, Chloe Webb, Courtney Love</p>
+<p>Sid Vicious liebt Heroin, Aufmerksamkeit und Nancy Spungen. Der biografische Film rekonstruiert schonungslos die toxische Beziehung des Sex-Pistols-Bassers von den Rinnsteinen Londons bis vor die Bühnen New York Citys. Immer wieder taucht dabei ein getigertes Kätzchen auf, dass Nancy in einem Karton auf einem Punk-Konzert findet.<br/>
+</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=TubehkbjOuI">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Samstag, 16. Januar, 22:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10986"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Donnerstag, 21. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10987"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/SidNancy_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/SidNancy.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/SidandNancy2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/SidandNancy2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/SidandNancy3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/SidandNancy3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/SidandNancy4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/SidandNancy4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923741">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">DIE KATZE</h3>
+<p><strong>DE, 1988, 118 Min., <a href="/kino/formate" style="cursor: help;" title="Originalfassung ohne Untertitel">OV</a>, <a href="/kino/formate" style="cursor: help;" title="Digitale Projektion (DCP Standard)">DCP</a></strong></p>
+<p>Regie: Dominik Graf<br/>Darsteller*innen: Götz George, Gudrun Landgrebe, Martin Semmelrogge, Ralf Richter</p>
+<p>Während der Geiselnahme in einer Düsseldorfer Bankfiliale geht vieles schief, und nur wenige kommen ungeschoren davon. Dominik Grafs Neo-Noir-Reißer brachte Ende der 80er Jahre Schwung in die biedere Tristesse des deutschen Kinos. Ein kompromissloser Genre-Klassiker mit Wanzen, Betäubungsgas und derber Sprache. <br/>
+</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=KdhlJLJUiYg">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Sonntag, 17. Januar, 18:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=11001"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/DieKatze_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/DieKatze.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/DieKatze2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/DieKatze2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/DieKatze3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/DieKatze3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/DieKatze4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/DieKatze4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923739">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">HÖRBAR</h3>
+<p>Zentraler Treffpunkt für experimentelle Musik, <a href="www.hoerbar-ev.de">www.hoerbar-ev.de</a>.</p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Mittwoch, 20. Januar, 20:00 Uhr : the field recording duo / tba </td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10996"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Mittwoch, 27. Januar, 18:00 Uhr : Hamburg Free-Improv Community </td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10997"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr><tr>
+<td>Freitag, 29. Januar, 20:00 Uhr : tba</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10998"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><img alt="HÃ¶rbar" src="/gifs/startseite/logo_hoerbar.png"/>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923738">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">Midnight Movie: KATZENMENSCHEN</h3>
+<p><strong>US, 1942, 73 Min., <a href="/kino/formate" style="cursor: help;" title="Digitale Projektion (DCP Standard)">DCP</a></strong></p>
+<p>Regie: Jacques Tourneur<br/>Darsteller*innen: Simone Simon, Kent Smith, Tom Conway</p>
+<p>Der US-Amerikaner Oliver verliebt sich in die Serbin Irena, die überzeugt ist, dass auf ihrer Familie ein Fluch lastet: Wenn sie starke Emotionen fühlt, verwandelt sie sich in eine Raubkatze. Ein subtiler Klassiker, in dem der erste Jump Scare der Horrorgeschichte zu sehen ist.</p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Samstag, 23. Januar, 23:59 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10995"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><img alt="" class="tm-programm-cover" src="/npgifs/27_01/."/>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923733">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">KEDI</h3>
+<p><strong>TR, 2016, 79 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Digitale Projektion (DCP Standard)">DCP</a></strong></p>
+<p>Regie: Ceyda Torun<br/>Darsteller*innen: Yarman Barlas, Sari, Arzu Göl</p>
+<p>Ein Porträt Istanbuls mit seinen liebevollen Einwohner*innen, betrachtet aus der Perspektive von sieben wild streunenden Katzen. Ceyda Toruns preisgekrönter und herzerwärmender Dokumentarfilm weckt den unbedingten Wunsch, selbst am Bosporus in der Sonne durch die alten Gassen, durch den Hafen und über Märkte zu schleichen.<br/>
+<br/>
+Zu Gast ist Stephanie Bauche vom Hamburger Tierschutzverein.</p><p><a class="tm-programm-info-link" href="https://www.youtube.com/watch?v=vTCXDcePzv0">Trailer</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Sonntag, 24. Januar, 18:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10988"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/Kedi_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Kedi.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Kedi2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Kedi2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Kedi3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Kedi3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Kedi4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Kedi4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923737">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">Dokumentarfilmsalon:  DEAR BEAUTIFUL BELOVED</h3>
+<p><strong>AT, 2024, 100 Min., <a href="/kino/formate" style="cursor: help;" title="Original mit Untertiteln">OmU</a>, <a href="/kino/formate" style="cursor: help;" title="Projektion von BluRay (meist) oder DVD, manchmal auch eine Video-Datei (mp4, mov o.Ã¤.) vom Rechner">digital</a></strong></p>
+<p>Regie: Juri Rechinsky</p>
+<p>Der Krieg in der Ukraine lässt Häuser zu Staub und Tote zu Zahlen werden. Während die kriegerischen Auseinandersetzungen an der Front traumatisierende Alltäglichkeit geworden sind, entwickeln sich in der ukrainischen Bevölkerung neue Strukturen der Fürsorge: Alte und Alleinstehende werden evakuiert, neue Krankenstationen errichtet, Fluchtrouten kollektiv organisiert und Leichen geborgen, um beerdigt werden zu können. Der Film dokumentiert diese Versuche, jenen Menschen Respekt und Sicherheit zurückzugeben, denen diese gewaltsam genommen wurden, und zeigt die unermüdliche Arbeit, die im Abseits der Berichterstattung oft ungesehen bleibt.<br/>
+<br/>
+Mit Gast.</p><p><a class="tm-programm-info-link" href="https://vimeo.com/978124827">Trailer</a><br/><br/><a class="tm-programm-info-link" href="https://www.horseandfruits.com/portfolio/dear-beautiful-beloved/ ">Webseite</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Dienstag, 26. Januar, 20:00 Uhr</td>
+<td><a class="tm-link-action" href="/kontakt/vorbestellung?vnr=10994"><i class="uk-icon-check-circle-o"></i> reservieren</a></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><a data-uk-lightbox="" href="/npgifs/27_01/Dear_Beautiful_Beloved_Still1_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Dear_Beautiful_Beloved_Still1.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Dear_Beautiful_Beloved_Still2_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Dear_Beautiful_Beloved_Still2.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Dear_Beautiful_Beloved_Still3_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Dear_Beautiful_Beloved_Still3.jpg"/></a><a data-uk-lightbox="" href="/npgifs/27_01/Dear_Beautiful_Beloved_Still4_g.jpg"><img alt="" class="tm-programm-bild" src="/npgifs/27_01/Dear_Beautiful_Beloved_Still4.jpg"/></a>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div><div class="tm-programm-detail" id="info-9923740">
+<div class="uk-grid uk-flex uk-grid-medium">
+<div class="uk-width-1-1 tm-programm-info tm-textblock" id="tm-programm-info-">
+<h3 class="uk-h2">DANGER ZONE Independent Film Festival 2027</h3>
+<p>Bereits zum dritten Mal zeigt das DANGER ZONE gefährlich gute Independent- und Underground-Filme aus Hamburg und der ganzen Welt: ein Wochenende, zwölf Blöcke, 44 Filme. Am Sonntagabend verleiht die Festivaljury den UFO Award. </p><p><a class="tm-programm-info-link" href="https://www.filmfatal.de/danger-zone-festival">Webseite</a><br/><br/><a class="tm-programm-info-link" href="https://indiefilmshop.de/tickets">Tickets</a><br/></p>
+<div class="uk-panel uk-panel-box tm-panel-box-dark uk-display-inline-block uk-margin-large-top tm-panel-box-opt-small">
+<table class="uk-table uk-table-condensed tm-programm-zeiten"><tr>
+<td>Samstag, 30. Januar, 11:00 Uhr</td>
+<td></td>
+</tr><tr>
+<td>Sonntag, 31. Januar, 12:00 Uhr</td>
+<td></td>
+</tr></table>
+</div>
+</div>
+<div class="tm-programm-bilder uk-width-1-1 uk-flex-order-first-small uk-clearfix"><img alt="" class="tm-programm-cover" src="/npgifs/27_01/."/>
+<!--
+            <img class="tm-programm-cover" alt="" src="images/programm/programm/film-cover.jpg" />
+            <a href="images/programm/programm/film-pic-1-gross.jpg" data-uk-lightbox><img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-1.jpg" /></a>
+            <img class="tm-programm-bild" alt="" src="images/programm/programm/film-pic-2.jpg" />
+-->
+</div>
+<div class="tm-programm-to-top uk-width-1-1"></div>
+</div>
+</div></div></div>
+<div class="tm-footer uk-container uk-container-center">
+<div class="tm-footer" id="tm-footer">
+<div class="uk-grid" data-uk-grid-margin="">
+<div class="uk-width-medium-1-2">
+<em>B-Movie, BrigittenstraÃe 5, 20359 Hamburg (v8.3)</em>
+</div>
+<div class="uk-width-medium-1-2 uk-text-right">
+<ul class="uk-subnav">
+<li><a href="/kontakt">kontakt / impressum</a></li>
+<li><a href="/kontakt/datenschutz">datenschutz</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="uk-offcanvas" id="offcanvas">
+<div class="uk-offcanvas-bar">
+<ul class="uk-nav uk-nav-offcanvas">
+<li><a href="/">home</a></li><li class="uk-active"><a href="/programm/">programm</a></li><li><a href="/kino/">das kino</a></li><li><a href="/kontakt/">kontakt</a></li> </ul>
+</div>
+</div>
+<!-- Piwik -->
+<script type="text/javascript">
+        var pkBaseURL = (("https:" == document.location.protocol) ? "https://www.b-movie.de/piwik/" : "http://www.b-movie.de/piwik/");
+        document.write(unescape("%3Cscript src='" + pkBaseURL + "piwik.js' type='text/javascript'%3E%3C/script%3E"));
+        </script><script type="text/javascript">
+        try {
+        var piwikTracker = Piwik.getTracker(pkBaseURL + "piwik.php", 1);
+        piwikTracker.trackPageView();
+        piwikTracker.enableLinkTracking();
+        } catch( err ) {}
+    </script>
+<!-- End Piwik Tracking Code -->
+</body>
+</html>

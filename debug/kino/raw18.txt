@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/images/favicon/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/images/favicon/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/images/favicon/favicon.ico" rel="shortcut icon"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/images/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="MyWebSite" name="apple-mobile-web-app-title"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/images/favicon/site.webmanifest" rel="manifest"/>
+<script data-website-id="d29697ee-e883-4e4b-bd92-7af8bc2652fc" defer="" src="https://cloud.umami.is/script.js"></script>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
+<title>Programm - Lichtmeß Kino</title>
+<link href="https://lichtmess-kino.de/programm/" rel="canonical"/>
+<meta content="de_DE" property="og:locale"/>
+<meta content="article" property="og:type"/>
+<meta content="Programm - Lichtmeß Kino" property="og:title"/>
+<meta content="https://lichtmess-kino.de/programm/" property="og:url"/>
+<meta content="Lichtmeß Kino" property="og:site_name"/>
+<meta content="2027-01-01T12:00:38+00:00" property="article:modified_time"/>
+<script class="yoast-schema-graph" type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/lichtmess-kino.de\/programm\/","url":"https:\/\/lichtmess-kino.de\/programm\/","name":"Programm - Lichtmeß Kino","isPartOf":{"@id":"https:\/\/lichtmess-kino.de\/#website"},"datePublished":"2024-11-22T15:47:24+00:00","dateModified":"2027-01-01T12:00:38+00:00","breadcrumb":{"@id":"https:\/\/lichtmess-kino.de\/programm\/#breadcrumb"},"inLanguage":"de","potentialAction":[{"@type":"ReadAction","target":["https:\/\/lichtmess-kino.de\/programm\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/lichtmess-kino.de\/programm\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https:\/\/lichtmess-kino.de\/"},{"@type":"ListItem","position":2,"name":"Programm"}]},{"@type":"WebSite","@id":"https:\/\/lichtmess-kino.de\/#website","url":"https:\/\/lichtmess-kino.de\/","name":"Lichtmeß Kino","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/lichtmess-kino.de\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"de"}]}</script>
+<!-- / Yoast SEO plugin. -->
+<link href="https://lichtmess-kino.de/feed/" rel="alternate" title="Lichtmeß Kino » Feed" type="application/rss+xml"/>
+<link href="https://lichtmess-kino.de/comments/feed/" rel="alternate" title="Lichtmeß Kino » Kommentar-Feed" type="application/rss+xml"/>
+<link href="https://lichtmess-kino.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flichtmess-kino.de%2Fprogramm%2F" rel="alternate" title="oEmbed (JSON)" type="application/json+oembed"/>
+<link href="https://lichtmess-kino.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flichtmess-kino.de%2Fprogramm%2F&amp;format=xml" rel="alternate" title="oEmbed (XML)" type="text/xml+oembed"/>
+
+
+
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/style.css?ver=1787762603" id="idee-style-css" media="all" rel="stylesheet"/>
+<link href="https://lichtmess-kino.de/wp-content/themes/lichtmess/print.css?ver=7.2" id="idee-print-style-css" media="print" rel="stylesheet"/>
+<link href="https://lichtmess-kino.de/wp-includes/blocks/paragraph/style.min.css?ver=7.2" id="wp-block-paragraph-css" media="all" rel="stylesheet"/>
+<script id="jquery-core-js" src="https://lichtmess-kino.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://lichtmess-kino.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<link href="https://lichtmess-kino.de/wp-json/" rel="https://api.w.org/"/><link href="https://lichtmess-kino.de/wp-json/wp/v2/pages/42" rel="alternate" title="JSON" type="application/json"/>
+</head>
+<body class="wp-singular page-template-default page page-id-42 wp-embed-responsive wp-theme-lichtmess no-js singular image-filters-enabled">
+<div class="site" id="page">
+<header class="site-header" id="masthead">
+<div class="site-header__content">
+<div class="grid-x">
+<div class="small-12 cell">
+<div class="nav-bar">
+<nav aria-label="Top Menu" class="site-nav">
+<div class="menu-main-menu-container"><ul class="menu" id="menu-main-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-42 current_page_item menu-item-60" id="menu-item-60"><a aria-current="page" href="https://lichtmess-kino.de/programm/">Programm</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59" id="menu-item-59"><a href="https://lichtmess-kino.de/kino/">Kino</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58" id="menu-item-58"><a href="https://lichtmess-kino.de/archiv/">Archiv</a></li>
+<li class="icon icon--access menu-item menu-item-type-post_type menu-item-object-page menu-item-118" id="menu-item-118"><a href="https://lichtmess-kino.de/barrierefreiheit/">Barrierefreiheit</a></li>
+</ul></div>
+</nav>
+</div>
+</div>
+</div> <div class="logo-wrapper-container">
+<div class="logo-wrapper">
+<a href="https://lichtmess-kino.de">
+<div class="logo"><b>L<span>i</span>cht<span>m</span>eß</b></div>
+</a>
+</div>
+</div>
+</div>
+</header>
+<div class="site-content" id="content">
+<div class="content-area" id="primary">
+<main class="site-main" id="main">
+<div class="grid-x grid-container">
+<div class="small-12 medium-10 medium-offset-1 cell">
+<p class="wp-block-paragraph"></p>
+<section class="section section--program" id="program-block_9dacee55dd144b3017f606aafc846d52">
+<div class="submenu-wrapper">
+<ul class="submenu">
+<li class="submenu__el is--active"><a class="submenu__link" href="./?month=1-2027">Januar</a></li> </ul>
+</div>
+<h3 class="h3">Unsere Filme im Januar:</h3>
+<ul class="program-list">
+<li class="program-list__el">
+<div class="program-list__date">
+<time datetime="2027-01-14 20:00">
+<strong>Donnerstag</strong><br/>
+<strong>14.01.</strong><br/>
+            20Uhr                      </time>
+<div class="program-list__poster">
+<img alt="" class="attachment-medium size-medium wp-post-image" decoding="async" sizes="(max-width: 212px) 100vw, 212px" src="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Guten-Abend-Du-Schoene-212x300.jpg" srcset="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Guten-Abend-Du-Schoene-212x300.jpg 212w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Guten-Abend-Du-Schoene-360x509.jpg 360w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Guten-Abend-Du-Schoene.jpg 495w"/> </div>
+</div>
+<div class="program-list__content">
+<div class="program-list__topline">
+</div>
+<a href="https://lichtmess-kino.de/film/guten-abend-du-schoene/">
+<div class="program-list__title">Guten Abend, Du Schöne</div>
+<div class="program-list__synopsis">
+    Ina Borrmann,     <span class="country" data-c-full="Deutschland">D</span>    2026, 99min  </div>
+</a>
+</div>
+</li>
+<li class="program-list__el">
+<div class="program-list__date">
+<time datetime="2027-01-21 20:00">
+<strong>Donnerstag</strong><br/>
+<strong>21.01.</strong><br/>
+            20Uhr                      </time>
+<div class="program-list__poster">
+<img alt="" class="attachment-medium size-medium wp-post-image" decoding="async" sizes="(max-width: 212px) 100vw, 212px" src="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-212x300.jpg" srcset="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-212x300.jpg 212w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-724x1024.jpg 724w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-768x1086.jpg 768w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-1086x1536.jpg 1086w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-1448x2048.jpg 1448w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-1200x1697.jpg 1200w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-360x509.jpg 360w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-720x1018.jpg 720w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-1280x1810.jpg 1280w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-1568x2218.jpg 1568w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.2m²-scaled.jpg 1810w"/> </div>
+</div>
+<div class="program-list__content">
+<div class="program-list__topline">
+</div>
+<a href="https://lichtmess-kino.de/film/2m%c2%b2-wo-ist-dein-platz-fuer-die-ewigkeit/">
+<div class="program-list__title">2m² – Wo ist dein Platz für die Ewigkeit?</div>
+<div class="program-list__synopsis">
+    Volkan Üce,     <span class="country" data-c-full="BE/TR/D">BE/TR/D</span>    2026, 82min, OmU  </div>
+</a>
+</div>
+</li>
+<li class="program-list__el">
+<div class="program-list__date">
+<time datetime="2027-01-28 20:00">
+<strong>Donnerstag</strong><br/>
+<strong>28.01.</strong><br/>
+            20Uhr                      </time>
+<div class="program-list__poster">
+<img alt="" class="attachment-medium size-medium wp-post-image" decoding="async" sizes="(max-width: 209px) 100vw, 209px" src="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-209x300.jpg" srcset="https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-209x300.jpg 209w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-712x1024.jpg 712w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-768x1104.jpg 768w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-360x518.jpg 360w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle-720x1035.jpg 720w, https://lichtmess-kino.de/wp-content/uploads/2026/12/1.Sieben-Kreise-der-Hoelle.jpg 1000w"/> </div>
+</div>
+<div class="program-list__content">
+<div class="program-list__topline">
+</div>
+<a href="https://lichtmess-kino.de/film/sieben-kreise-der-hoelle/">
+<div class="program-list__title">Sieben Kreise der Hölle</div>
+<div class="program-list__synopsis">
+    Andrzej Klamt,     <span class="country" data-c-full="Deutschland">D</span>    2026, 94min, OmU  </div>
+</a>
+</div>
+</li>
+</ul>
+</section> </div>
+</div>
+</main>
+</div>
+</div>
+<footer class="site-footer" role="contentinfo">
+<div class="grid-x">
+<div class="small-6 cell">
+<address class="site-footer__address">Gaußstraße 25<br/>
+22765 Hamburg</address>
+<div class="site-footer__mail"><span></span><a class="site-footer__link" data-mailto-safe="(at)" href="mailto:kino(at)lichtmess-kino.de">kino(at)lichtmess-kino.de</a></div>
+</div>
+<div class="small-6 cell">
+<a class="site-footer__link" href="https://lichtmess-kino.de/impressum/">Impressum</a><br/>
+<a class="site-footer__link" href="https://lichtmess-kino.de/datenschutz/">Datenschutz</a>
+</div>
+</div>
+</footer>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/lichtmess/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script>
+  /(trident|msie)/i.test(navigator.userAgent)&&document.getElementById&&window.addEventListener&&window.addEventListener("hashchange",function(){var t,e=location.hash.substring(1);/^[A-z0-9_-]+$/.test(e)&&(t=document.getElementById(e))&&(/^(?:a|select|input|button|textarea)$/i.test(t.tagName)||(t.tabIndex=-1),t.focus())},!1);
+  </script>
+<script id="sticky-js" src="https://lichtmess-kino.de/wp-content/themes/lichtmess/js/sticky.min.js?ver=7.2"></script>
+<script id="slick-js" src="https://lichtmess-kino.de/wp-content/themes/lichtmess/js/slick.min.js?ver=7.2"></script>
+<script id="main-js-js" src="https://lichtmess-kino.de/wp-content/themes/lichtmess/js/master.js?ver=7.2"></script>
+</body>
+</html>

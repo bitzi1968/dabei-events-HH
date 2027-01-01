@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=960" name="viewport"/>
+<title>Programm | fux Lichtspiele</title>
+<meta content="max-image-preview:large" name="robots"/>
+<meta content="sitely.app 8.0.1" name="generator"/>
+
+
+<link as="font" crossorigin="" href="css/Lato-Regular.woff2" rel="preload"/>
+
+<link href="favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/a/apple-touch-icon-8ae3a4.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="images/2/mstile-144x144-62894a.png" name="msapplication-TileImage"/>
+<link crossorigin="use-credentials" href="manifest.json" rel="manifest"/>
+<link href="http://www.fux-lichtspiele.de/programm-fux-lichtspiele.html" rel="canonical"/>
+<meta content="origin-when-cross-origin" name="referrer"/>
+<link href="css/page-b13537b1667efa546825e4ade7517c53a7b4ce76.18da04.css" media="print" onload="this.media='all';this.onload=null;" rel="stylesheet"/>
+
+</head>
+<body id="b" style="--sw:0px">
+<script>!function(){var t,e,n=document.body,r=("0"===n.style.getPropertyValue("--sw")&&n.style.setProperty("--sw","0px"),document.createElement("P")),i=(r.innerHTML="&nbsp;",r.style.cssText="position:fixed;visibility:hidden;font-size:100px;zoom:1",r.setAttribute("aria-hidden","true"),n.appendChild(r),t=r,function(){var e=Math.trunc(1e4/parseFloat(window.getComputedStyle(t).getPropertyValue("font-size")))/100;e!=n.style.getPropertyValue("--f")&&n.style.setProperty("--f",e)});"ResizeObserver"in window?new ResizeObserver(i).observe(r):"requestAnimationFrame"in window?(e=function(){i(),requestAnimationFrame(e)},requestAnimationFrame(e)):setInterval(i,100)}();</script>
+<div class="ps7 v4 s8">
+<div class="v5 ps8 s9 c3">
+<a class="a2" href="./"><div class="bpic2" data-bento-picture=""><picture class="i5"><source srcset="images/l/fl-logofinal-mit-outline-628.png 1x, images/o/fl-logofinal-mit-outline-1256-1.png 2x"><img alt="fux lichtspiele" class="i4" src="images/o/fl-logofinal-mit-outline-1256-1.png" title="fux Lichtspiele"/></source></picture><span aria-hidden="true" class="bover3" data-bento-overlay=""></span></div></a>
+</div>
+<div class="v6 ps9 s10">
+<div class="v5 ps10 s11 c3 z2">
+<p class="p5"><a class="f13" href="#" role="button">PROGRAMM</a><span class="f14">Â </span></p>
+<p class="p5"><a class="f15" href="infos-fux-lichtspiele.html" role="button">TICKETS &amp; ANREISE</a></p>
+<p class="p5"><a class="f15" href="kino-fux-lichtspiele.html" role="button">KINO</a></p>
+<p class="p5"><a class="f15" href="archiv-fux-lichtspiele.html" role="button">ARCHIV</a></p>
+</div>
+<div class="v6 ps11 s12">
+<div class="v5 ps12 s13 c3 z3">
+<p class="p6 f16">JANUAR</p>
+</div>
+<div class="anim un1 v5 ps13 s14 c3 z4">
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7"><a class="f13" href="kleine-freiheit-fux-lichtspiele.html" role="button">Mi. 13.1. | 20 Uhr</a></p>
+<p class="p7"><a class="f18" href="kleine-freiheit-fux-lichtspiele.html" role="button">KLEINE FREIHEIT</a></p>
+<p class="p8"><a class="f13" href="kleine-freiheit-fux-lichtspiele.html" role="button">YÃ¼ksel Yavuz | D 2003 | 102 min</a></p>
+<p class="p8 f19"><br/></p>
+<p class="p8 f19"><br/></p>
+<p class="p8 f19"><br/></p>
+<p class="p7 f20"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p9 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f21"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f19"><br/></p>
+<p class="p7 f22"><br/></p>
+<p class="p7 f23"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f17"><br/></p>
+<p class="p7 f21"><br/></p>
+<p class="p7 f17"><br/></p>
+</div>
+<div class="v5 ps14 s15 c3 z5">
+<a class="a2" href="https://reservation.ticketleo.com/event/35512/kleine-freiheit"><div class="bpic2" data-bento-picture=""><picture class="i5"><source srcset="images/n/sessel1.5-41.png 1x, images/e/sessel1.5-82.png 2x"><img class="i6" src="images/e/sessel1.5-82.png"/></source></picture><span aria-hidden="true" class="bover4" data-bento-overlay=""></span></div></a>
+</div>
+<div class="v5 ps15 s16 c3">
+<a class="a2" href="kleine-freiheit-fux-lichtspiele.html"><div class="bpic2" data-bento-picture=""><picture class="i5"><source srcset="images/a/plakat-307.jpg 1x, images/p/plakat-614-1.jpg 2x"><img class="i7" src="images/p/plakat-614-1.jpg"/></source></picture><span aria-hidden="true" class="bover5" data-bento-overlay=""></span></div></a>
+</div>
+</div>
+<div class="v7 ps16 s17 c3 z6">
+<p class="p5"><a class="f24" href="https://reservation.ticketleo.com/event/35512/kleine-freiheit" role="button">RESERVIEREN</a></p>
+</div>
+</div>
+<div class="v1 ps1 s1 z1">
+<div class="v1 ps2 s2">
+<div class="anim un2 v2 ps2 s3 c1">
+<p class="p1 f1"><br/></p>
+<p class="p1"><a class="f2" href="do-you-love-me-fux-lichtspiele.html" role="button">Mi. 27.1. | 20 Uhr</a></p>
+<p class="p1"><a class="f3" href="do-you-love-me-fux-lichtspiele.html" role="button">DO YOU LOVE ME</a></p>
+<p class="p1"><a class="f4" href="do-you-love-me-fux-lichtspiele.html" role="button">Lana Daher | F/LB/D/QA 2025 | 79 min</a></p>
+<p class="p2 f5"><br/></p>
+<p class="p2 f5"><br/></p>
+<p class="p2 f5"><br/></p>
+<p class="p1 f6"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p3 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f7"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f5"><br/></p>
+<p class="p1 f8"><br/></p>
+<p class="p1 f9"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f1"><br/></p>
+<p class="p1 f7"><br/></p>
+<p class="p1 f1"><br/></p>
+</div>
+<div class="v3 ps3 s4 c1">
+<a class="a1" href="https://reservation.ticketleo.com/event/37496/do-you-love-me"><div class="bpic1" data-bento-picture=""><picture class="i2"><source srcset="images/v/sessel1.5-41.png 1x, images/d/sessel1.5-82.png 2x"><img class="i1" loading="lazy" src="images/d/sessel1.5-82.png"/></source></picture><span aria-hidden="true" class="bover1" data-bento-overlay=""></span></div></a>
+</div>
+</div>
+<div class="v3 ps4 s5 c1">
+<p class="p4"><a class="f10" href="https://reservation.ticketleo.com/event/37496/do-you-love-me" role="button">RESERVIEREN</a></p>
+</div>
+</div>
+<div class="v2 ps5 s6 c1">
+<a class="a1" href="do-you-love-me-fux-lichtspiele.html"><div class="bpic1" data-bento-picture=""><picture class="i2"><source srcset="images/a/6228121_260312_dylm_poster_ansicht-308.jpg 1x, images/p/6228121_260312_dylm_poster_ansicht-616.jpg 2x"><img class="i3" loading="lazy" src="images/p/6228121_260312_dylm_poster_ansicht-616.jpg"/></source></picture><span aria-hidden="true" class="bover2" data-bento-overlay=""></span></div></a>
+</div>
+<div class="v2 ps6 s7 c1">
+<p class="p4 f11">FUXÂ  LICHTSPIELE | ZEISEWEG | HAMBURG ALTONA<span class="f1">Â </span></p>
+<p class="p1 f1">kontakt: film|at|fux-lichtspiele.de</p>
+<p class="p1 f1"><br/></p>
+<p class="p1"><a href="impressum-fux-lichtspiele.html" role="button"><span class="f12">Impressum | </span></a><a class="f12" href="datenschutz-fux-lichtspiele.html" role="button">Datenschutz</a></p>
+</div>
+</div>
+<div class="btf c2">
+</div>
+<script>!function(){if("Promise"in window&&void 0!==window.performance){var e,t,r=document,n=function(){return r.createElement("link")},o=new Set,a=n(),i=a.relList&&a.relList.supports&&a.relList.supports("prefetch"),s=location.href.replace(/#[^#]+$/,"");o.add(s);var c=function(e){var t=location,r="http:",n="https:";if(e&&e.href&&e.origin==t.origin&&[r,n].includes(e.protocol)&&(e.protocol!=r||t.protocol!=n)){var o=e.pathname;if(!(e.hash&&o+e.search==t.pathname+t.search||"?preload=no"==e.search.substr(-11)||".html"!=o.substr(-5)&&".html"!=o.substr(-5)&&"/"!=o.substr(-1)))return!0}},u=function(e){var t=e.replace(/#[^#]+$/,"");if(!o.has(t)){if(i){var a=n();a.rel="prefetch",a.href=t,r.head.appendChild(a)}else{var s=new XMLHttpRequest;s.open("GET",t,s.withCredentials=!0),s.send()}o.add(t)}},p=function(e){return e.target.closest("a")},f=function(t){var r=t.relatedTarget;r&&p(t)==r.closest("a")||e&&(clearTimeout(e),e=void 0)},d={capture:!0,passive:!0};r.addEventListener("touchstart",function(e){t=performance.now();var r=p(e);c(r)&&u(r.href)},d),r.addEventListener("mouseover",function(r){if(!(performance.now()-t<1200)){var n=p(r);c(n)&&(n.addEventListener("mouseout",f,{passive:!0}),e=setTimeout(function(){u(n.href),e=void 0},80))}},d)}}();(()=>{var u={},i={},l={};window.ld=function(r,e,t){function o(){"interactive"==document.readyState?(e&&e(),document.addEventListener("readystatechange",function(){"complete"==document.readyState&&t&&t()})):"complete"==document.readyState?(e&&e(),t&&t()):document.addEventListener("readystatechange",function(){"interactive"==document.readyState&&e&&e(),"complete"==document.readyState&&t&&t()})}function n(e){function t(){for(var e=0;e<r.length;e++){var t,n=(1<<e)-1;if((d&n)==n&&(n=l[r[e]]))if(u[r[e]]||(t=document.createElement("script"),window.pctx=r[e],t.textContent=n,document.body.appendChild(t),u[r[e]]=!0),(d|=1<<e)==c)return o(),0}return 1}var n=r[e];if(null==i[n]){i[n]=[];var a=new XMLHttpRequest;a.open("GET",n,!0),a.onload=function(){l[n]=a.responseText,[].forEach.call(i[n],function(e){e()})},i[n].push(t),a.send()}else{if(u[n])return t();i[n].push(t)}return 1}var c=(1<<r.length)-1,d=0;if(r.length)for(var a=0;a<r.length&&n(a);a++);else o()}})();ld([],function(){(function(){let e=document.querySelectorAll('a[href^="#"]:not(.noConsent):not(.denyConsent):not(.removeConsent):not(.allowConsent):not(.allowSelectedConsent)'),t,a=navigator.userAgent,d=!!(t=a.match(/chrome\/([\d.]+)/i)),m=d&&127<parseInt(t[1]),p=/firefox/i.test(a),w=/iPad|iPhone|iPod/.test(a)&&!window.MSStream||"MacIntel"===navigator.platform&&1<navigator.maxTouchPoints,h=/safari/i.test(a)&&!!(t=a.match(/(Version|CriOS|FxiOS)\/([\d.]+)/i))&&("version"===t[1].toLowerCase()&&26.4<=parseFloat(t[2])||"crios"===t[1].toLowerCase()&&147<parseInt(t[2])||"fxios"===t[1].toLowerCase()&&149<parseInt(t[2]));[].forEach.call(e,function(u){u.addEventListener("click",function(e){var t=!1,a=document.body.parentNode,o=(w&&"none"!=getComputedStyle(a).getPropertyValue("scroll-snap-type")&&(a.setAttribute("data-snap",a.style.scrollSnapType),a.style.scrollSnapType="none",t=!0),0);if(1<u.hash.length){var a=parseFloat(getComputedStyle(document.body).getPropertyValue("zoom")),n=((p||h||m||!a)&&(a=1),u.hash.slice(1)),r=document.getElementById(n);if(null===r&&null===(r=document.querySelector('[name="'+n+'"]')))return;o=d?r.getBoundingClientRect().top*a+pageYOffset:(r.getBoundingClientRect().top+pageYOffset)*a}else if(t)for(var i=document.querySelectorAll("[data-block-group]"),s=0;s<i.length;s++)if("none"!=getComputedStyle(i[s]).getPropertyValue("scroll-snap-align")){r=i[s];break}var c,l,n=!(!window.matchMedia||!window.matchMedia("(prefers-reduced-motion: reduce)").matches);t?window.smoothScroll(e,r,1):n?scrollTo(0,o):"scrollBehavior"in document.documentElement.style?scroll({top:o,left:0,behavior:"smooth"}):"requestAnimationFrame"in window?(c=pageYOffset,l=null,requestAnimationFrame(function e(t){t=(t-(l=l||t))/400;scrollTo(0,c<o?(o-c)*t+c:c-(c-o)*t),t<1?requestAnimationFrame(e):scrollTo(0,o)})):scrollTo(0,o),e.preventDefault()},!1)})})(),window.smoothScroll=function(e,a,o,n){e&&e.stopImmediatePropagation(),window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches&&(o=0);var t,r=pageYOffset;if(a){if(!(a="string"==typeof a||a instanceof String?document.querySelector(a):a))return!1;t=a.getBoundingClientRect().top}else t=-r;let i,s=navigator.userAgent,c=!!(i=s.match(/chrome\/([\d.]+)/i)),l=c&&127<parseInt(i[1]),u=/firefox/i.test(s),d=(/iPad|iPhone|iPod/.test(s)&&!window.MSStream||"MacIntel"===navigator.platform&&navigator.maxTouchPoints,/safari/i.test(s)&&!!(i=s.match(/(Version|CriOS|FxiOS)\/([\d.]+)/i))&&("version"===i[1].toLowerCase()&&26.4<=parseFloat(i[2])||"crios"===i[1].toLowerCase()&&148<=parseFloat(i[2])||"fxios"===i[1].toLowerCase()&&150<=parseFloat(i[2])));var e=parseFloat(getComputedStyle(document.body).getPropertyValue("zoom")),m=t*(e=u||d||l||!e?1:e)+(c?0:r*(e-1)),p=null;function w(){h((window.performance.now?window.performance:Date).now())}function h(e){var e=(e-(p=null===p?e:p))/1e3,t=(function(e,t,a){switch(n){case"linear":break;case"easeInQuad":e*=e;break;case"easeOutQuad":e=1-(1-e)*(1-e);break;case"easeInCubic":e*=e*e;break;case"easeOutCubic":e=1-Math.pow(1-e,3);break;case"easeInOutCubic":e=e<.5?4*e*e*e:1-Math.pow(-2*e+2,3)/2;break;case"easeInQuart":e*=e*e*e;break;case"easeOutQuart":e=1-Math.pow(1-e,4);break;case"easeInOutQuart":e=e<.5?8*e*e*e*e:1-Math.pow(-2*e+2,4)/2;break;case"easeInQuint":e*=e*e*e*e;break;case"easeOutQuint":e=1-Math.pow(1-e,5);break;case"easeInOutQuint":e=e<.5?16*e*e*e*e*e:1-Math.pow(-2*e+2,5)/2;break;case"easeInCirc":e=1-Math.sqrt(1-Math.pow(e,2));break;case"easeOutCirc":e=Math.sqrt(1-Math.pow(1-e,2));break;case"easeInOutCirc":e=e<.5?(1-Math.sqrt(1-Math.pow(2*e,2)))/2:(Math.sqrt(1-Math.pow(-2*e+2,2))+1)/2;break;default:e=e<.5?2*e*e:1-Math.pow(-2*e+2,2)/2}1<e&&(e=1);return t+a*e})(0<o?e/o:1,r,m);window.scrollTo(0,t),e<o?"requestAnimationFrame"in window?requestAnimationFrame(h):setTimeout(w,1e3/120):(/iPad|iPhone|iPod/.test(navigator.userAgent)&&!window.MSStream||"MacIntel"===navigator.platform&&1<navigator.maxTouchPoints)&&(a&&a.scrollIntoView(),setTimeout(function(){var e=document.body.parentNode;e.style.scrollSnapType=e.getAttribute("data-snap"),e.removeAttribute("data-snap")},100))}return"requestAnimationFrame"in window?requestAnimationFrame(h):setTimeout(w,1e3/120),!1};!function(){var e=null;if(location.hash){var t=location.hash.replace("#",""),n=function(){var o=document.getElementById(t);null===o&&(o=document.querySelector('[name="'+t+'"]')),o&&o.scrollIntoView(!0),"0px"===window.getComputedStyle(document.body).getPropertyValue("min-width")?setTimeout(n,100):null!=e&&setTimeout(e,100)};n()}else null!=e&&e()}();});ld(["js/woolite.c6eb83.js"],function(){wl.addAnimation('.un1',"0.50s","0.00s",1,100);wl.addAnimation('.un2',"0.50s","0.00s",1,100);wl.start();});</script>
+</body>
+</html>

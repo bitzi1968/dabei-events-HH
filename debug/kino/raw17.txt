@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, shrink-to-fit=no" name="viewport"/>
+<script data-adconf='{"targeting":[{"key":"cwcinema","values":null,"value":"426"},{"key":"cwdisplayfsk","values":null,"value":null},{"key":"cwgenre","values":null,"value":null},{"key":"cwmovie","values":null,"value":null},{"key":"cwseite","values":null,"value":"unterseite"},{"key":"cwvideofsk","values":null,"value":null},{"key":"cwausschluss","values":null,"value":"424552 424564 423460 424441 424484"}]}' id="adSetup"></script>
+<script async="" src="https://storage.googleapis.com/adtags/weischer/QMAX_ki_cineweb_solar.js"></script>
+<script src="https://bergedorf-kino.de/js/cwConsentManager.js"></script>
+<title>Hansa Filmstudio Programm</title>
+<meta content="Erleben Sie die neuesten Filme, Filmkultur und exklusive Events auf der großen Leinwand. Jetzt mehr erfahren." name="description"/>
+<link href="https://cdn.cineweb.de/media/kinobilder/462/TjJ9ANxep9zFnFAVVG7E6MwOjlS8xG92djdJBdxR.jpeg" rel="icon" type="image/png"/>
+<link href="https://bergedorf-kino.de/theme/solar/css/app.css?id=82803f68" rel="stylesheet"/>
+<link href="/theme/hansafilmstudio-solar/css/custom.css?id=4531e928" media="all" rel="stylesheet" type="text/css"/>
+<script>
+        window.UiIcon = {
+            filePath: "/theme/solar/iconset.svg",
+            
+            version: "1797950439",
+            defaultSize: 20,
+        };
+
+        // Route information for Vue components
+        window.appRoute = 'schedule';
+    </script>
+<script type="application/ld+json">[
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-01T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-02T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-02T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-03T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-03T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-04T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-04T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-05T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-05T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-06T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Dune: Part Three",
+        "startDate": "2027-01-06T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Dune: Part Three"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/dune-part-three",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-01T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-02T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-02T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-03T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-03T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-04T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-04T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-05T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-05T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-06T16:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Avengers: Doomsday",
+        "startDate": "2027-01-06T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Avengers: Doomsday"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/avengers-doomsday",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-01T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-02T14:30:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-02T17:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-02T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-03T14:30:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-03T17:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-03T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-04T14:30:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-04T17:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-04T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-05T14:30:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-05T17:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-05T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-06T14:30:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-06T17:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Jumanji: Open World",
+        "startDate": "2027-01-06T20:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Jumanji: Open World"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/jumanji-open-world",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-02T11:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-02T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-03T11:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-03T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-04T11:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-04T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-05T11:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-05T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-06T11:45:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Wie verhext",
+        "startDate": "2027-01-06T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Wie verhext"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/wie-verhext",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "3D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Der Kater mit Hut",
+        "startDate": "2027-01-02T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Der Kater mit Hut"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/der-kater-mit-hut",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Der Kater mit Hut",
+        "startDate": "2027-01-03T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Der Kater mit Hut"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/der-kater-mit-hut",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Der Kater mit Hut",
+        "startDate": "2027-01-04T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Der Kater mit Hut"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/der-kater-mit-hut",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Der Kater mit Hut",
+        "startDate": "2027-01-05T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Der Kater mit Hut"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/der-kater-mit-hut",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "Der Kater mit Hut",
+        "startDate": "2027-01-06T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "Der Kater mit Hut"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/der-kater-mit-hut",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-02T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-02T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-03T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-03T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-04T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-04T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-05T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-05T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-06T12:00:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "ScreeningEvent",
+        "name": "The Angry Birds 3 - Der Film",
+        "startDate": "2027-01-06T14:15:00+01:00",
+        "location": {
+            "@type": "MovieTheater",
+            "name": "Hansa Filmstudio"
+        },
+        "workPresented": {
+            "@type": "Movie",
+            "name": "The Angry Birds 3 - Der Film"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://bergedorf-kino.de/programm/film/the-angry-birds-3-der-film",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "videoFormat": "2D"
+    }
+]</script>
+<!-- Inertia.js -->
+</head>
+<body>
+<script src="/theme/solar/js/color-contrast.js"></script>
+<div class="a11y-skiplink">
+<a class="btn btn-primary" href="#skiplink-wrapper">Zum Hauptinhalt springen</a>
+</div>
+<script src="/theme/solar/js/cmp-a11y-additions.js"></script>
+<div class="ad-container">
+<div class="ad-banner" id="banner-leaderboard">
+<div id="div-gpt-ad-364310162361713456-1"></div>
+</div>
+<div class="ad-banner" id="banner-mobile-splash">
+<div id="div-gpt-ad-364310162361713456-oop"></div>
+</div>
+</div>
+<header class="header sticky-top" id="header">
+<nav aria-label="Zusatznavigation und Social Media" class="metanav">
+<div class="metanav__socialmedia">
+<ul class="socialmedia">
+<li>
+<a aria-label="collect($socialLink)-&gt;get('title')" class="btn btn-icon btn-icon" href="https://www.facebook.com/HansaFilmstudioBergedorf/" target="_blank" title="collect($socialLink)-&gt;get('title')">
+<ui-icon icon="facebook-20"></ui-icon>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+<nav aria-label="Hauptnavigation" class="navbar navbar-expand-xs">
+<div class="navbar-container container-fluid">
+<a aria-label="Zur Startseite" class="navbar-brand" href="/" title="Zur Startseite">
+<img alt="" src="https://cdn.cineweb.de/media/kinobilder/462/iOtUe80anvtXWi3KLaqZa5FJOKv1tc3p7fXG2lM5.png"/>
+</a>
+<div class="desktop-nav-city-select">
+</div>
+<div id="desktop-nav-holder">
+<ul class="desktop-nav">
+<li class="active exact-active nav-item"><a class="nav-link" href="/programm" target="_self">
+<span>Programm</span>
+</a>
+</li><li class="nav-item"><a class="nav-link" href="/aktionen-events" target="_self">
+<span>Aktionen &amp; Events</span>
+</a>
+</li><li class="nav-item"><a class="nav-link" href="/vorschau" target="_self">
+<span>Vorschau</span>
+</a>
+</li><li class="nav-item dropdown show"><a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown-mehr">
+    Mehr
+    <ui-icon icon="chevron-20"></ui-icon>
+</a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu"><li><a class="nav-link" href="/mehr/ticketpreise" target="_self">
+<span>Ticketpreise</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/gutscheine" target="_self">
+<span>Gutscheine</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/concession" target="_self">
+<span>Concession</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/gastronomie" target="_self">
+<span>Gastronomie</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/kinoinfo" target="_self">
+<span>Kinoinfo</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/kino-mieten" target="_self">
+<span>Kino mieten</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/fsk-jugendschutzgesetz" target="_self">
+<span>FSK</span>
+</a>
+</li><li><a class="nav-link" href="/mehr/werbung-im-kino" target="_self">
+<span>Werbung im Kino</span>
+</a>
+</li><li><a class="nav-link" href="/gewinnspiele" target="_self">
+<span>Gewinnspiele</span>
+</a>
+</li><li><a class="nav-link" href="/bildergalerie" target="_self">
+<span>Bildergalerie</span>
+</a>
+</li></ul></li><li class="nav-item"><a class="nav-link" href="https://kinotickets.express/hamburg-bergdorf-hansa/vouchers" target="_self">
+<span>Online Gutscheine</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="navbar-actions">
+<button aria-controls="mobile-offcanvas" aria-label="Navigation öffnen und schließen" class="navbar-toggler collapsed" data-bs-target="#mobile-offcanvas" data-bs-toggle="offcanvas" id="mobile-offcanvas-button" type="button">
+                    Menu
+                    <span class="navbar-toggler__icon">
+<span></span><span></span><span></span>
+</span>
+</button>
+<div aria-labelledby="mobile-offcanvas-button" class="offcanvas offcanvas-end" id="mobile-offcanvas" tabindex="-1">
+<div class="offcanvas-header">
+<button aria-label="Close" data-bs-dismiss="offcanvas" data-bs-target="#mobile-offcanvas" type="button">
+<ui-icon icon="close-20"></ui-icon>
+</button>
+</div>
+<div class="offcanvas-body">
+<ul class="offcanvas-nav">
+</ul>
+<ul class="socialmedia">
+<li>
+<a aria-label="collect($socialLink)-&gt;get('title')" class="btn btn-icon btn-icon" href="https://www.facebook.com/HansaFilmstudioBergedorf/" target="_blank" title="collect($socialLink)-&gt;get('title')">
+<ui-icon icon="facebook-20"></ui-icon>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="searchbar">
+<form action="https://bergedorf-kino.de/suche/film" method="get">
+<label class="visually-hidden" for="filmsuche">Filmsuche</label>
+<input aria-label="Film Suchbegriff eingeben" class="form-control" id="filmsuche" name="filmsuche" placeholder="Filmsuche" required="" tabindex="-1" type="search"/>
+</form>
+<button aria-label="Filmsuche starten" title="Suchen">
+<span class="icon-search">
+<ui-icon icon="search-20"></ui-icon>
+</span>
+<span class="icon-close">
+<ui-icon icon="close-20"></ui-icon>
+</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div id="skiplink-wrapper">
+<div id="trailerplayer"></div>
+<div class="bg-frame">
+<div class="container-standard">
+<div class="row justify-content-center text-center">
+<div class="col-md-10 col-xl-8">
+<div class="vstack gap-4 gap-md-8">
+<h1 class="text-uppercase headline--neon">
+                                Programm­übersicht
+                            </h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="filterbar-wrapper" id="filterbar"></div>
+<main id="page-main-content">
+<div data-city-id="426" data-has-filterbar="true" id="movielisting"></div>
+<div class="ad-banner" id="banner-interscroller">
+<div id="div-gpt-ad-364310162361713456-4"></div>
+</div>
+<div class="container-standard mb-el text-center my-el-sm">
+<p><small id="provision">Fehler, Irrtümer und Änderungen vorbehalten.</small></p>
+</div>
+<div class="ad-banner" id="banner-skyscraper">
+<div id="div-gpt-ad-364310162361713456-2"></div>
+</div>
+</main>
+</div>
+<footer>
+<div class="container-standard pt-5">
+<div class="row gx-3 gy-6">
+<div class="col-lg-3">
+<div class="vstack gap-4 align-items-center align-items-lg-start">
+<img alt="" class="footer-cinema-logo" src="https://cdn.cineweb.de/media/kinobilder/462/iOtUe80anvtXWi3KLaqZa5FJOKv1tc3p7fXG2lM5.png"/>
+<div class="d-flex flex-column gap-0_5">
+<div class="h5">Ein Partner von</div>
+<a aria-label="Cineweb Website in separatem Tab öffnen" class="footer-cineweb-logo" href="https://cineweb.de" rel="noopener" target="_blank">
+<ui-icon icon="cineweb-logo" size="auto" viewbox="0 0 780 100"></ui-icon>
+</a>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="footer-menu-desktop">
+<div>
+<span class="h4">Kontakt</span>
+<ul class="footer-menu list-unstyled">
+<li>
+<a href="/kontakt" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Kontakt</span>
+</a>
+</li>
+<li>
+<a href="/newsletter" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Newsletter</span>
+</a>
+</li>
+<li>
+<a href="/kontakt/adresse-telefonnummer" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Adresse &amp; Telefonnummer</span>
+</a>
+</li>
+<li>
+<a href="/kontakt/anfahrt" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Anfahrt</span>
+</a>
+</li>
+</ul>
+</div>
+<div>
+<span class="h4">Rechtliches</span>
+<ul class="footer-menu list-unstyled">
+<li>
+<a href="/rechtliches/impressum" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Impressum</span>
+</a>
+</li>
+<li>
+<a href="/rechtliches/datenschutzerklaerung" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Datenschutz</span>
+</a>
+</li>
+<li>
+<a href="/rechtliches/barrierefreiheit" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Barrierefreiheit</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="footer-menu-mobile">
+<div class="accordion" id="footer-menu">
+<div class="accordion-item">
+<div class="accordion-header">
+<button aria-controls="collapse-kontakt" aria-expanded="false" class="accordion-button accordion-button collapsed" data-bs-target="#collapse-kontakt" data-bs-toggle="collapse" type="button">
+<span class="h4">Kontakt</span>
+<ui-icon icon="chevron-20"></ui-icon>
+</button>
+</div>
+<div class="accordion-collapse collapse collapsed" data-bs-parent="#footer-menu" id="collapse-kontakt">
+<div class="accordion-body">
+<ul class="footer-menu list-unstyled">
+<li>
+<a href="/kontakt" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Kontakt</span>
+</a>
+</li>
+<li>
+<a href="/newsletter" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Newsletter</span>
+</a>
+</li>
+<li>
+<a href="/kontakt/adresse-telefonnummer" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Adresse &amp; Telefonnummer</span>
+</a>
+</li>
+<li>
+<a href="/kontakt/anfahrt" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Anfahrt</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<div class="accordion-header">
+<button aria-controls="collapse-rechtliches" aria-expanded="false" class="accordion-button accordion-button collapsed" data-bs-target="#collapse-rechtliches" data-bs-toggle="collapse" type="button">
+<span class="h4">Rechtliches</span>
+<ui-icon icon="chevron-20"></ui-icon>
+</button>
+</div>
+<div class="accordion-collapse collapse collapsed" data-bs-parent="#footer-menu" id="collapse-rechtliches">
+<div class="accordion-body">
+<ul class="footer-menu list-unstyled">
+<li>
+<a href="/rechtliches/impressum" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Impressum</span>
+</a>
+</li>
+<li>
+<a href="/rechtliches/datenschutzerklaerung" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Datenschutz</span>
+</a>
+</li>
+<li>
+<a href="/rechtliches/barrierefreiheit" target="_self">
+<ui-icon icon="chevron-20"></ui-icon>
+<span>Barrierefreiheit</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container-standard py-3">
+<ul class="socialmedia">
+<li>
+<a aria-label="collect($socialLink)-&gt;get('title')" class="btn btn-icon btn-icon" href="https://www.facebook.com/HansaFilmstudioBergedorf/" target="_blank" title="collect($socialLink)-&gt;get('title')">
+<ui-icon icon="facebook-20"></ui-icon>
+</a>
+</li>
+</ul>
+</div>
+<div class="cw-base-200 py-3">
+<div class="container-standard">
+<div class="row justify-content-center justify-content-md-between align-items-center gy-3">
+<div class="col-auto d-none d-md-block">
+<div class="h4">Verpasse keine Neuigkeiten und Angebote!</div>
+</div>
+<div class="col-auto">
+<a class="btn btn-primary" href="/newsletter">
+<span>Melde dich jetzt zum Newsletter an</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="container-standard py-4">
+<hr/>
+<div class="row justify-content-md-between">
+<div class="col-auto">2027 Hansa Filmstudio</div>
+</div>
+</div>
+</footer>
+<img alt="" src="https://dispatcher.cineweb.eu/host/bergedorf-kino.de/city/426/pixel.png" style="display:none"/>
+<!-- Google Tag Manager -->
+<script class="cmplazyload" data-cmp-vendor="s905" type="text/plain">
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push(
+        {'gtm.start':         new Date().getTime(),event:'gtm.js'}
+        );var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-M884TC7');
+        </script>
+<!-- End Google Tag Manager -->
+<script src="/theme/solar/js/app.js?id=2736b7df"></script>
+<script src="/theme/solar/js/vue-schedule.js?id=00d0d69c"></script>
+</body>
+</html>

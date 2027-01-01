@@ -1,0 +1,328 @@
+[
+ {
+  "url": "https://api.cineville.de/events?venueId[eq]=800f1df6-26e9-43b9-9995-8fc48f71cdf1&startDate[gte]=2027-01-01T00:00:00.000Z&page[limit]=100",
+  "raw": 0,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://api.cineville.de/events?venueId%5Beq%5D=800f1df6-26e9-43b9-9995-8fc48f71cdf1&startDate%5Bgte%5D=2027-01-01T00:00:00.000Z&page%5Blimit%5D=100"
+ },
+ {
+  "url": "https://api.cineville.de/events/search",
+  "raw": 1,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://api.cineville.de/events/search"
+ },
+ {
+  "url": "https://www.cinemaxx.de/api/microservice/showings/cinemas/1203/films?showingDate=2027-01-02T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true",
+  "raw": 2,
+  "json": [],
+  "robots": true,
+  "status": 401,
+  "final": "https://www.cinemaxx.de/api/microservice/showings/cinemas/1203/films?showingDate=2027-01-02T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true"
+ },
+ {
+  "url": "https://www.cinemaxx.de/api/microservice/showings/cinemas/1206/films?minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true",
+  "raw": 3,
+  "json": [],
+  "robots": true,
+  "status": 401,
+  "final": "https://www.cinemaxx.de/api/microservice/showings/cinemas/1206/films?minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true"
+ },
+ {
+  "url": "https://www.cinemaxx.de/robots.txt",
+  "raw": 4,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.cinemaxx.de/robots.txt"
+ },
+ {
+  "url": "https://backend.premiumkino.de/v1/de/savoy/program",
+  "raw": 5,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://backend.premiumkino.de/v1/de/savoy/program"
+ },
+ {
+  "url": "https://backend.premiumkino.de/robots.txt",
+  "raw": 6,
+  "json": [],
+  "robots": true,
+  "status": 404,
+  "final": "https://backend.premiumkino.de/robots.txt"
+ },
+ {
+  "url": "https://www.kinoheld.de/robots.txt",
+  "raw": 7,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.kinoheld.de/robots.txt"
+ },
+ {
+  "url": "https://www.kinoheld.de/ajax/getShowsForCinemas?cinemaIds[]=1649&lang=de",
+  "raw": 8,
+  "json": [],
+  "robots": false
+ },
+ {
+  "url": "https://www.kinoprogramm.com/robots.txt",
+  "raw": 9,
+  "json": [],
+  "robots": true,
+  "error": "HTTPSConnectionPool(host='www.kinoprogramm.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.kinoprogramm.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+ },
+ {
+  "url": "https://www.kinoprogramm.com/kino/hamburg/uci-kinowelt-mundsburg-37115",
+  "raw": 10,
+  "json": [],
+  "robots": true,
+  "error": "HTTPSConnectionPool(host='www.kinoprogramm.com', port=443): Max retries exceeded with url: /kino/hamburg/uci-kinowelt-mundsburg-37115 (Caused by NewConnectionError(\"HTTPSConnection(host='www.kinoprogramm.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+ },
+ {
+  "url": "https://www.uci-kinowelt.de/robots.txt",
+  "raw": 11,
+  "json": [],
+  "robots": true,
+  "status": 403,
+  "final": "https://www.uci-kinowelt.de/robots.txt"
+ },
+ {
+  "url": "https://www.kinopolis.de/",
+  "raw": 12,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.kinopolis.de/"
+ },
+ {
+  "url": "https://www.das-passage.de/index.php/PID/2672.html",
+  "raw": 13,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.das-passage.de/index.php/PID/2672.html"
+ },
+ {
+  "url": "https://www.das-passage.de/",
+  "raw": 14,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.das-passage.de/"
+ },
+ {
+  "url": "https://www.korallekino.de/",
+  "raw": 15,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.korallekino.de/"
+ },
+ {
+  "url": "https://www.zeise.de/programm",
+  "raw": 16,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.zeise.de/programm"
+ },
+ {
+  "url": "https://bergedorf-kino.de/programm",
+  "raw": 17,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://bergedorf-kino.de/programm"
+ },
+ {
+  "url": "https://lichtmess-kino.de/programm/",
+  "raw": 18,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://lichtmess-kino.de/programm/"
+ },
+ {
+  "url": "https://www.fux-lichtspiele.de/programm-fux-lichtspiele.html",
+  "raw": 19,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.fux-lichtspiele.de/programm-fux-lichtspiele.html"
+ },
+ {
+  "url": "https://www.b-movie.de/programm/",
+  "raw": 20,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.b-movie.de/programm/"
+ },
+ {
+  "url": "https://www.magazinfilmkunst.de/programmvorschau/",
+  "raw": 21,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.magazinfilmkunst.de/programmvorschau/"
+ },
+ {
+  "url": "https://www.3001-kino.de/spielplan/",
+  "raw": 22,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.3001-kino.de/spielplan/"
+ },
+ {
+  "url": "https://jim.honigfabrik.de/kinderkultur/",
+  "raw": 23,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://jim.honigfabrik.de/kinderkultur/"
+ },
+ {
+  "url": "https://jim.honigfabrik.de/kinderkultur/kinderkino/",
+  "raw": 24,
+  "json": [],
+  "robots": true,
+  "status": 404,
+  "final": "https://jim.honigfabrik.de/kinderkultur/kinderkino/"
+ },
+ {
+  "url": "https://www.filmstarts.de/kinoprogramm/kino/A1203/",
+  "raw": 25,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.filmstarts.de/kinoprogramm/kino/A1203/"
+ },
+ {
+  "url": "https://www.abaton.de/page.pl?index",
+  "raw": 26,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://www.abaton.de/page.pl?index"
+ },
+ {
+  "url": "https://www.metropoliskino.de/robots.txt",
+  "raw": 27,
+  "json": [],
+  "robots": true,
+  "status": 404,
+  "final": "https://www.metropoliskino.de/robots.txt"
+ },
+ {
+  "url": "https://www.elbfilmkunst.de/",
+  "raw": 28,
+  "json": [],
+  "robots": false
+ },
+ {
+  "url": "https://nestkino.de/robots.txt",
+  "raw": 29,
+  "json": [],
+  "robots": true,
+  "status": 200,
+  "final": "https://nestkino.de/robots.txt"
+ },
+ {
+  "url": "https://cineville.de/de-DE/filme/coward",
+  "robots": true,
+  "status": 200,
+  "final": "https://cineville.de/de-DE/filme/coward",
+  "title": "Coward",
+  "ld": 0,
+  "times": 25,
+  "json": [
+   [
+    "https://cineville.de/monitoring?o=105910&p=4506740360740864",
+    "POST",
+    "{\"sent_at\":\"2027-01-01T17:33:51.424Z\",\"sdk\":{\"name\":\"sentry.javascript.nextjs\",\"version\":\"7.120.4\"},\"dsn\":\"https://75295d7e68ffb707984e33ee39209e8a@o105910.ingest.sentry.io/4506740360740864\"}\n{\"type\":\"session\"}\n{\"sid\":\"365347e689d149248505577f61ccd9fc\",\"init\":true,\"started\":\"2027-01-01T17:33:51.424Z\",\"timestamp\":\"2027-01-01T17:33:51.424Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"cd61bcc59781e81cb3a560e6fc173e27bb4f8656\",\"environment\":\"vercel-production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux ",
+    2
+   ],
+   [
+    "https://cineville.de/api/auth/session",
+    "GET",
+    "",
+    2
+   ],
+   [
+    "https://api.cineville.de/events/search",
+    "POST",
+    "{\"productionId\":{\"eq\":\"e472c241-2a30-4556-bd87-2519ccf701c8\",\"isNull\":false},\"startDate\":{\"gte\":\"2027-01-01T17:34:00.000Z\"},\"venue\":{},\"page\":{\"limit\":20},\"isHidden\":{\"eq\":false},\"embed\":{\"production\":true,\"venue\":true},\"sort\":{\"startDate\":\"asc\"}}",
+    111751
+   ],
+   [
+    "https://api.cineville.de/venues?sort%5Bname%5D=asc&isHidden%5Beq%5D=false&page%5Blimit%5D=1000",
+    "GET",
+    "",
+    120407
+   ]
+  ]
+ },
+ {
+  "url": "https://cineville.de/de-DE/kinos/hamburg-3001-kino",
+  "robots": true,
+  "status": 200,
+  "final": "https://cineville.de/de-DE/kinos/hamburg-3001-kino",
+  "title": "3001 Kino",
+  "ld": 0,
+  "times": 25,
+  "json": [
+   [
+    "https://cineville.de/monitoring?o=105910&p=4506740360740864",
+    "POST",
+    "{\"sent_at\":\"2027-01-01T17:33:58.288Z\",\"sdk\":{\"name\":\"sentry.javascript.nextjs\",\"version\":\"7.120.4\"},\"dsn\":\"https://75295d7e68ffb707984e33ee39209e8a@o105910.ingest.sentry.io/4506740360740864\"}\n{\"type\":\"session\"}\n{\"sid\":\"b73ac5cd99004e43bee4edeefebf4e52\",\"init\":true,\"started\":\"2027-01-01T17:33:58.288Z\",\"timestamp\":\"2027-01-01T17:33:58.288Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"cd61bcc59781e81cb3a560e6fc173e27bb4f8656\",\"environment\":\"vercel-production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux ",
+    2
+   ],
+   [
+    "https://cineville.de/api/auth/session",
+    "GET",
+    "",
+    2
+   ],
+   [
+    "https://api.cineville.de/events/search",
+    "POST",
+    "{\"productionId\":{\"isNull\":false},\"venueId\":{\"in\":[\"800f1df6-26e9-43b9-9995-8fc48f71cdf1\"]},\"startDate\":{\"gte\":\"2027-01-01T17:34:00.000Z\"},\"venue\":{},\"page\":{\"limit\":20},\"isHidden\":{\"eq\":false},\"embed\":{\"production\":true,\"venue\":true},\"sort\":{\"startDate\":\"asc\"}}",
+    101306
+   ]
+  ]
+ },
+ {
+  "url": "https://www.kinopolis.de/",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.kinopolis.de/",
+  "title": "Kinoauswahl – KINOPOLIS",
+  "ld": 0,
+  "times": 0,
+  "json": []
+ },
+ {
+  "url": "https://www.kinopolis.de/hc/programm",
+  "robots": true,
+  "status": 404,
+  "final": "https://www.kinopolis.de/",
+  "title": "Kinoauswahl – KINOPOLIS",
+  "error": "Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+ },
+ {
+  "url": "https://www.kinopolis.de/hh",
+  "robots": true,
+  "status": 200,
+  "final": "https://www.kinopolis.de/hh",
+  "title": "KINOPOLIS HafenCity – Mehr Kino geht nicht",
+  "ld": 1,
+  "times": 2,
+  "json": []
+ }
+]

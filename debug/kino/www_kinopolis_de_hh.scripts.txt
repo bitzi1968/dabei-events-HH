@@ -1,0 +1,10 @@
+<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "MovieTheater",
+				"name": "KINOPOLIS HafenCity",
+            "address": "Überseeboulevard 11, 20457 Hamburg, Deutschland",
+            "image": "//trailer.kinopolis.de/assets/3e1dfed5/kinoinformationen_hh.jpg"
+        }
+
+		</script>
