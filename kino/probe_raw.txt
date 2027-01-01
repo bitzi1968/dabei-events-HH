@@ -1,30 +1,6 @@
-https://api.cineville.de/events?venueId[eq]=800f1df6-26e9-43b9-9995-8fc48f71cdf1&startDate[gte]=2027-01-01T00:00:00.000Z&page[limit]=100
-https://api.cineville.de/events/search {"venueId":{"eq":"800f1df6-26e9-43b9-9995-8fc48f71cdf1"},"startDate":{"gte":"2026-12-31T23:00:00.000Z"},"page":{"limit":100}}
-https://www.cinemaxx.de/api/microservice/showings/cinemas/1203/films?showingDate=2027-01-02T00:00:00&minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true
-https://www.cinemaxx.de/api/microservice/showings/cinemas/1206/films?minEmbargoLevel=3&includesSession=true&includeSessionAttributes=true
-https://www.cinemaxx.de/robots.txt
-https://backend.premiumkino.de/v1/de/savoy/program
-https://backend.premiumkino.de/robots.txt
-https://www.kinoheld.de/robots.txt
-https://www.kinoheld.de/ajax/getShowsForCinemas?cinemaIds[]=1649&lang=de
-https://www.kinoprogramm.com/robots.txt
-https://www.kinoprogramm.com/kino/hamburg/uci-kinowelt-mundsburg-37115
-https://www.uci-kinowelt.de/robots.txt
-https://www.kinopolis.de/
-https://www.das-passage.de/index.php/PID/2672.html
-https://www.das-passage.de/
-https://www.korallekino.de/
-https://www.zeise.de/programm
-https://bergedorf-kino.de/programm
-https://lichtmess-kino.de/programm/
-https://www.fux-lichtspiele.de/programm-fux-lichtspiele.html
-https://www.b-movie.de/programm/
-https://www.magazinfilmkunst.de/programmvorschau/
-https://www.3001-kino.de/spielplan/
-https://jim.honigfabrik.de/kinderkultur/
-https://jim.honigfabrik.de/kinderkultur/kinderkino/
-https://www.filmstarts.de/kinoprogramm/kino/A1203/
-https://www.abaton.de/page.pl?index
-https://www.metropoliskino.de/robots.txt
-https://www.elbfilmkunst.de/
-https://nestkino.de/robots.txt
+https://api.cineville.de/events/search {"venueId": {"in": ["c9737ff8-be52-4f9b-a183-5eb8794e9944", "800f1df6-26e9-43b9-9995-8fc48f71cdf1", "7978be1e-4989-4f84-9e2a-69ec059a05d0", "2fe359c5-a843-4de2-9660-74be24edff6d", "eebf8d42-f316-4e39-9014-b7e9f3f48174", "db1fee7e-3f5d-4f2b-9c4e-9bcd5db83867", "1d7fc921-eff6-496e-ae7f-503c3ffbec3c", "88beb28b-cec3-43f8-b1f2-eeb7d58c1a6b", "6da13ac1-5b70-40db-b917-ed61202a9960", "320eafc7-5806-40c7-8a72-7bea03e9cc0a", "9316640c-1ee4-47dc-bfa2-a4a8024400ac"]}, "startDate": {"gte": "2027-01-01T00:00:00.000Z"}, "page": {"limit": 1000}, "isHidden": {"eq": false}, "embed": {"production": true}}
+https://www.kinopolis.de/hh/programm
+https://www.kinopolis.de/robots.txt
+https://api.cineville.de/robots.txt
+https://cineville.de/robots.txt
+https://www.metropoliskino.de/home
